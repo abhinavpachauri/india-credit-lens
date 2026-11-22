@@ -2,7 +2,7 @@
 
 > Rewritten in place, never appended. Finished items are **deleted** (git keeps them). Hard cap
 > 120 lines, enforced by `reconcile.py`. Standing rules live in `DECISIONS.md`; how to run a
-> workflow lives in its skill (`.claude/skills/`). Last rewritten 2026-10-18.
+> workflow lives in its skill (`.claude/skills/`). Last rewritten 2026-11-22.
 
 ## Now: make the credit system explainable (user, 2026-10-11)
 
@@ -17,8 +17,11 @@ driver test, each line's delay found on earlier months and confirmed on later on
   `too_short` (one lead: petroleum credit vs fuel prices, delay 3, opposite sign, 13 months).
 - Steps 4 (admission: a `driver` explanation in 6a, `prices_activity` handed over) and 5 (cycles on
   new data) wait until something is supported. **Review later (user): vehicles and durables input prices.**
-- **Pooled driver test: built 11-10** (SYSTEM_MODEL_SPEC §16 Step 6d): all 6 SIBC families too_short
-  (large-industry rate, 35 lines, r 0.20, ~13 more months). Next: pooled verdicts in the grid.
+- **Four phases (user, 11-20):** 1 fix the model's arrows ✅ 11-22 (11 of 12 line arrows fit their sign; card
+  concentration retired; re-test of all 22 relationships on Sep data: **nothing admitted**, card spend → card
+  outstanding fell to r 0.36, p 0.135). **2 next: test what data we hold**: the driver test on every `○` grid cell,
+  and pooled verdicts in the grid (pooled test built 11-10, §16 Step 6d: all 6 SIBC families too_short). 3 new data
+  for the biggest gaps: rules & dates (144 moves), demand (143), other finance (ECB, item 1). 4 the plain write-up.
 - **Each bank's credit (user, 11-14): `rbi_bankwise`**, spec v0.2 reviewed and decided (`analysis/BANKWISE_SPEC.md`).
   Phases 4–5 built 11-17; the five view gaps (§8b) and the first FOUNDATION pass (6 sourced forces) built 11-20.
   **Next:** a series break for the two bank groups at IDBI's move (Jan 2019: group growth to Dec 2019 still carries it);
@@ -37,16 +40,15 @@ driver test, each line's delay found on earlier months and confirmed on later on
    pause: a plain-language write-up of what the model says about the credit system (user, 10-26).** After that
    the rest of input prices and a quarterly test for NAS (7 lines).
 2. **Releases due (October data):** SIBC ~end Nov, payments and NBFC ~early Dec (`/ingest-period`, then
-   `/model-pass` + `/s4-source`; NBFC also takes deferred proposals #17-19 in `s4_proposals/2026-09-30.json`).
+   `/model-pass` + `/s4-source`; NBFC's is release 6, item 4).
    MoSPI: IIP Oct by 3 Dec, NAS Q2 by 5 Dec, CPI Nov ~12 Dec, WPI Nov by 19 Dec. CPI comes from the PDF in
    MoSPI's product feed (the annex lagged again in Nov); automating that fetch is a small next step.
 3. **X:** posts built to 3 Nov (`output/x/2026-10-18/`, `2026-10-23/`); next batch from 4 Nov, release
    stories once SIBC/payments September land. Card e-commerce held: HDFC/SBI share break in Aug.
 4. **NBFC FOUNDATION with the October file (release 6):** add the GST-cut force (#19 in
    `s4_proposals/2026-09-30.json`, PIB 2163555, sourced and in force 11-21) to the model; gold rules (#17, RBI
-   12859) held, sourced but mixed direction; #18 not found. `/model-pass nbfc` 11-20 (Sep): honest null. Arrow signs done 11-20: 11 of 12 line arrows fit; card
-   concentration retired until a stored top-5 issuer share exists. Re-test 11-20: nothing admitted.
-   Then S4 widened to market sources for the residual. NBFC force check stays off (9 moves of history).
+   12859) held, sourced but mixed direction; #18 not found. Then S4 widened to market sources for the residual.
+   NBFC force check stays off (9 moves of history). Card concentration returns with a stored top-5 issuer share.
 5. **NBFC post-ingest count** (NBFC plan §6): how many files did pipeline #3 touch that were not its
    own? Record it in `ARCHITECTURE.md` §"Adding a pipeline"; it decides the generic card path fork.
 6. **MoSPI open decisions (user):** textiles vs apparel (SIBC 2.4 ↔ nic:13 or 13+14); WPI weights for the
