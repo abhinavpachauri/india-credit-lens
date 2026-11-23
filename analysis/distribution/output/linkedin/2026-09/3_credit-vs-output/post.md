@@ -1,4 +1,6 @@
-September's RBI credit data against MoSPI's output and prices: credit is running ahead.
+RBI tells us how much banks lend to each industry. It doesn't tell us whether that industry is making more, or just paying more. For that I put RBI's credit data next to India's official output and price data: production from MoSPI (IIP), wholesale prices (WPI) and consumer prices (CPI).
+
+Taking out price changes gives "real" credit. Setting it beside output shows whether lending is moving with production or running ahead of it. In September, it is mostly running ahead.
 
 1. Chemicals: credit up 25.5%, output down 1.4%. Credit growth rose from 23.5% in August, and output slipped further from −0.9%.
 
@@ -14,4 +16,4 @@ Is this capacity being built ahead of output, or more debt per rupee of output? 
 
 Output here is IIP: the last 12 months against the 12 before.
 
-Data: RBI sector-wise bank credit; MoSPI WPI, CPI and IIP · Sep 2026 · indiacreditlens.com
+Data: RBI, sector-wise bank credit; MoSPI, IIP and CPI; Office of the Economic Adviser, WPI · Sep 2026 · indiacreditlens.com

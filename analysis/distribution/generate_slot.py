@@ -31,7 +31,7 @@ from distribution import ledger as ledger_mod         # noqa: E402
 from distribution import slot_render                  # noqa: E402
 from distribution.validate_distribution import check_slate, slate_voice_warnings  # noqa: E402
 
-OUT = ROOT / "analysis" / "distribution" / "output"
+OUT = ROOT / "analysis" / "distribution" / "output" / "slots"   # one folder per slot post; LinkedIn sets live in output/linkedin/
 
 # §4. Primary, then fallback. The 1st always fires — levels always exist.
 CALENDAR = {

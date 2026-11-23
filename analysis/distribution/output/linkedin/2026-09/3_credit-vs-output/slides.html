@@ -36,51 +36,75 @@
   .rr b { font-size:40px; color:var(--muted); font-weight:600; }
   .rr span { font-size:44px; font-weight:800; line-height:1.15; }
   .ask { font-size:46px; line-height:1.25; margin-top:54px; font-weight:600; }
+
+  .score { width:100%; border-collapse:collapse; margin-top:26px; background:var(--card); border:2px solid var(--border); }
+  .score th { font-size:28px; font-weight:700; letter-spacing:.03em; color:var(--muted); text-align:right; padding:14px 16px 12px; border-bottom:3px solid var(--accent); text-transform:uppercase; white-space:nowrap; }
+  .score th:first-child, .score td:first-child, .score .group { text-align:left; }
+  .score td { font-size:36px; text-align:right; padding:12px 16px; border-bottom:1px solid var(--border); white-space:nowrap; font-variant-numeric:tabular-nums; }
+  .score tr.total td { font-weight:800; background:color-mix(in srgb, var(--accent) 10%, var(--card)); }
+  .score td.group { font-size:30px; color:var(--muted); font-weight:600; }
+  .chart { margin-top:26px; background:var(--card); border:2px solid var(--border); border-radius:24px; padding:18px; }
+  .chart text { font-family:Geist,sans-serif; }
 </style></head><body><section class="slide" id="s1" style="--accent:var(--ink)"><div class="kicker">India Credit Lens · <b>Sep 2026 · Credit vs output</b></div><h1>Credit is running ahead of output</h1>
       <div class="points"><div class="point" style="--c:var(--red)"><div class="num">1</div><div class="t">Chemicals, engineering, power<span>Credit well ahead of production.</span></div></div><div class="point" style="--c:var(--orange)"><div class="num">2</div><div class="t">Petroleum goes the other way<span>More rupees, less real credit.</span></div></div><div class="point" style="--c:var(--purple)"><div class="num">3</div><div class="t">Gold stays hot<span>Even after prices.</span></div></div></div>
-      <div class="spacer"></div><div class="foot"><span>RBI credit · MoSPI WPI, CPI, IIP · 6 slides</span><b>Swipe →</b></div></section>
-<section class="slide" id="s2" style="--accent:var(--red)"><div class="kicker"><b>1</b> · Chemicals</div><h2>Credit up, output down</h2>
+      <div class="spacer"></div><div class="foot"><span>RBI · MoSPI (IIP, CPI) · WPI · 7 slides</span><b>Swipe →</b></div></section>
+<section class="slide" id="s2" style="--accent:var(--blue)"><div class="kicker">How to read this</div><h2>Three numbers for each industry</h2>
+    
+    <div class="rr"><b>Credit</b><span>What banks lent. RBI, this September against last.</span><b>Real credit</b><span>The same, net of that industry's prices: WPI, or CPI for loans to people.</span><b>Output</b><span>What it produced. MoSPI's IIP, the last twelve months against the twelve before.</span></div>
+    
+    
+    
+    <p class="ask">Credit ahead of output: new capacity, or more debt per rupee of output? Not yet tested.</p>
+    <div class="spacer"></div>
+    
+    <div class="foot"><span>indiacreditlens.com</span><span>RBI · MoSPI (IIP, CPI) · WPI</span></div></section>
+<section class="slide" id="s3" style="--accent:var(--red)"><div class="kicker"><b>1</b> · Chemicals</div><h2>Credit up, output down</h2>
     <div class="fromto"><div><div class="big">+25.5%</div><div class="lab">credit</div></div><div class="arrow vs">vs</div><div><div class="big alert">−1.4%</div><div class="lab">output</div></div></div>
     
     <p class="body">Credit to chemical makers is at its fastest in our data.</p>
-    <div class="shot"><img src="shots/2.png"><div class="cap"><b>OUTPUT 12M</b> = production (IIP), the last 12 months against the 12 before</div></div>
+    <div class="shot"><img src="shots/3.png"><div class="cap"><b>OUTPUT 12M</b> = production (IIP), the last 12 months against the 12 before</div></div>
+    
     
     <div class="spacer"></div>
     <div class="callout">September alone: credit 23.5% to 25.5%. Output −0.9% to −1.4%.</div>
-    <div class="foot"><span>indiacreditlens.com</span><span>RBI credit · MoSPI WPI, CPI, IIP</span></div></section>
-<section class="slide" id="s3" style="--accent:var(--blue)"><div class="kicker"><b>2</b> · All engineering</div><h2>The fastest line in industry credit</h2>
+    <div class="foot"><span>indiacreditlens.com</span><span>RBI · MoSPI (IIP, CPI) · WPI</span></div></section>
+<section class="slide" id="s4" style="--accent:var(--blue)"><div class="kicker"><b>2</b> · All engineering</div><h2>The fastest line in industry credit</h2>
     <div class="fromto"><div><div class="big">+36.0%</div><div class="lab">credit</div></div><div class="arrow vs">vs</div><div><div class="big">+12.5%</div><div class="lab">output</div></div></div>
     
     
-    <div class="shot"><img src="shots/3.png"><div class="cap"><b>OUTPUT 12M</b> = production (IIP), the last 12 months against the 12 before</div></div>
+    <div class="shot"><img src="shots/4.png"><div class="cap"><b>OUTPUT 12M</b> = production (IIP), the last 12 months against the 12 before</div></div>
+    
     
     <div class="spacer"></div>
     <div class="callout">September alone: credit 33.4% to 36.0%. Output 12.3% to 12.5%.</div>
-    <div class="foot"><span>indiacreditlens.com</span><span>RBI credit · MoSPI WPI, CPI, IIP</span></div></section>
-<section class="slide" id="s4" style="--accent:var(--green)"><div class="kicker"><b>3</b> · Power</div><h2>Lending far ahead of generation</h2>
+    <div class="foot"><span>indiacreditlens.com</span><span>RBI · MoSPI (IIP, CPI) · WPI</span></div></section>
+<section class="slide" id="s5" style="--accent:var(--green)"><div class="kicker"><b>3</b> · Power</div><h2>Lending far ahead of generation</h2>
     <div class="fromto"><div><div class="big">+22.9%</div><div class="lab">credit</div></div><div class="arrow vs">vs</div><div><div class="big">+6.0%</div><div class="lab">output</div></div></div>
     
     <p class="body">Electricity prices (WPI) fell 0.4%, so real growth is higher still: 23.4%.</p>
-    <div class="shot"><img src="shots/4.png"><div class="cap"><b>REAL CREDIT</b> = growth with prices taken out · <b>OUTPUT 12M</b> = production (IIP), the last 12 months against the 12 before</div></div>
+    <div class="shot"><img src="shots/5.png"><div class="cap"><b>REAL CREDIT</b> = growth with prices taken out · <b>OUTPUT 12M</b> = production (IIP), the last 12 months against the 12 before</div></div>
+    
     
     <div class="spacer"></div>
     <div class="callout">September alone: credit 21.0% to 22.9%. Output 5.2% to 6.0%.</div>
-    <div class="foot"><span>indiacreditlens.com</span><span>RBI credit · MoSPI WPI, CPI, IIP</span></div></section>
-<section class="slide" id="s5" style="--accent:var(--orange)"><div class="kicker"><b>4</b> · Petroleum, coal products</div><h2>More rupees, less real credit</h2>
+    <div class="foot"><span>indiacreditlens.com</span><span>RBI · MoSPI (IIP, CPI) · WPI</span></div></section>
+<section class="slide" id="s6" style="--accent:var(--orange)"><div class="kicker"><b>4</b> · Petroleum, coal products</div><h2>More rupees, less real credit</h2>
     <div class="fromto"><div><div class="big">+9.3%</div><div class="lab">credit, in rupees</div></div><div class="arrow">→</div><div><div class="big alert">−21.9%</div><div class="lab">after oil prices</div></div></div>
     
     <p class="body">Oil prices (WPI mineral oils) up 40.0%. Production up 0.6%.</p>
-    <div class="shot"><img src="shots/5.png"><div class="cap"><b>REAL CREDIT</b> = growth with prices taken out</div></div>
+    <div class="shot"><img src="shots/6.png"><div class="cap"><b>REAL CREDIT</b> = growth with prices taken out</div></div>
+    
     
     <div class="spacer"></div>
     <div class="callout">September alone: credit 14.8% to 9.3%. Real −17.1% to −21.9%.</div>
-    <div class="foot"><span>indiacreditlens.com</span><span>RBI credit · MoSPI WPI, CPI, IIP</span></div></section>
-<section class="slide" id="s6" style="--accent:var(--purple)"><div class="kicker"><b>5</b> · Gold loans</div><h2>Hot even after prices</h2>
+    <div class="foot"><span>indiacreditlens.com</span><span>RBI · MoSPI (IIP, CPI) · WPI</span></div></section>
+<section class="slide" id="s7" style="--accent:var(--purple)"><div class="kicker"><b>5</b> · Gold loans</div><h2>Hot even after prices</h2>
     <div class="fromto"><div><div class="big">+82.6%</div><div class="lab">in rupees</div></div><div class="arrow">→</div><div><div class="big">+73.0%</div><div class="lab">after CPI (+5.5%)</div></div></div>
+    
     
     
     
     <p class="ask">Capacity being built ahead of output, or more debt per rupee of output? Both can be true, and we haven't tested which.</p>
     <div class="spacer"></div>
     <div class="callout">September alone: barely moved, 83.2% to 82.6%.</div>
-    <div class="foot"><span>indiacreditlens.com</span><span>RBI credit · MoSPI WPI, CPI, IIP</span></div></section></body></html>
+    <div class="foot"><span>indiacreditlens.com</span><span>RBI · MoSPI (IIP, CPI) · WPI</span></div></section></body></html>
