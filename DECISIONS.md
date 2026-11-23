@@ -67,6 +67,7 @@
 ## Distribution
 
 - **The user writes the words.** Claude drafts when asked (post text + a source row per number + traps + ASCII layout); the user rewrites it and decides what is posted. Every number is a stored dashboard value, a real-credit number names its deflator, and causes we have not sourced are framed as questions. Machine "so what" lines are observations, never advice or forecasts. (user, 2026-10-08, Aug 2026 carousels) *Revisit:* if the user stops rewriting drafts.
+- **Scheduling on X is part of generating X posts** (user, 2026-11-22; skill `x-posts`). Once the user approves the final texts, Claude schedules each post in X's composer through the editor's Chrome (Schedule, never Post) and the batch is done only when `x/schedule.py check` finds the queue matches it. *Why:* a built folder the user must hand-schedule left gaps and a post on the wrong day (24 Nov's post sat on 22 Nov). *Revisit:* with the X API auto-post (§16.4 v2).
 - **Substack is paused, not deleted**; the generators stay. *Revisit: after the user has read a few cycles.*
 - **Reads are ranked by the machine and picked by the editor.** The same pattern applies to deep-read spines.
 - **Reply desk retired.** X needs its own design.

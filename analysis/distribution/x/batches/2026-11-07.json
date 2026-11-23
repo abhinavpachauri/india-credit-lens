@@ -1,8 +1,9 @@
 {
   "batch": "2026-11-07",
-  "plan": "analysis/distribution/output/2026-11-07_to_12-06_plan.md",
-  "note": "7 Nov - 6 Dec. Data month Sep 2026. #12 and #16 built 2026-11-10 after the NBFC September ingest. Release days #24, #28 wait on RBI. #27 off-site ATMs held: the dashboard ATM table is titled On-site + Off-site but shows on-site only. #9 keeps shops only: online value carries a share step and a large base. UPI QR market growth (+24.9%) is not quoted: most of the month's addition is Axis's one-month step.",
+  "plan": "analysis/distribution/output/plans/2026-11-07_to_12-06_plan.md",
+  "note": "7 Nov - 6 Dec. Data month Sep 2026. #12 and #16 built 2026-11-10 after the NBFC September ingest. Release days #24 (30 Nov) and #28 (4 Dec) filled 2026-11-22 with cement credit and on-site ATMs on September data; RBI October releases are not yet in. #27 off-site ATMs replaced 2026-11-22 by steel credit net of prices (3 Dec); the off-site ATM post is held: the dashboard ATM table is titled On-site + Off-site but shows on-site only. #9 keeps shops only: online value carries a share step and a large base. UPI QR market growth (+24.9%) is not quoted: most of the month's addition is Axis's one-month step.",
   "out_dir": "analysis/distribution/output/x/2026-11-07",
+  "post_time": "09:00",
   "posts": [
     {
       "date": "2026-11-07",
@@ -632,6 +633,7 @@
     {
       "date": "2026-11-23",
       "slug": "chemicals-credit-vs-output",
+      "time": "10:48",
       "text": "Bank credit to chemicals grew 25.5% in Sep 2026, its fastest in our data. Chemical output fell 1.4% (IIP, the last 12 months against the 12 before).\n\nWhat is the credit financing?\n\n#Chemicals #BankCredit #Manufacturing\nindiacreditlens.com",
       "image": {
         "kicker": "Bank credit vs the real economy · Sep 2026",
@@ -905,6 +907,49 @@
       ]
     },
     {
+      "date": "2026-11-30",
+      "slug": "cement-credit-net-of-prices",
+      "text": "Bank credit to cement makers grew 18.2% in Sep 2026, up from 2.0% a year earlier. Cement prices rose 2.2% (WPI), so net of prices it grew 15.6%.\n\nMore building, or new capacity?\n\n#Cement #BankCredit\nindiacreditlens.com",
+      "notes": [
+        {
+          "sidecar": "sibc_table.json",
+          "cut": "sibc-industry-type",
+          "entity": "Cement and Cement Products",
+          "column": "real_credit",
+          "field": "note"
+        },
+        {
+          "sidecar": "sibc_table.json",
+          "cut": "sibc-industry-type",
+          "entity": "Cement and Cement Products",
+          "column": "growth",
+          "index": -13
+        }
+      ],
+      "image": {
+        "kicker": "Bank credit vs prices · Sep 2026",
+        "title": "Cement credit: +18.2%, 15.6% net of prices",
+        "source": "Source: RBI, Sectoral Deployment of Bank Credit; WPI cement",
+        "tables": [
+          {
+            "path": "/",
+            "clicks": [
+              "Industry by Type"
+            ],
+            "cols": [
+              "PART",
+              "GROWTH",
+              "REAL CREDIT"
+            ],
+            "rows": [
+              "Cement and Cement Products"
+            ],
+            "highlight": "Cement and Cement Products"
+          }
+        ]
+      }
+    },
+    {
       "date": "2026-12-01",
       "slug": "small-finance-bank-cards",
       "text": "Small finance banks had 26.94 lakh credit cards in force in Sep 2026, up 117.4% over the year.\n\nStill only 2.1% of all cards, but 12.3% of the cards added.\n\n#CreditCards #SmallFinanceBanks\nindiacreditlens.com",
@@ -973,6 +1018,108 @@
           "field": "note"
         }
       ]
+    },
+    {
+      "date": "2026-12-03",
+      "slug": "steel-credit-net-of-prices",
+      "text": "Bank credit to iron and steel grew 22.6% in Sep 2026, up from 4.2% a year earlier. Net of steel prices (WPI, +12.9% over the year), 8.7%.\n\nIron and steel took 80.2% of the new metals credit. More steel, or dearer steel?\n\n#Steel #BankCredit\nindiacreditlens.com",
+      "notes": [
+        {
+          "sidecar": "sibc_table.json",
+          "cut": "sibc-basic-metal-sub",
+          "entity": "Iron and Steel",
+          "column": "real_credit",
+          "field": "note"
+        },
+        {
+          "sidecar": "sibc_table.json",
+          "cut": "sibc-basic-metal-sub",
+          "entity": "Iron and Steel",
+          "column": "growth",
+          "index": -13
+        }
+      ],
+      "image": {
+        "kicker": "Bank credit vs prices · Sep 2026",
+        "title": "Steel credit: +22.6% in rupees, 8.7% net of prices",
+        "source": "Source: RBI, Sectoral Deployment of Bank Credit; WPI iron and steel",
+        "tables": [
+          {
+            "path": "/",
+            "clicks": [
+              "Industry by Type",
+              "▸ Basic Metal and Metal Product"
+            ],
+            "cols": [
+              "PART",
+              "GROWTH",
+              "REAL CREDIT",
+              "NEW"
+            ],
+            "rows": [
+              "Iron and Steel",
+              "Other Metal and Metal Product"
+            ],
+            "highlight": "Iron and Steel",
+            "table_index": 1
+          }
+        ]
+      }
+    },
+    {
+      "date": "2026-12-04",
+      "slug": "onsite-atms-private-banks",
+      "text": "On-site ATMs grew 3.8% over the year to Sep 2026, to 1.37 lakh. Private banks grew theirs 7.6%, from −1.5% a year earlier, and added 69.4% of the new ones.\n\nPublic banks: +1.6%. They still run 61.0%.\n\n#ATM #Banking\nindiacreditlens.com",
+      "notes": [
+        {
+          "sidecar": "atm_pos_table.json",
+          "cut": "atm-onsite-category",
+          "entity": "Private Sector Banks",
+          "column": "growth",
+          "index": -13
+        },
+        {
+          "sidecar": "atm_pos_table.json",
+          "cut": "atm-onsite-category",
+          "entity": null,
+          "column": "growth",
+          "field": "display"
+        },
+        {
+          "sidecar": "atm_pos_table.json",
+          "cut": "atm-onsite-category",
+          "entity": null,
+          "column": "size",
+          "field": "display"
+        }
+      ],
+      "image": {
+        "kicker": "Payments · On-site ATMs · Sep 2026",
+        "title": "On-site ATMs: private banks added 69.4% of the new",
+        "source": "Source: RBI, ATM, POS and card statistics",
+        "tables": [
+          {
+            "path": "/payments",
+            "clicks": [
+              "Digital Infrastructure",
+              "ATMs (On-site + Off-site)"
+            ],
+            "cols": [
+              "PART",
+              "SIZE",
+              "% OF",
+              "GROWTH",
+              "NEW"
+            ],
+            "rows": [
+              "Private Sector Banks",
+              "Public Sector Banks"
+            ],
+            "highlight": "Private Sector Banks",
+            "total": false
+          }
+        ]
+      }
     },
     {
       "date": "2026-12-05",

@@ -1122,8 +1122,11 @@ book-profit vocabulary anywhere**, free or paid. If this track is ever built, th
 - After each release's gate passes, build the month's pool (~30–60 stories) and capture every card
   in one run. The pool is a file, ranked and mixed (payments ~4 days in 7, credit ~3).
 - **v1, queue:** `analysis/distribution/output/x/{date}/` holds `post.txt` and `card.png` for each
-  day. The user posts or schedules them natively in X (a month can be scheduled in one sitting).
-  No API keys and no daily job.
+  day. Since 2026-11-22 (user) Claude schedules them natively in X through the editor's Chrome once
+  the user approves the texts (skill `x-posts`): `x/schedule.py worklist` lists what to schedule
+  (refusing unbuilt, failed or drifted posts) and `x/schedule.py check` reads the queue captured by
+  `x/queue_capture.js` and fails on any post missing, duplicated, at the wrong time or with other
+  text. No API keys and no daily job.
 - **v2, auto-post** after two clean weeks of v1: an X API call per day. Keys live in env/secrets,
   never in the repo, and are set up by the user. Decided then, not now.
 - Failure is loud: a story that fails a gate is dropped with its reason, and a day whose pool is

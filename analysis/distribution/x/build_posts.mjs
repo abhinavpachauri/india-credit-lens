@@ -1,6 +1,9 @@
 // Build a batch of X posts: one text + one 1600x900 image per day (DISTRIBUTION_SPEC §16).
 //
-//   node analysis/distribution/x/build_posts.mjs analysis/distribution/x/batches/{batch}.json [--base URL]
+//   node analysis/distribution/x/build_posts.mjs analysis/distribution/x/batches/{batch}.json [--base URL] [--only slug,slug]
+//
+// --only rebuilds the named posts in place (a replacement post, a fixed card) and keeps every other
+// post's line in build_report.json, so the report always covers the whole batch.
 //
 // The image is the dashboard's own table, cut down to the rows and columns the post talks about,
 // composed on a 16:9 canvas. 16:9 because X shows a single image uncropped at that ratio on both
@@ -12,7 +15,7 @@
 // batch names (`notes`). The browser never formats a number; this check holds the post to that.
 import { launch, shoot } from "../carousel/cdp.mjs";
 import { captureTable, storedNote, untraced } from "../carousel/table_capture.mjs";
-import { readFileSync, writeFileSync, mkdirSync, rmSync } from "node:fs";
+import { readFileSync, writeFileSync, mkdirSync, rmSync, existsSync } from "node:fs";
 import { dirname, join } from "node:path";
 
 const ROOT = new URL("../../../", import.meta.url).pathname;
@@ -23,8 +26,13 @@ const MAX_CHARS = 280, URL_CHARS = 23;               // X counts any link as 23 
 const args = process.argv.slice(2);
 const batchPath = args.find((a) => a.endsWith(".json"));
 const base = args.includes("--base") ? args[args.indexOf("--base") + 1] : "https://indiacreditlens.com";
-if (!batchPath) throw new Error("usage: build_posts.mjs {batch}.json [--base URL]");
+if (!batchPath) throw new Error("usage: build_posts.mjs {batch}.json [--base URL] [--only slug,slug]");
 const batch = JSON.parse(readFileSync(batchPath, "utf8"));
+const only = args.includes("--only") ? args[args.indexOf("--only") + 1].split(",") : null;
+if (only) {
+  const unknown = only.filter((s) => !batch.posts.some((p) => p.slug === s));
+  if (unknown.length) throw new Error(`--only names posts not in the batch: ${unknown.join(", ")}`);
+}
 const outRoot = join(ROOT, batch.out_dir);
 
 // ── the post-text checks ──
@@ -71,7 +79,7 @@ await page.send("Emulation.setDeviceMetricsOverride", { width: 420, height: 3000
 await page.send("Emulation.setEmulatedMedia", { features: [{ name: "prefers-color-scheme", value: "light" }] });
 
 const report = [];
-for (const post of batch.posts) {
+for (const post of batch.posts.filter((p) => !only || only.includes(p.slug))) {
   const dir = join(outRoot, `${post.date}_${post.slug}`);
   mkdirSync(dir, { recursive: true });
   const problems = [];
@@ -115,6 +123,12 @@ for (const post of batch.posts) {
   report.push({ post: `${post.date}_${post.slug}`, chars: len, phone_table_px: phonePx && +phonePx.toFixed(1), ok: !problems.length, problems });
   console.log(`${problems.length ? "✗" : "✓"} ${post.date} ${post.slug}  ${len} chars · table text ${phonePx ? phonePx.toFixed(1) : "?"}px on a phone${problems.length ? "\n    " + problems.join("\n    ") : ""}`);
 }
-writeFileSync(join(outRoot, "build_report.json"), JSON.stringify(report, null, 1));
+// With --only, the report keeps every other post's last result: it always covers the whole batch.
+const reportFile = join(outRoot, "build_report.json");
+const kept = only && existsSync(reportFile)
+  ? JSON.parse(readFileSync(reportFile, "utf8")).filter((r) => !report.some((n) => n.post === r.post))
+  : [];
+const full = [...kept, ...report].sort((a, b) => a.post.localeCompare(b.post));
+writeFileSync(reportFile, JSON.stringify(full, null, 1));
 page.close();
 process.exit(report.every((r) => r.ok) ? 0 : 1);
