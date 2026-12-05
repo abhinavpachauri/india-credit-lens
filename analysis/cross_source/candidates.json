@@ -3580,6 +3580,21 @@
       "rule": "R2_shared_channel",
       "type": "co_driven",
       "priority": 3,
+      "group": "R2:ch_tax_price_cut_financed_purchase",
+      "from": "icl:sibc/Statement1/4.1",
+      "to": "icl:nbfc//4.4",
+      "shared": {
+        "channel": "ch_tax_price_cut_financed_purchase",
+        "product_a": "consumer_durable",
+        "product_b": "consumer_durable"
+      },
+      "rationale": "both products are targets of channel ch_tax_price_cut_financed_purchase",
+      "status": "candidate"
+    },
+    {
+      "rule": "R2_shared_channel",
+      "type": "co_driven",
+      "priority": 3,
       "group": "R2:ch_unsecured_to_secured_substitution",
       "from": "icl:sibc/Statement1/4.8",
       "to": "icl:nbfc//4.3",

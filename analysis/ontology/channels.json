@@ -443,6 +443,23 @@
       "polarity": "-",
       "lifecycle": "conditional",
       "distortion": false
+    },
+    {
+      "id": "ch_tax_price_cut_financed_purchase",
+      "label": "Tax-rate cut on goods → financed-purchase volume",
+      "driver_type": "policy_action",
+      "source_concept": "policy:tax_rate",
+      "target_concepts": [
+        {
+          "product": "consumer_durable"
+        }
+      ],
+      "mechanism": "A cut in the indirect tax rate on a class of goods lowers their retail price from the effective date. Unit sales step up, and the share bought on point-of-sale EMI or consumer-durable loans lifts the lender's book: a step in the level, carried by YoY for a year.",
+      "polarity": "+",
+      "lifecycle": "conditional",
+      "distortion": false,
+      "promoted_from": "S4 inference (source-verified)",
+      "note": "Targets only products with an instance (NBFC consumer durables, 2026-12-05); add a product when a force instance needs it."
     }
   ]
 }

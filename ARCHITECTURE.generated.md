@@ -86,13 +86,13 @@ Scripts each orchestrator launches as a subprocess, in execution order.
 | `analysis/pipelines/rbi_bankwise/sheets.json` | derived | `pipelines/rbi_bankwise/reader` | — |
 | `analysis/pipelines/rbi_rates/labels.json` | external/authored | — | `pipelines/rbi_rates/fetch` |
 | `analysis/rbi_atm_pos/insights.json` | derived | `pipelines/atm_pos/generate_atm_pos_insights` | `pipelines/atm_pos/validate_atm_pos_claims`, `pipelines/atm_pos/validate_atm_pos_insights` |
-| `analysis/rbi_atm_pos/merged/system_model.json` | external/authored | — | `core/relational_insights`, `guards/audit_force_sources` |
+| `analysis/rbi_atm_pos/merged/system_model.json` | external/authored | — | `core/relational_insights` |
 | `analysis/rbi_atm_pos/signals.json` | derived | `pipelines/atm_pos/compute_atm_pos_signals` | `pipelines/atm_pos/generate_atm_pos_insights`, `pipelines/atm_pos/validate_atm_pos_claims`, `pipelines/atm_pos/validate_atm_pos_insights` |
 | `analysis/rbi_bankwise/skeleton_profile.json` | external/authored | — | `pipelines/rbi_bankwise/build_registry`, `pipelines/rbi_bankwise/cuts` |
 | `analysis/rbi_sibc/date_remap.json` | derived | `pipelines/sibc/update_web_data` | — |
 | `analysis/rbi_sibc/merged/annotations_merged.ts` | external/authored | — | `pipelines/sibc/validate_annotation_basis` |
 | `analysis/rbi_sibc/merged/sections_merged.json` | external/authored | — | `hook_validate`, `pipelines/sibc/detect_format`, `pipelines/sibc/generate_merge`, `pipelines/sibc/validate_content`, `pipelines/sibc/validate_web_series` |
-| `analysis/rbi_sibc/merged/system_model.json` | external/authored | — | `core/relational_insights`, `guards/audit_force_sources` |
+| `analysis/rbi_sibc/merged/system_model.json` | external/authored | — | `core/relational_insights` |
 | `analysis/rbi_sibc/series_breaks.json` | external/authored | — | `pipelines/sibc/check_restatements` |
 | `analysis/rbi_sibc/timeline.json` | external/authored | — | `core/validate_timeline`, `pipelines/sibc/generate_merge`, `signals/query` |
 | `analysis/signals/narrative_cache.json` | derived | `cross/generate_opportunity_narrative` | — |
@@ -136,6 +136,7 @@ orchestrated, not import-coupled).
 - `cross/generate_opportunity_narrative` → `core/generate_skeleton`, `core/manifest`, `core/voice`, `signals/evaluate`
 - `cross/validate_composition` → `core/generate_skeleton`, `core/manifest`
 - `cross/validate_concordance` → `core/absence`, `core/manifest`
+- `guards/audit_force_sources` → `core/manifest`
 - `guards/check_derived_fresh` → `core/manifest`
 - `guards/check_signal_freshness` → `core/manifest`, `signals/compute/csv_sector`, `signals/compute/real_economy`, `signals/db_pack`
 - `guards/validate_card_cuts` → `core/manifest`

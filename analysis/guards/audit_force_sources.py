@@ -45,10 +45,13 @@ sys.path.insert(0, str(ROOT / "analysis"))
 from core.source_fetch import fetch_text                      # noqa: E402
 from distribution.bank_sourcing import excerpt_on_page, tier_of  # noqa: E402
 
-MODELS = {
-    "sibc":    "analysis/rbi_sibc/merged/system_model.json",
-    "atm_pos": "analysis/rbi_atm_pos/merged/system_model.json",
-}
+from core import manifest                                     # noqa: E402
+
+# Population: every pipeline whose manifest declares a system model, read from the manifest.
+# It was a hand-written pair (SIBC, payments) until 2026-12-05, so the bank-wise forces (6) and
+# NBFC's first force were never audited: a new model joined nothing (DECISIONS: a check's
+# population is a design decision; a derived set beats a hand-written list).
+MODELS = {p: manifest.path(p, "system_model") for p in manifest.model_pipelines()}
 
 VERIFIES, NOT_ON_PAGE, UNREACHABLE, NO_SOURCE = (
     "verifies", "NOT ON PAGE", "unreachable", "no source")
@@ -80,7 +83,7 @@ def main() -> int:
     failures = []
 
     for pipe in pipelines:
-        model = json.loads((ROOT / MODELS[pipe]).read_text())
+        model = json.loads(MODELS[pipe].read_text())
         print(f"\n{pipe}")
         for f in model.get("force_instances", []):
             outcome, detail = audit_force(f)

@@ -275,6 +275,7 @@ in fields because a date inside `label` ("eff. 1 Apr 2025") is readable by a per
 | `eligibility` | 3 | 24 | newly eligible borrowers build up gradually |
 | `guarantee_window` | 1 | scheme period + 12 | lending happens while it is open; YoY carries it a year more |
 | `exit` | 0 | 12 | a one-off step, then in the base |
+| `price_step` | 0 | 12 | a one-time change in a price (a tax rate cut) moves purchases from its effective date; YoY carries the step 12 months, then the base absorbs it (added 2026-12-05 for the GST cut on durables, NBFC FOUNDATION) |
 | `long_lag` | from the force's own text | 24 | approvals turn into drawdowns years later |
 | `standing_regime` | — | standing | a rule in force since before our data starts (2020–22 instruments) |
 | `trend` | — | standing | a slow condition with no single start |

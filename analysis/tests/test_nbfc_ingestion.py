@@ -207,12 +207,16 @@ def test_the_profiles_non_exhaustive_declaration_matches_what_the_compute_measur
 def test_the_model_declares_why_it_has_no_behavioral_layer():
     """A source can legitimately have no causal layer yet. But a deferral and a forgotten
     layer look identical from the validator, so the reason is declared and the validator
-    accepts only a declared one."""
+    accepts only a declared one. The layer opened at release 6 (FOUNDATION, 2026-12-05):
+    a deferral is declared exactly when there are no forces, never beside them."""
     model = json.loads((DATA / "merged" / "system_model.json").read_text())
     meta = model["_meta"]
-    assert not model.get("force_instances"), "if forces now exist, drop the deferral"
-    assert meta.get("behavioral_status") == "deferred"
-    assert len(meta.get("behavioral_deferred_reason", "")) > 60, "a reason, not a shrug"
+    if model.get("force_instances"):
+        assert "behavioral_status" not in meta, "forces exist: drop the deferral"
+        assert meta.get("last_foundation_date"), "a layer opens at a FOUNDATION pass"
+    else:
+        assert meta.get("behavioral_status") == "deferred"
+        assert len(meta.get("behavioral_deferred_reason", "")) > 60, "a reason, not a shrug"
 
 
 def test_every_nbfc_dimension_shows_a_band_and_the_one_part_cuts_say_why():

@@ -6,11 +6,10 @@
     "spec_ref": "analysis/SYSTEM_MODEL_SPEC.md",
     "skeleton_node_count": 15,
     "skeleton_generated_by": "analysis/generate_skeleton.py",
-    "behavioral_status": "deferred",
-    "behavioral_deferred_reason": "Skeleton only by design (archive/docs/PLAN_2026-09-16_NBFC.md §3.3). A FOUNDATION pass needs a series long enough to argue over; this source has eleven dates with two-month gaps, and a force authored now would be sourced against a window we cannot yet measure. Revisit at ~6 releases or at the first FY-end file.",
-    "mode": "update",
-    "last_updated": "2026-11-20",
-    "update_note": "2026-11-20 UPDATE pass, period 2026-09-30 (release 5 of the ~6 that reopen the deferred behavioral layer): honest null. S3 reads 14 lines, 0 moves (all steady), so there is nothing to explain this period; mix states steered toward Retail (main), gold loans (retail), Commercial Real Estate (services). No force authored: new causes come only through /s4-source, where deferred proposals #17-19 (s4_proposals/2026-09-30.json: gold collateral norms, gold-loan formalisation, GST cut on durables) wait. Next: the October release (early Dec) is release 6, the trigger to decide the first FOUNDATION pass."
+    "mode": "foundation",
+    "last_updated": "2026-12-05",
+    "update_note": "2026-12-05 FOUNDATION (first) for dataDate 2026-10-31 (release 6, decided by the user 2026-12-05). The behavioral layer opens: one force, force_gst_rate_cut_durables_2025_09 (PIB 2163555, S4 #19, editor-promoted 2026-11-21) on channel ch_tax_price_cut_financed_purchase, driving Consumer Durables; new timing rule price_step (0 delay, 12 months visible, SYSTEM_MODEL_SPEC §10.1). Its dated window (Sep 2025 – Sep 2026) ends before this period, but NBFC's force check is off (manifest), so S3 reads it active from its evidence pointers (v3.0 rule); its legacy is this month's Consumer Durables move (−10.1 pp, filed as last year's +12.4% step leaving the comparison). Line review, all 14 lines: S3 reads 2 moves (Consumer Durables and Agriculture, both base effect) and 12 steady, so nothing else needs a cause this period. Held, not authored: gold collateral norms (#17, RBI 12859: sourced, in force, mixed direction); gold-loan formalisation (#18: not found). No loops, opportunities or risks yet: the history is 20 releases with gaps, and the force check stays off (manifest) until it is long enough. Mix: main steered → drifting (toward Retail Loans). | Earlier: 2026-11-20 UPDATE pass, period 2026-09-30 (release 5 of the ~6 that reopen the deferred behavioral layer): honest null. S3 reads 14 lines, 0 moves (all steady), so there is nothing to explain this period; mix states steered toward Retail (main), gold loans (retail), Commercial Real Estate (services). No force authored: new causes come only through /s4-source, where deferred proposals #17-19 (s4_proposals/2026-09-30.json: gold collateral norms, gold-loan formalisation, GST cut on durables) wait. Next: the October release (early Dec) is release 6, the trigger to decide the first FOUNDATION pass.",
+    "last_foundation_date": "2026-10-31"
   },
   "nodes": [
     {
@@ -625,8 +624,48 @@
       "polarity": "structural",
       "scope": "intra_group",
       "decomposition": "primary"
+    },
+    {
+      "from": "force_gst_rate_cut_durables_2025_09",
+      "to": "e_4_4",
+      "type": "drives",
+      "polarity": "+",
+      "scope": "inter_group",
+      "mechanism": "Lower prices lift appliance unit sales, and the financed share adds to NBFC consumer-durable loans",
+      "id": "force_gst_rate_cut_durables_2025_09__drives__e_4_4",
+      "channel": "ch_tax_price_cut_financed_purchase"
     }
   ],
-  "force_instances": [],
+  "force_instances": [
+    {
+      "id": "force_gst_rate_cut_durables_2025_09",
+      "tier": "force_instance",
+      "force_type": "policy_action",
+      "label": "GST cut on air conditioners and large appliances, 28% → 18% (22 Sep 2025)",
+      "description": "The GST Council's 2025 rate rationalisation cut GST on air conditioners and other large appliances from 28% to 18%, effective 22 September 2025. Retail prices fell from that date, unit sales stepped up into the festive season, and the share financed through NBFC point-of-sale EMI schemes lifted NBFC consumer-durable credit. A price step: YoY carries it for 12 months, then the base absorbs it.",
+      "non_observable_reason": "A tax-rate change; NBFC sectoral deployment reports loan outstanding, not prices or unit sales",
+      "claim_type": "inference",
+      "domain": "retail",
+      "signal_evidence": [
+        "nbfc-retail-yoy-scan",
+        "nbfc-retail-acceleration",
+        "nbfc-retail-allocation"
+      ],
+      "source": "PIB, Ministry of Finance — GST rate rationalisation (Press Release ID 2163555)",
+      "source_url": "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2163555",
+      "source_verified_date": "2026-11-21",
+      "source_excerpt": "Reduction of GST from 28% to 18% on Air-conditioning machines",
+      "source_rationale": "Verified on the PIB page through the editor's browser (2026-11-21; S4 proposal analysis/s4_proposals/2026-09-30.json #19, promoted by the editor). Effective 22 Sep 2025. Fit: NBFC consumer-durable YoY went from 22.2% (Sep 2025) to 28.7% (Oct 2025, a +12.4% one-month level step) and 56.4% (Aug 2026), then 43.7% in Oct 2026 as the Oct 2025 step left the comparison (S3 files it as base effect). The step fits price_step; YoY kept rising through 2026 after the step, which a one-time price cut does not explain on its own, so that part stays unexplained. Data months Nov 2025–Feb 2026 are absent (bi-monthly release history).",
+      "status": "active",
+      "instance_of": "ch_tax_price_cut_financed_purchase",
+      "scope_entities": [
+        "icl:nbfc//4.4"
+      ],
+      "timing_rule": "price_step",
+      "starts": "2025-09-22",
+      "delay_months": 0,
+      "fades_after_months": 12
+    }
+  ],
   "loops": []
 }

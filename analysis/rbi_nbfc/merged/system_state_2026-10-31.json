@@ -91,11 +91,31 @@
       "observed": 0
     }
   },
-  "force_states": {},
-  "edge_states": {},
+  "force_states": {
+    "force_gst_rate_cut_durables_2025_09": {
+      "state": "active",
+      "instance_of": "ch_tax_price_cut_financed_purchase",
+      "evidence_observed": 3,
+      "evidence_total": 3,
+      "authored_status": "active",
+      "mismatch": false,
+      "rule": "v3.0"
+    }
+  },
+  "edge_states": {
+    "force_gst_rate_cut_durables_2025_09__drives__e_4_4": {
+      "state": "active",
+      "type": "drives",
+      "polarity": "+",
+      "from": "force_gst_rate_cut_durables_2025_09",
+      "to": "e_4_4"
+    }
+  },
   "loop_states": {},
   "system_observations": {
-    "dominant_forces": [],
+    "dominant_forces": [
+      "force_gst_rate_cut_durables_2025_09"
+    ],
     "binding_constraints": [],
     "active_reinforcing_loops": [],
     "active_balancing_loops": [],
@@ -133,7 +153,25 @@
       "children": 3
     }
   },
-  "force_check": {},
+  "force_check": {
+    "force_gst_rate_cut_durables_2025_09": {
+      "verdict": "faded",
+      "window": "faded",
+      "in_doubt": false,
+      "edges": {
+        "force_gst_rate_cut_durables_2025_09__drives__e_4_4": {
+          "entity": "Consumer Durables",
+          "type": "drives",
+          "growth": 43.66,
+          "baseline_kind": "parent",
+          "baseline_of": "Retail Loans",
+          "baseline": 21.25,
+          "gap_pp": 22.42,
+          "verdict": "faded"
+        }
+      }
+    }
+  },
   "explanation_coverage": {
     "summary": {
       "lines": 14,
