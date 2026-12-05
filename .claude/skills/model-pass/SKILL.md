@@ -51,10 +51,16 @@ python3 analysis/core/validate_system_model.py --pipeline {p}
 python3 analysis/guards/audit_force_sources.py          # every inference-claiming force verifies
 python3 analysis/core/gate.py --pipeline {p} --merged --skip-build   # SIBC; --period for others
 ```
-`audit_force_sources` fetches live pages, so it is not a gate stage. `unreachable` (network) is
+`audit_force_sources` fetches live pages, so it is not a gate stage. Its population is every pipeline
+whose manifest declares a system model (since 2026-12-05; it was a hand-written SIBC + payments pair). `unreachable` (network) is
 reported apart from `NOT ON PAGE` (a false citation); only the second is a defect.
 
 ## Traps
+
+- **No timing rule fits?** Add a row to SYSTEM_MODEL_SPEC §10.1 (`price_step`, `budget_year` were added
+  2026-12-05) rather than borrow a rule whose meaning is wrong; a deliberate deviation goes in `source_rationale`.
+- **Opening a deferred layer** (NBFC, 2026-12-05): drop `behavioral_status`/`behavioral_deferred_reason` once a
+  force exists; `test_nbfc_ingestion` requires a deferral exactly when there are no forces.
 
 - A force that cites our own series cites its **effect** as its cause.
 - A force's **effective date** must fall so that it is in force across the signal window, or the

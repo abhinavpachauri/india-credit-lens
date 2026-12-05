@@ -698,6 +698,13 @@
           "date": "2026-12-03",
           "how_measured": "Enumerated all 139 'of which' cuts (coverage row present) in signals.db. Known-good = live store; known-bad = a copy with every cut's alloc shares rescaled to sum to 100 (the reverted-denominator defect). Ran the real validator (HEAD vs fixed) on both. Old rule tested list(sums.items())[:5] — five cuts in SQLite row order, reshuffled by any append. New rule tests every cut and exempts the 10 whose parts are the parent (coverage within 0.5 pp of 100), where the defect yields identical numbers.",
           "source": "analysis/guards/validate_signal_history.py (B6b)"
+        },
+        {
+          "metric": "population of the force-source audit (sourced claims verified verbatim on their cited page)",
+          "value": "21 -> 28 force instances audited (bank-wise 6 and NBFC 1 were never read); the first full run found 1 NOT ON PAGE, a matcher false rejection (quote marks spaced on the page), 0 false citations; after re-quoting: 30 forces, 26 verify, 0 NOT ON PAGE, 2 unsourced hypotheses, 1 unreachable",
+          "date": "2026-12-05",
+          "how_measured": "audit_force_sources.py before and after its population moved from a hand-written pair to manifest.model_pipelines(); each new NOT ON PAGE read against the fetched page text.",
+          "source": "analysis/guards/audit_force_sources.py"
         }
       ],
       "observations": [

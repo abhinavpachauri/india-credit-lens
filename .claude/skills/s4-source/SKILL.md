@@ -88,6 +88,19 @@ python3 analysis/core/run_inference.py --resolve FILE --index N --url URL \
 
 ## Traps (each cost a day)
 
+- **Read the line's level before searching** (2026-12-05). A YoY move is often a seasonal step in last
+  year's base, not a new cause: Food Credit "−50.7 pp" had RISEN 28% to a record (last October's kharif
+  step was bigger), and five payments e-commerce moves were the festive peak moving Sep → Oct (Sep+Oct
+  together grew at the underlying pace). Print 14 months of levels and the same months a year earlier;
+  a seasonal or calendar move is triaged `not_a_force`, saving the Chrome search.
+- **Check the date of every press hit.** "₹5,500 crore SBA for fertiliser" ranked as news in Dec 2026 and
+  was a 2013 story republished.
+- **A search for one proposal can find the real cause of its line** under another instrument (the GST cut
+  on vehicles, found while sourcing an EV-scheme proposal). Promote it as its own force and say so in the
+  proposal's triage note.
+- **Chrome's PDF viewer has no text**: fetch the same URL with `core.source_fetch.fetch_text` and save it as
+  the `--page-file`.
+
 - **Check the checker.** `core.source_fetch.fetch_text` returns a **tuple** `(text, verdict)`;
   `len()` on it reported every host as "blocked". Before believing any probe, run one known-good
   URL (a Wikipedia page) and one known-bad one through it.

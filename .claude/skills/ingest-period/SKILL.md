@@ -104,6 +104,9 @@ that is acceptable for shipping, but say so.
 python3 analysis/core/gate.py --pipeline sibc --merged              # SIBC
 python3 analysis/core/gate.py --pipeline {p} --period {period}      # ATM/POS, NBFC
 ```
+After new narration the FIRST SIBC gate fails `test_planes::test_a_card_the_band_already_publishes...`:
+pytest (stage T) reads the planes before 5.9a re-stamps them from the new cards. Re-run the gate; it
+passes (PLAN debt: run T after the stamps).
 Then open the pipeline's dashboard in the preview (`/`, `/payments`, `/nbfc`) at 1440 and 375:
 new latest month in the band and tables, console clean, no horizontal scroll.
 

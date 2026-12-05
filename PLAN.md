@@ -2,7 +2,7 @@
 
 > Rewritten in place, never appended. Finished items are **deleted** (git keeps them). Hard cap
 > 120 lines, enforced by `reconcile.py`. Standing rules live in `DECISIONS.md`; how to run a
-> workflow lives in its skill (`.claude/skills/`). Last rewritten 2026-11-22.
+> workflow lives in its skill (`.claude/skills/`). Last rewritten 2026-12-05.
 
 ## Now: make the credit system explainable (user, 2026-10-11)
 
@@ -39,17 +39,16 @@ driver test, each line's delay found on earlier months and confirmed on later on
    overlapping formats. **Next: the user exports ECB (+ CP) from DBIE, then spec, reviewers, build; then a
    pause: a plain-language write-up of what the model says about the credit system (user, 10-26).** After that
    the rest of input prices and a quarterly test for NAS (7 lines).
-2. **Releases due (October data):** SIBC ~end Nov, payments and NBFC ~early Dec (`/ingest-period`, then
-   `/model-pass` + `/s4-source`; NBFC's is release 6, item 4).
-   MoSPI: IIP Oct by 3 Dec, NAS Q2 by 5 Dec, CPI Nov ~12 Dec, WPI Nov by 19 Dec. CPI comes from the PDF in
-   MoSPI's product feed (the annex lagged again in Nov); automating that fetch is a small next step.
+2. **Releases due (November data; October done 12-05):** SIBC ~end Dec, payments and NBFC ~early Jan
+   (`/ingest-period`, `/model-pass`, `/s4-source`). MoSPI: CPI Nov ~12 Dec, WPI Nov by 19 Dec (CPI from the PDF in
+   MoSPI's product feed; automating that fetch is a small next step). RBI ECB list for Oct ~mid Dec: re-check
+   S4 #2 (petrochemicals; OPaL prepaid bank debt 20 Nov) and #6 (power) in `s4_proposals/2026-11-30.json`.
 3. **Distribution, next cycle (user, 11-23; read `analysis/distribution/ENGAGEMENT_LEARNINGS.md` first):**
    X queue ran to 6 Dec (`/x-posts`); 18-21 Nov never went out. Build `/x-replies` (agreed, not built):
    find live threads by topic each day, one approved reply a day. LinkedIn: weekly insight posts on your own profile.
-4. **NBFC FOUNDATION with the October file (release 6):** add the GST-cut force (#19 in
-   `s4_proposals/2026-09-30.json`, PIB 2163555, sourced and in force 11-21) to the model; gold rules (#17, RBI
-   12859) held, sourced but mixed direction; #18 not found. Then S4 widened to market sources for the residual.
-   NBFC force check stays off (9 moves of history). Card concentration returns with a stored top-5 issuer share.
+4. **NBFC after its first FOUNDATION (12-05, GST-cut force):** gold rules (#17, RBI 12859) held, mixed
+   direction; S4 widened to market sources for the residual. Force check stays off (its window check would read
+   the GST force faded). Card concentration returns with a stored top-5 issuer share.
 5. **NBFC post-ingest count** (NBFC plan §6): how many files did pipeline #3 touch that were not its
    own? Record it in `ARCHITECTURE.md` §"Adding a pipeline"; it decides the generic card path fork.
 6. **MoSPI open decisions (user):** textiles vs apparel (SIBC 2.4 ↔ nic:13 or 13+14); WPI weights for the
@@ -65,12 +64,17 @@ driver test, each line's delay found on earlier months and confirmed on later on
 - **Spend per card and average ticket, by bank (user, 11-06):** add both as stored signals (card value ÷ cards in force; value ÷
   swipes), computed in the engine for every period and bank, so the private bank scorecard (DISTRIBUTION_SPEC §17) and others can
   quote them. Until then they stay out: a derived number no gate grounds. Needs a spec, a measured gate, a re-append of every period.
+- **Seasonal moves read unexplained in 6a** (12-05): Food Credit's kharif step and the Sep → Oct festive shift
+  were triaged by hand; a calendar reason in coverage is a gate change, measure first.
+- **Bank-group lines carry no `lender` tag**, so the two PSB channels reach no line (fc595d9). **Fertiliser force**
+  rests on CareEdge (report tier): upgrade to an official source; it predicts a fall at the FY27 year-end.
+- **Gate order:** pytest (T) runs before 5.9a re-stamps planes, so the first SIBC gate after new narration fails
+  `test_planes` and a re-run passes. Run T after the stamps.
 - **Agentic layer:** `add-signal-family` and `measure-gate` skills ⬜, each written while doing its real task
   (the story-readings and driver-test builds of 10-10/12 were candidates; not yet written).
 - **The merger gap is unexplained on screen** (10-10): growth cells absent for `merger_break` (Jan–Jun 2024)
   draw blank with no reason; "Every reading" skips them. A `/dashboard-change`.
 - **12 S4 proposals unsearched** (`analysis/s4_proposals/2026-09-30.json`); 20 more from 2026-08-31.
-
 - **Stage 5.7 checks the declared cut, not the drawn series** (found 2026-10-05). Payments cards
   naming a bank category were drawn over the top-5 banks, so the chart showed only Total, and 5.7
   was green. Fixed in the renderer (`AtmReadMode.tsx` picks by_type / individual from the highlight);
@@ -83,8 +87,7 @@ driver test, each line's delay found on earlier months and confirmed on later on
   Engineering, Food Processing, NBFCs, Textiles, Trade) draw "—" for the total's growth while the
   band quotes it from the parent table's ROW. `table_rows` reads a parent rate only as a whole-cut
   aggregate; teach it a (signal, entity) parent, then delete `KNOWN_TOTAL_GAPS` in test_cut_table.
-- **"Hover a — for why it is empty"** is written by `core/real_cells.footnote()`; now folded under
-  "Notes on this table", it is redundant. Remove at source with the next table rebuild.
+- **"Hover a — for why it is empty"** (`core/real_cells.footnote()`) is redundant under "Notes on this table"; remove at the next rebuild.
 - **Heading hints don't work on touch** (hover/keyboard focus only); tapping a heading sorts.
 - **Table-cell tolerance:** the six original columns are checked with the prose tolerance (±0.5%),
   which let 6/57 moved 1f cells pass before 1f went exact. Same fix for them, measured first.
@@ -99,14 +102,11 @@ driver test, each line's delay found on earlier months and confirmed on later on
 - **27 hand-written SIBC annotations** in `rbi_sibc.ts` (unchanged since 2026-06-12) render nowhere
   since Explore went charts-only (user, 2026-10-05); IDs stay. The March FOUNDATION decides:
   rewrite them for Read, or leave them retired.
-- **Subject-plane cards** (50 SIBC, 26 payments) are still generated and narrated (paid) though no
-  surface shows them; their numbers are table cells. Whether to stop generating them is open.
+- **Subject-plane cards** (50 SIBC, 26 payments) are generated and narrated (paid) though nothing shows them; stop? Open.
 - **Prompt v1.13 fix list** (paid; bundle with the next evaluate run): 3 eval-authored 5.8 warnings
   (`through FY26`, `watch for`, `on track to`).
-- **SIBC still ships its raw CSV** for client parsing; payments ships a compact precomputed
-  series. Move SIBC to the same mechanism before relocating either CSV out of `web/public/`.
-- **ai_pm_register** has not been updated for arcs 1–2 or NBFC; the injection numbers in those
-  commit messages are loggable against topic #1.
+- **SIBC still ships its raw CSV** for client parsing (payments ships a compact series); move it before relocating CSVs.
+- **ai_pm_register** lacks arcs 1–2 and NBFC; their commit messages' injection numbers are loggable (topic #1).
 
 ## Parked (a trigger, not a date)
 
