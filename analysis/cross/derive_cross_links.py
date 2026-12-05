@@ -9,7 +9,9 @@ cross-system links through shared concept coordinates — never pairwise authori
 Three derivation rules (all cross-pipeline only):
   R1 stock↔flow   — same product, one side flow.* and the other stock.*/count.* ⇒ `leads`
                     (flow leads stock; the highest-value, near-deterministic law).
-  R2 shared-channel — two entities whose product a channel targets ⇒ `co_driven`.
+  R2 shared-channel — two entities that a channel targets ⇒ `co_driven`. A target matches
+                    an entity only when EVERY key it declares (product, segment, measure,
+                    economic_role, lender…) equals the entity's tag.
   R3 corresponds  — same product, count.value ↔ stock.balance ⇒ `corresponds_to`.
 
 Output: analysis/cross_source/candidates.json (regenerable; never hand-edited).
@@ -54,6 +56,7 @@ def load_entities():
                     "measure": n["concept_tags"].get("measure"),
                     "mclass": measure_class(n["concept_tags"]),
                     "segment": n["concept_tags"].get("segment"),
+                    "tags": dict(n["concept_tags"]),
                 })
     return ents
 
@@ -110,8 +113,13 @@ def derive(ents):
     channels = gs.load_json(ROOT / "analysis/ontology/channels.json")["channels"]
     seen_r2 = set()
     for ch in channels:
-        target_products = {t.get("product") for t in ch.get("target_concepts", []) if t.get("product")}
-        members = [e for e in ents if e["product"] in target_products]
+        # Every declared key narrows the target. Until 2026-12-05 only `product` was read, so a
+        # channel declaring `segment: corporate` or `measure: flow.value` still paired every
+        # line of its product (71 industry pairs per industry channel): the narrowing was
+        # decorative and R2 was mostly noise.
+        targets = [t for t in ch.get("target_concepts", []) if t.get("product")]
+        members = [e for e in ents
+                   if any(all(e["tags"].get(k) == v for k, v in t.items()) for t in targets)]
         pipes = {m["pipeline"] for m in members}
         if len(pipes) < 2:
             continue
