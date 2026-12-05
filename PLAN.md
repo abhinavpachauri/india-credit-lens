@@ -43,8 +43,9 @@ driver test, each line's delay found on earlier months and confirmed on later on
    `/model-pass` + `/s4-source`; NBFC's is release 6, item 4).
    MoSPI: IIP Oct by 3 Dec, NAS Q2 by 5 Dec, CPI Nov ~12 Dec, WPI Nov by 19 Dec. CPI comes from the PDF in
    MoSPI's product feed (the annex lagged again in Nov); automating that fetch is a small next step.
-3. **X:** posts built to 3 Nov (`output/x/2026-10-18/`, `2026-10-23/`); next batch from 4 Nov, release
-   stories once SIBC/payments September land. Card e-commerce held: HDFC/SBI share break in Aug.
+3. **Distribution, next cycle (user, 11-23; read `analysis/distribution/ENGAGEMENT_LEARNINGS.md` first):**
+   X queue ran to 6 Dec (`/x-posts`); 18-21 Nov never went out. Build `/x-replies` (agreed, not built):
+   find live threads by topic each day, one approved reply a day. LinkedIn: weekly insight posts on your own profile.
 4. **NBFC FOUNDATION with the October file (release 6):** add the GST-cut force (#19 in
    `s4_proposals/2026-09-30.json`, PIB 2163555, sourced and in force 11-21) to the model; gold rules (#17, RBI
    12859) held, sourced but mixed direction; #18 not found. Then S4 widened to market sources for the residual.
@@ -109,9 +110,8 @@ driver test, each line's delay found on earlier months and confirmed on later on
 
 ## Parked (a trigger, not a date)
 
-- **Distribution**: X daily since 10-10 (DISTRIBUTION_SPEC §16; `x/build_posts.mjs {batch} --base URL`;
-  @RBI credit and API auto-post open). LinkedIn 3 sets/month; the NBFC story first, then the
-  `linkedin-carousel` skill (user: parked till then). Substack paused.
+- **Distribution**: LinkedIn company page for India Credit Lens (publisher only; personal profile stays
+  the voice); decide after checking the employer's social media policy. Substack paused.
 - **PDF extraction** as a general capability: 11 of 21 remaining RBI sources are PDF-only. Start
   it when a PDF source is next in line, not before.
 - **Future data bets**: longer history → forecasting; bank results → per-bank analytics.

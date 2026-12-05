@@ -71,6 +71,7 @@
 - **Substack is paused, not deleted**; the generators stay. *Revisit: after the user has read a few cycles.*
 - **Reads are ranked by the machine and picked by the editor.** The same pattern applies to deep-read spines.
 - **Reply desk retired.** X needs its own design.
+- **LinkedIn is insight mode, not announcement mode** (user, 2026-11-23). One post is one finding: the surprising fact first, short, one dashboard image, a closing question someone can answer. Never "this month's RBI data is out" with a list of numbers. Carousels only when a story needs a sequence. *Why:* impressions fell from ~2k to ~250 as posts became monthly report dumps; the best posts each led with one surprising number (`analysis/distribution/ENGAGEMENT_LEARNINGS.md`). *Revisit:* after two cycles of readings against that baseline.
 
 ## Sources and roadmap
 

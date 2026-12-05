@@ -17,6 +17,8 @@ only Schedule.
 
 ## 1. Plan and drafts
 
+- **Read `analysis/distribution/ENGAGEMENT_LEARNINGS.md` first.** It records what has reached people
+  and what this cycle is testing. After 7 days, add the cycle's readings there.
 - Themes come from stored dashboard cells (`web/public/data/*_table.json`): every number is a cell
   as displayed (`display` or `series_display`). Check the 30-day no-repeat against the slugs
   already in `analysis/distribution/output/x/*/`.
