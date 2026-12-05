@@ -578,6 +578,24 @@
       "authored_status": "active",
       "mismatch": false,
       "rule": "v3.1"
+    },
+    "force_fertiliser_subsidy_shortfall_fy27": {
+      "state": "active",
+      "verdict": "working",
+      "window": "in_window",
+      "instance_of": "ch_subsidy_receivable_working_capital",
+      "authored_status": "active",
+      "mismatch": false,
+      "rule": "v3.1"
+    },
+    "force_gst_rate_cut_vehicles_2025_09": {
+      "state": "active",
+      "verdict": "working",
+      "window": "in_window",
+      "instance_of": "ch_tax_price_cut_producer_output",
+      "authored_status": "active",
+      "mismatch": false,
+      "rule": "v3.1"
     }
   },
   "edge_states": {
@@ -868,6 +886,22 @@
       "polarity": "-",
       "from": "force_sci_ecb_refinancing_2026_09",
       "to": "e_S1_3_4"
+    },
+    "force_fertiliser_subsidy_shortfall_fy27__drives__e_S2_2_9_1": {
+      "state": "active",
+      "verdict": "working",
+      "type": "drives",
+      "polarity": "+",
+      "from": "force_fertiliser_subsidy_shortfall_fy27",
+      "to": "e_S2_2_9_1"
+    },
+    "force_gst_rate_cut_vehicles_2025_09__drives__e_S2_2_15": {
+      "state": "active",
+      "verdict": "working",
+      "type": "drives",
+      "polarity": "+",
+      "from": "force_gst_rate_cut_vehicles_2025_09",
+      "to": "e_S2_2_15"
     }
   },
   "loop_states": {
@@ -904,7 +938,9 @@
       "force_nbfc_regulatory_recovery",
       "force_msp_procurement_growth",
       "force_infra_cycle_maturing",
-      "force_eclgs5_guarantee_window"
+      "force_eclgs5_guarantee_window",
+      "force_fertiliser_subsidy_shortfall_fy27",
+      "force_gst_rate_cut_vehicles_2025_09"
     ],
     "binding_constraints": [
       "force_infra_cycle_maturing__suppresses__e_S2_2_18"
@@ -1349,6 +1385,42 @@
           "verdict": "faded"
         }
       }
+    },
+    "force_fertiliser_subsidy_shortfall_fy27": {
+      "verdict": "working",
+      "window": "in_window",
+      "in_doubt": false,
+      "edges": {
+        "force_fertiliser_subsidy_shortfall_fy27__drives__e_S2_2_9_1": {
+          "entity": "Fertiliser",
+          "type": "drives",
+          "growth": 68.66,
+          "baseline_kind": "parent",
+          "baseline_of": "Chemicals and Chemical Products",
+          "baseline": 22.98,
+          "gap_pp": 45.68,
+          "noise_pp": 5.63,
+          "verdict": "working"
+        }
+      }
+    },
+    "force_gst_rate_cut_vehicles_2025_09": {
+      "verdict": "working",
+      "window": "in_window",
+      "in_doubt": false,
+      "edges": {
+        "force_gst_rate_cut_vehicles_2025_09__drives__e_S2_2_15": {
+          "entity": "Vehicles, Vehicle Parts and Transport Equipment",
+          "type": "drives",
+          "growth": 34.52,
+          "baseline_kind": "parent",
+          "baseline_of": "Industry (Micro and Small, Medium and Large)",
+          "baseline": 18.1,
+          "gap_pp": 16.42,
+          "noise_pp": 2.04,
+          "verdict": "working"
+        }
+      }
     }
   },
   "explanation_coverage": {
@@ -1361,9 +1433,9 @@
       "structural": 1,
       "prices_activity": 0,
       "driver": 0,
-      "cause": 0,
+      "cause": 2,
       "relationship": 0,
-      "unexplained": 5,
+      "unexplained": 3,
       "unexplained_one_month_step": 1,
       "no_reading": 0
     },
@@ -1555,8 +1627,12 @@
         "threshold_pp": 6.11,
         "baseline_kind": "parent",
         "baseline_of": "Industry (Micro and Small, Medium and Large)",
-        "filed_under": "unexplained",
-        "also_holds": {},
+        "filed_under": "cause",
+        "also_holds": {
+          "cause": [
+            "force_gst_rate_cut_vehicles_2025_09"
+          ]
+        },
         "prices_activity": "does_not_hold",
         "prices_detail": {
           "nominal_change_pp": 7.54,
@@ -1574,8 +1650,12 @@
         "threshold_pp": 16.9,
         "baseline_kind": "parent",
         "baseline_of": "Chemicals and Chemical Products",
-        "filed_under": "unexplained",
-        "also_holds": {},
+        "filed_under": "cause",
+        "also_holds": {
+          "cause": [
+            "force_fertiliser_subsidy_shortfall_fy27"
+          ]
+        },
         "prices_activity": "does_not_hold",
         "prices_detail": {
           "nominal_change_pp": 15.54,

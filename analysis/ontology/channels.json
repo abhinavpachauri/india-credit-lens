@@ -460,6 +460,40 @@
       "distortion": false,
       "promoted_from": "S4 inference (source-verified)",
       "note": "Targets only products with an instance (NBFC consumer durables, 2026-12-05); add a product when a force instance needs it."
+    },
+    {
+      "id": "ch_subsidy_receivable_working_capital",
+      "label": "Subsidy budget shortfall → producers borrow against receivables",
+      "driver_type": "policy_action",
+      "source_concept": "policy:subsidy_budget",
+      "target_concepts": [
+        {
+          "product": "industry"
+        }
+      ],
+      "mechanism": "When a year's subsidy allocation runs short of what producers are owed (fertiliser makers sell below cost and claim the difference), payment lags sales and the receivable is funded with bank working-capital loans. The line rises with the receivable through the fiscal year and falls when the government settles at year-end.",
+      "polarity": "+",
+      "lifecycle": "conditional",
+      "distortion": false,
+      "promoted_from": "S4 inference (source-verified)",
+      "note": "Targets only products with an instance (SIBC Fertiliser, 2026-12-05); add a product when a force instance needs it."
+    },
+    {
+      "id": "ch_tax_price_cut_producer_output",
+      "label": "Tax-rate cut on goods → producers' output and working capital",
+      "driver_type": "policy_action",
+      "source_concept": "policy:tax_rate",
+      "target_concepts": [
+        {
+          "product": "industry"
+        }
+      ],
+      "mechanism": "A cut in the indirect tax rate on a class of goods lowers retail prices and lifts unit sales; producers raise output, carry more inventory and receivables, and add capacity, so bank credit to the producing industry builds over the following quarters rather than stepping on the effective date.",
+      "polarity": "+",
+      "lifecycle": "conditional",
+      "distortion": false,
+      "promoted_from": "S4 inference (source-verified)",
+      "note": "Producer side of a tax cut; the buyer side (financed purchases) is ch_tax_price_cut_financed_purchase. Targets only products with an instance (SIBC Vehicles, 2026-12-05)."
     }
   ]
 }

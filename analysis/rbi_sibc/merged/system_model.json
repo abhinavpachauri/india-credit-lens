@@ -11,7 +11,7 @@
     "behavioral_source_draft": "analysis/rbi_sibc/merged/system_model_v3_draft.json",
     "composition_spec_ref": "analysis/COMPOSITION_SPEC.md",
     "last_updated": "2026-12-05",
-    "update_note": "2026-12-05 L2a UPDATE for dataDate 2026-11-30 (October 2026 data). S3: 11 forces read; kcc_collateral_limit unclear → contradicted (its edge to Agriculture dormant → reversed; Agriculture −4.6 pp is filed as last year's +4.4% one-month step leaving the comparison, so the contradiction is read with that base in it), sci_ecb_refinancing_2026_09 active → faded (Shipping edge active → dormant: a one-off refinancing, as expected); vehicle_scrappage still contradicted. Edges 20 active / 14 dormant / 4 reversed → 19 / 12 / 7 (new reversals: PLI → Vehicles line, KCC → Agriculture, infrastructure repayment risk). Mix: basic metal, chemicals, food processing and textiles drifting → steered (toward Iron and Steel, Fertiliser, Edible Oils, Other Textiles). Coverage: 13 moves, 7 base effect, 1 structural, 5 unexplained (Food Credit −50.7 pp, Vehicles +8.9, Fertiliser +18.1, Petro Chemicals −18.6 one-month step, Power −2.5). No force authored in this pass: S4 for this period is pending (/s4-source). | Earlier: 2026-11-13 L2a UPDATE for dataDate 2026-10-30 (September 2026 data). S3: 7 forces working, 4 faded, kcc_collateral_limit contradicted → unclear, vehicle_scrappage_replacement working → contradicted (Vehicle Loans 15.5% vs Personal Loans 17.25%, gap −1.75 pp > noise 0.78; Personal Loans is lifted by gold loans, so read with care); edges 19 active, 14 dormant, 4 reversed (infrastructure repayment risk active → dormant). Mix: engineering and food processing steered → drifting. Coverage: 10 moves, 2 base effect, 2 structural, 6 unexplained (Social Infrastructure, Shipping, Glass, Advances against FDs, Agriculture, Non-food). S4 (analysis/s4_proposals/2026-10-30.json, 17 proposals, paid run approved): one force promoted by the editor (2026-11-13): force_sci_ecb_refinancing_2026_09 (Shipping −20.2 pp, SCI refinanced rupee loans with a US$100.4 mn ECB; RBI ECB borrower list, found by core/ecb_evidence.py). 4 triaged (3 expired, 1 not_a_force); Social Infrastructure sourced to PIB 6 Aug 2026 (JJM 2.0 releases) and held unpromoted: mostly reimbursement for past work, does not fit the move; Glass, Agriculture and Shipping searched, not found; 9 payments and cross-pipeline proposals not yet searched. | Earlier: 2026-10-10 (user-approved, no sourcing): added ECLGS 5.0 → Micro & Small and → Medium driver edges, read from the force's own description, so the v3.1 check can judge it. | Earlier: 2026-10-02 L2a UPDATE for dataDate 2026-09-30 (August 2026 data). S3: all 13 forces active, none mismatched; no edge changed state (the 7 reversed edges persist from July: unsecured cards/durables growing against force_rbi_unsecured_tightening, infrastructure growing against force_infra_cycle_maturing). Two mix regimes changed: basic metal drifting → steered (toward Iron and Steel, +9.57pp tilt) and food processing steered → drifting. S4 (2026-10-03, analysis/s4_proposals/2026-09-30.json, 25 proposals): honest null, no force promoted, by editor decision. 7 triaged (5 not_a_force, 1 duplicate, 1 expired); 2 sourced to official pages but held unpromoted because each predates the window and fits only through a response lag (#12 ATM fees, RBI 1 May 2025; #8 TReDS, notification 7 Nov 2024); 1 searched, not found; 3 NBFC-raised deferred to the NBFC August pass; 12 not yet searched. Open design question: S4's temporal rule cannot see medium-term or lagged causes (PLAN)."
+    "update_note": "2026-12-05 L2a UPDATE for dataDate 2026-11-30 (October 2026 data). S3: 11 forces read; kcc_collateral_limit unclear → contradicted (its edge to Agriculture dormant → reversed; Agriculture −4.6 pp is filed as last year's +4.4% one-month step leaving the comparison, so the contradiction is read with that base in it), sci_ecb_refinancing_2026_09 active → faded (Shipping edge active → dormant: a one-off refinancing, as expected); vehicle_scrappage still contradicted. Edges 20 active / 14 dormant / 4 reversed → 19 / 12 / 7 (new reversals: PLI → Vehicles line, KCC → Agriculture, infrastructure repayment risk). Mix: basic metal, chemicals, food processing and textiles drifting → steered (toward Iron and Steel, Fertiliser, Edible Oils, Other Textiles). Coverage: 13 moves, 7 base effect, 1 structural, 5 unexplained (Food Credit −50.7 pp, Vehicles +8.9, Fertiliser +18.1, Petro Chemicals −18.6 one-month step, Power −2.5). S4 (analysis/s4_proposals/2026-11-30.json, 15 proposals, paid run approved 2026-12-05): two forces promoted by the editor. force_fertiliser_subsidy_shortfall_fy27 (Fertiliser +18.1 pp; CareEdge RCF rationale 6 Oct 2026, report tier: FY27 subsidy budget of Rs 1.71 lakh crore may be inadequate, so makers borrow against subsidy receivables; new timing rule budget_year). force_gst_rate_cut_vehicles_2025_09 (Vehicles +8.9 pp; PIB 2163555, GST 28% to 18% on small cars and motorcycles, 22 Sep 2025; producer-side channel, eligibility timing 3/24 by editor decision; found while sourcing #0). Food Credit -50.7 pp triaged seasonality: credit rose 28% to a record Rs 1.23 lakh crore, against last October's larger kharif step (+65%). Petro Chemicals -18.6 pp not found: customs exemption on petrochemicals (PIB, 2 Apr - 15 Jul 2026) sourced but held (ended before the move); OPaL's debt-prepaying NCDs came 20 Nov 2026 (lead for November). Power deferred (small giveback after September). Coverage gap found: Food Credit's seasonal step was filed unexplained, not base effect. | Earlier: 2026-11-13 L2a UPDATE for dataDate 2026-10-30 (September 2026 data). S3: 7 forces working, 4 faded, kcc_collateral_limit contradicted → unclear, vehicle_scrappage_replacement working → contradicted (Vehicle Loans 15.5% vs Personal Loans 17.25%, gap −1.75 pp > noise 0.78; Personal Loans is lifted by gold loans, so read with care); edges 19 active, 14 dormant, 4 reversed (infrastructure repayment risk active → dormant). Mix: engineering and food processing steered → drifting. Coverage: 10 moves, 2 base effect, 2 structural, 6 unexplained (Social Infrastructure, Shipping, Glass, Advances against FDs, Agriculture, Non-food). S4 (analysis/s4_proposals/2026-10-30.json, 17 proposals, paid run approved): one force promoted by the editor (2026-11-13): force_sci_ecb_refinancing_2026_09 (Shipping −20.2 pp, SCI refinanced rupee loans with a US$100.4 mn ECB; RBI ECB borrower list, found by core/ecb_evidence.py). 4 triaged (3 expired, 1 not_a_force); Social Infrastructure sourced to PIB 6 Aug 2026 (JJM 2.0 releases) and held unpromoted: mostly reimbursement for past work, does not fit the move; Glass, Agriculture and Shipping searched, not found; 9 payments and cross-pipeline proposals not yet searched. | Earlier: 2026-10-10 (user-approved, no sourcing): added ECLGS 5.0 → Micro & Small and → Medium driver edges, read from the force's own description, so the v3.1 check can judge it. | Earlier: 2026-10-02 L2a UPDATE for dataDate 2026-09-30 (August 2026 data). S3: all 13 forces active, none mismatched; no edge changed state (the 7 reversed edges persist from July: unsecured cards/durables growing against force_rbi_unsecured_tightening, infrastructure growing against force_infra_cycle_maturing). Two mix regimes changed: basic metal drifting → steered (toward Iron and Steel, +9.57pp tilt) and food processing steered → drifting. S4 (2026-10-03, analysis/s4_proposals/2026-09-30.json, 25 proposals): honest null, no force promoted, by editor decision. 7 triaged (5 not_a_force, 1 duplicate, 1 expired); 2 sourced to official pages but held unpromoted because each predates the window and fits only through a response lag (#12 ATM fees, RBI 1 May 2025; #8 TReDS, notification 7 Nov 2024); 1 searched, not found; 3 NBFC-raised deferred to the NBFC August pass; 12 not yet searched. Open design question: S4's temporal rule cannot see medium-term or lagged causes (PLAN)."
   },
   "nodes": [
     {
@@ -4290,6 +4290,26 @@
       "mechanism": "Rupee loans refinanced offshore are repaid to domestic banks, so Shipping's outstanding falls against Services in the month",
       "id": "force_sci_ecb_refinancing_2026_09__suppresses__e_S1_3_4",
       "channel": "ch_offshore_refinancing"
+    },
+    {
+      "from": "force_fertiliser_subsidy_shortfall_fy27",
+      "to": "e_S2_2_9_1",
+      "type": "drives",
+      "polarity": "+",
+      "scope": "inter_group",
+      "mechanism": "Unpaid subsidy is funded with bank working capital, so Fertiliser credit builds against Chemicals while payments lag",
+      "id": "force_fertiliser_subsidy_shortfall_fy27__drives__e_S2_2_9_1",
+      "channel": "ch_subsidy_receivable_working_capital"
+    },
+    {
+      "from": "force_gst_rate_cut_vehicles_2025_09",
+      "to": "e_S2_2_15",
+      "type": "drives",
+      "polarity": "+",
+      "scope": "inter_group",
+      "mechanism": "Higher vehicle sales after the GST cut raise makers' output, inventory and capacity, building their bank credit faster than industry's",
+      "id": "force_gst_rate_cut_vehicles_2025_09__drives__e_S2_2_15",
+      "channel": "ch_tax_price_cut_producer_output"
     }
   ],
   "force_instances": [
@@ -4683,6 +4703,64 @@
       "starts": "2026-09-01",
       "delay_months": 0,
       "fades_after_months": 1
+    },
+    {
+      "id": "force_fertiliser_subsidy_shortfall_fy27",
+      "tier": "force_instance",
+      "force_type": "policy_action",
+      "label": "FY27 fertiliser subsidy budget short of the bill (₹1.71 lakh crore, from Apr 2026)",
+      "description": "The FY27 fertiliser subsidy budget of ₹1.71 lakh crore looks inadequate as fertiliser and raw-material prices rose. Subsidy payments lag sales, and fertiliser makers fund the growing subsidy receivable with short-term bank borrowing, so SIBC's Fertiliser line builds through the fiscal year and should fall when the government settles at year-end.",
+      "non_observable_reason": "A government payment lag; SIBC reports bank credit to the sector, not subsidy receivables or releases",
+      "claim_type": "inference",
+      "domain": "industry",
+      "signal_evidence": [
+        "sibc-chemicals-sub-yoy-scan",
+        "sibc-chemicals-sub-acceleration",
+        "sibc-chemicals-sub-allocation"
+      ],
+      "source": "CareEdge Ratings — Rashtriya Chemicals and Fertilizers Limited, rating rationale, 6 October 2026",
+      "source_url": "https://www.careratings.com/upload/CompanyFiles/PR/202610121001_Rashtriya_Chemicals_and_Fertilizers_Limited.pdf",
+      "source_verified_date": "2026-12-05",
+      "source_excerpt": "FY27 fertilizer subsidy budget of ₹1.71 lakh crore may remain inadequate in view of significant increase in fertilizer and raw material prices",
+      "source_rationale": "Report tier (rating agency), not official: a forward view (\"may remain inadequate\"), promoted by the editor 2026-12-05 (S4 proposal analysis/s4_proposals/2026-11-30.json #5). The same note: \"Lower subsidy budget may lead to companies resorting to higher short-term borrowings to fund the extended subsidy receivables\"; RCF's working-capital borrowing rose from ~₹1,205 crore to ~₹2,158 crore over FY26 with subsidy receivables. Fit: SIBC Fertiliser rose every month from Apr 2026 (₹31,761 crore) to Oct 2026 (₹53,526 crore, +68.7% YoY), after a −22.2% fall in Mar 2026 consistent with year-end settlement. No official source found: the '₹5,500 crore special banking arrangement' results are a 2013 story. Upgrade to an official source (supplementary grants, PIB) when one appears. Timing: budget_year (starts 1 Apr 2026, delay 1, 12 months).",
+      "status": "active",
+      "instance_of": "ch_subsidy_receivable_working_capital",
+      "scope_entities": [
+        "icl:sibc/Statement2/2.9.1"
+      ],
+      "timing_rule": "budget_year",
+      "starts": "2026-04-01",
+      "delay_months": 1,
+      "fades_after_months": 12
+    },
+    {
+      "id": "force_gst_rate_cut_vehicles_2025_09",
+      "tier": "force_instance",
+      "force_type": "policy_action",
+      "label": "GST cut on small cars, motorcycles ≤350cc, buses and trucks, 28% → 18% (22 Sep 2025)",
+      "description": "GST 2.0 cut the rate on small cars and motorcycles up to 350cc (and on buses and trucks) from 28% to 18%, effective 22 September 2025. Vehicle sales stepped up and stayed high through 2026, and makers raised output, inventory and capacity, so bank credit to vehicle and parts manufacturers built over the following quarters.",
+      "non_observable_reason": "A tax-rate change; SIBC reports bank credit to the industry, not prices or unit sales",
+      "claim_type": "inference",
+      "domain": "industry",
+      "signal_evidence": [
+        "sibc-industry-type-yoy-scan",
+        "sibc-industry-type-acceleration",
+        "sibc-industry-type-allocation"
+      ],
+      "source": "PIB, Ministry of Finance — GST rate rationalisation (Press Release ID 2163555)",
+      "source_url": "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2163555",
+      "source_verified_date": "2026-12-05",
+      "source_excerpt": "Reduction of GST from 28% to 18% on Small Cars and Motorcycles equal to or below 350cc",
+      "source_rationale": "Same instrument as NBFC's force_gst_rate_cut_durables_2025_09, verified on the PIB page by fetch 2026-12-05; found while sourcing S4 proposal analysis/s4_proposals/2026-11-30.json #0 and promoted by the editor 2026-12-05. SIAM's releases credit the GST cut for record vehicle sales (passenger vehicles up ~27-37% YoY in several 2026 months). Fit: SIBC Vehicles, Vehicle Parts and Transport Equipment YoY 12.6% (Sep 2025) → 19.0% (Dec 2025) → 34.5% (Oct 2026). Timing differs from price_step on purpose (editor decision): buyers step on the effective date, but producers' credit builds as output and capacity follow, so the eligibility-rule numbers (delay 3, visible 24) are used; this is the producer side, not the financed-purchase side.",
+      "status": "active",
+      "instance_of": "ch_tax_price_cut_producer_output",
+      "scope_entities": [
+        "icl:sibc/Statement2/2.15"
+      ],
+      "timing_rule": "eligibility",
+      "starts": "2025-09-22",
+      "delay_months": 3,
+      "fades_after_months": 24
     }
   ],
   "loops": [

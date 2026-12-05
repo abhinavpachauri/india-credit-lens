@@ -3445,6 +3445,1071 @@
       "rule": "R2_shared_channel",
       "type": "co_driven",
       "priority": 3,
+      "group": "R2:ch_subsidy_receivable_working_capital",
+      "from": "icl:rbi_bankwise/credit/industry",
+      "to": "icl:nbfc//2",
+      "shared": {
+        "channel": "ch_subsidy_receivable_working_capital",
+        "product_a": "industry",
+        "product_b": "industry"
+      },
+      "rationale": "both products are targets of channel ch_subsidy_receivable_working_capital",
+      "status": "candidate"
+    },
+    {
+      "rule": "R2_shared_channel",
+      "type": "co_driven",
+      "priority": 3,
+      "group": "R2:ch_subsidy_receivable_working_capital",
+      "from": "icl:rbi_bankwise/credit/industry",
+      "to": "icl:sibc/Statement1/2",
+      "shared": {
+        "channel": "ch_subsidy_receivable_working_capital",
+        "product_a": "industry",
+        "product_b": "industry"
+      },
+      "rationale": "both products are targets of channel ch_subsidy_receivable_working_capital",
+      "status": "candidate"
+    },
+    {
+      "rule": "R2_shared_channel",
+      "type": "co_driven",
+      "priority": 3,
+      "group": "R2:ch_subsidy_receivable_working_capital",
+      "from": "icl:rbi_bankwise/credit/industry",
+      "to": "icl:sibc/Statement2/2.1",
+      "shared": {
+        "channel": "ch_subsidy_receivable_working_capital",
+        "product_a": "industry",
+        "product_b": "industry"
+      },
+      "rationale": "both products are targets of channel ch_subsidy_receivable_working_capital",
+      "status": "candidate"
+    },
+    {
+      "rule": "R2_shared_channel",
+      "type": "co_driven",
+      "priority": 3,
+      "group": "R2:ch_subsidy_receivable_working_capital",
+      "from": "icl:rbi_bankwise/credit/industry",
+      "to": "icl:sibc/Statement2/2.10",
+      "shared": {
+        "channel": "ch_subsidy_receivable_working_capital",
+        "product_a": "industry",
+        "product_b": "industry"
+      },
+      "rationale": "both products are targets of channel ch_subsidy_receivable_working_capital",
+      "status": "candidate"
+    },
+    {
+      "rule": "R2_shared_channel",
+      "type": "co_driven",
+      "priority": 3,
+      "group": "R2:ch_subsidy_receivable_working_capital",
+      "from": "icl:rbi_bankwise/credit/industry",
+      "to": "icl:sibc/Statement2/2.11",
+      "shared": {
+        "channel": "ch_subsidy_receivable_working_capital",
+        "product_a": "industry",
+        "product_b": "industry"
+      },
+      "rationale": "both products are targets of channel ch_subsidy_receivable_working_capital",
+      "status": "candidate"
+    },
+    {
+      "rule": "R2_shared_channel",
+      "type": "co_driven",
+      "priority": 3,
+      "group": "R2:ch_subsidy_receivable_working_capital",
+      "from": "icl:rbi_bankwise/credit/industry",
+      "to": "icl:sibc/Statement2/2.12",
+      "shared": {
+        "channel": "ch_subsidy_receivable_working_capital",
+        "product_a": "industry",
+        "product_b": "industry"
+      },
+      "rationale": "both products are targets of channel ch_subsidy_receivable_working_capital",
+      "status": "candidate"
+    },
+    {
+      "rule": "R2_shared_channel",
+      "type": "co_driven",
+      "priority": 3,
+      "group": "R2:ch_subsidy_receivable_working_capital",
+      "from": "icl:rbi_bankwise/credit/industry",
+      "to": "icl:sibc/Statement2/2.13",
+      "shared": {
+        "channel": "ch_subsidy_receivable_working_capital",
+        "product_a": "industry",
+        "product_b": "industry"
+      },
+      "rationale": "both products are targets of channel ch_subsidy_receivable_working_capital",
+      "status": "candidate"
+    },
+    {
+      "rule": "R2_shared_channel",
+      "type": "co_driven",
+      "priority": 3,
+      "group": "R2:ch_subsidy_receivable_working_capital",
+      "from": "icl:rbi_bankwise/credit/industry",
+      "to": "icl:sibc/Statement2/2.13.1",
+      "shared": {
+        "channel": "ch_subsidy_receivable_working_capital",
+        "product_a": "industry",
+        "product_b": "industry"
+      },
+      "rationale": "both products are targets of channel ch_subsidy_receivable_working_capital",
+      "status": "candidate"
+    },
+    {
+      "rule": "R2_shared_channel",
+      "type": "co_driven",
+      "priority": 3,
+      "group": "R2:ch_subsidy_receivable_working_capital",
+      "from": "icl:rbi_bankwise/credit/industry",
+      "to": "icl:sibc/Statement2/2.13.2",
+      "shared": {
+        "channel": "ch_subsidy_receivable_working_capital",
+        "product_a": "industry",
+        "product_b": "industry"
+      },
+      "rationale": "both products are targets of channel ch_subsidy_receivable_working_capital",
+      "status": "candidate"
+    },
+    {
+      "rule": "R2_shared_channel",
+      "type": "co_driven",
+      "priority": 3,
+      "group": "R2:ch_subsidy_receivable_working_capital",
+      "from": "icl:rbi_bankwise/credit/industry",
+      "to": "icl:sibc/Statement2/2.14",
+      "shared": {
+        "channel": "ch_subsidy_receivable_working_capital",
+        "product_a": "industry",
+        "product_b": "industry"
+      },
+      "rationale": "both products are targets of channel ch_subsidy_receivable_working_capital",
+      "status": "candidate"
+    },
+    {
+      "rule": "R2_shared_channel",
+      "type": "co_driven",
+      "priority": 3,
+      "group": "R2:ch_subsidy_receivable_working_capital",
+      "from": "icl:rbi_bankwise/credit/industry",
+      "to": "icl:sibc/Statement2/2.14.1",
+      "shared": {
+        "channel": "ch_subsidy_receivable_working_capital",
+        "product_a": "industry",
+        "product_b": "industry"
+      },
+      "rationale": "both products are targets of channel ch_subsidy_receivable_working_capital",
+      "status": "candidate"
+    },
+    {
+      "rule": "R2_shared_channel",
+      "type": "co_driven",
+      "priority": 3,
+      "group": "R2:ch_subsidy_receivable_working_capital",
+      "from": "icl:rbi_bankwise/credit/industry",
+      "to": "icl:sibc/Statement2/2.14.2",
+      "shared": {
+        "channel": "ch_subsidy_receivable_working_capital",
+        "product_a": "industry",
+        "product_b": "industry"
+      },
+      "rationale": "both products are targets of channel ch_subsidy_receivable_working_capital",
+      "status": "candidate"
+    },
+    {
+      "rule": "R2_shared_channel",
+      "type": "co_driven",
+      "priority": 3,
+      "group": "R2:ch_subsidy_receivable_working_capital",
+      "from": "icl:rbi_bankwise/credit/industry",
+      "to": "icl:sibc/Statement2/2.15",
+      "shared": {
+        "channel": "ch_subsidy_receivable_working_capital",
+        "product_a": "industry",
+        "product_b": "industry"
+      },
+      "rationale": "both products are targets of channel ch_subsidy_receivable_working_capital",
+      "status": "candidate"
+    },
+    {
+      "rule": "R2_shared_channel",
+      "type": "co_driven",
+      "priority": 3,
+      "group": "R2:ch_subsidy_receivable_working_capital",
+      "from": "icl:rbi_bankwise/credit/industry",
+      "to": "icl:sibc/Statement2/2.16",
+      "shared": {
+        "channel": "ch_subsidy_receivable_working_capital",
+        "product_a": "industry",
+        "product_b": "industry"
+      },
+      "rationale": "both products are targets of channel ch_subsidy_receivable_working_capital",
+      "status": "candidate"
+    },
+    {
+      "rule": "R2_shared_channel",
+      "type": "co_driven",
+      "priority": 3,
+      "group": "R2:ch_subsidy_receivable_working_capital",
+      "from": "icl:rbi_bankwise/credit/industry",
+      "to": "icl:sibc/Statement2/2.17",
+      "shared": {
+        "channel": "ch_subsidy_receivable_working_capital",
+        "product_a": "industry",
+        "product_b": "industry"
+      },
+      "rationale": "both products are targets of channel ch_subsidy_receivable_working_capital",
+      "status": "candidate"
+    },
+    {
+      "rule": "R2_shared_channel",
+      "type": "co_driven",
+      "priority": 3,
+      "group": "R2:ch_subsidy_receivable_working_capital",
+      "from": "icl:rbi_bankwise/credit/industry",
+      "to": "icl:sibc/Statement2/2.19",
+      "shared": {
+        "channel": "ch_subsidy_receivable_working_capital",
+        "product_a": "industry",
+        "product_b": "industry"
+      },
+      "rationale": "both products are targets of channel ch_subsidy_receivable_working_capital",
+      "status": "candidate"
+    },
+    {
+      "rule": "R2_shared_channel",
+      "type": "co_driven",
+      "priority": 3,
+      "group": "R2:ch_subsidy_receivable_working_capital",
+      "from": "icl:rbi_bankwise/credit/industry",
+      "to": "icl:sibc/Statement2/2.2",
+      "shared": {
+        "channel": "ch_subsidy_receivable_working_capital",
+        "product_a": "industry",
+        "product_b": "industry"
+      },
+      "rationale": "both products are targets of channel ch_subsidy_receivable_working_capital",
+      "status": "candidate"
+    },
+    {
+      "rule": "R2_shared_channel",
+      "type": "co_driven",
+      "priority": 3,
+      "group": "R2:ch_subsidy_receivable_working_capital",
+      "from": "icl:rbi_bankwise/credit/industry",
+      "to": "icl:sibc/Statement2/2.2.1",
+      "shared": {
+        "channel": "ch_subsidy_receivable_working_capital",
+        "product_a": "industry",
+        "product_b": "industry"
+      },
+      "rationale": "both products are targets of channel ch_subsidy_receivable_working_capital",
+      "status": "candidate"
+    },
+    {
+      "rule": "R2_shared_channel",
+      "type": "co_driven",
+      "priority": 3,
+      "group": "R2:ch_subsidy_receivable_working_capital",
+      "from": "icl:rbi_bankwise/credit/industry",
+      "to": "icl:sibc/Statement2/2.2.2",
+      "shared": {
+        "channel": "ch_subsidy_receivable_working_capital",
+        "product_a": "industry",
+        "product_b": "industry"
+      },
+      "rationale": "both products are targets of channel ch_subsidy_receivable_working_capital",
+      "status": "candidate"
+    },
+    {
+      "rule": "R2_shared_channel",
+      "type": "co_driven",
+      "priority": 3,
+      "group": "R2:ch_subsidy_receivable_working_capital",
+      "from": "icl:rbi_bankwise/credit/industry",
+      "to": "icl:sibc/Statement2/2.2.3",
+      "shared": {
+        "channel": "ch_subsidy_receivable_working_capital",
+        "product_a": "industry",
+        "product_b": "industry"
+      },
+      "rationale": "both products are targets of channel ch_subsidy_receivable_working_capital",
+      "status": "candidate"
+    },
+    {
+      "rule": "R2_shared_channel",
+      "type": "co_driven",
+      "priority": 3,
+      "group": "R2:ch_subsidy_receivable_working_capital",
+      "from": "icl:rbi_bankwise/credit/industry",
+      "to": "icl:sibc/Statement2/2.2.4",
+      "shared": {
+        "channel": "ch_subsidy_receivable_working_capital",
+        "product_a": "industry",
+        "product_b": "industry"
+      },
+      "rationale": "both products are targets of channel ch_subsidy_receivable_working_capital",
+      "status": "candidate"
+    },
+    {
+      "rule": "R2_shared_channel",
+      "type": "co_driven",
+      "priority": 3,
+      "group": "R2:ch_subsidy_receivable_working_capital",
+      "from": "icl:rbi_bankwise/credit/industry",
+      "to": "icl:sibc/Statement2/2.3",
+      "shared": {
+        "channel": "ch_subsidy_receivable_working_capital",
+        "product_a": "industry",
+        "product_b": "industry"
+      },
+      "rationale": "both products are targets of channel ch_subsidy_receivable_working_capital",
+      "status": "candidate"
+    },
+    {
+      "rule": "R2_shared_channel",
+      "type": "co_driven",
+      "priority": 3,
+      "group": "R2:ch_subsidy_receivable_working_capital",
+      "from": "icl:rbi_bankwise/credit/industry",
+      "to": "icl:sibc/Statement2/2.4",
+      "shared": {
+        "channel": "ch_subsidy_receivable_working_capital",
+        "product_a": "industry",
+        "product_b": "industry"
+      },
+      "rationale": "both products are targets of channel ch_subsidy_receivable_working_capital",
+      "status": "candidate"
+    },
+    {
+      "rule": "R2_shared_channel",
+      "type": "co_driven",
+      "priority": 3,
+      "group": "R2:ch_subsidy_receivable_working_capital",
+      "from": "icl:rbi_bankwise/credit/industry",
+      "to": "icl:sibc/Statement2/2.4.1",
+      "shared": {
+        "channel": "ch_subsidy_receivable_working_capital",
+        "product_a": "industry",
+        "product_b": "industry"
+      },
+      "rationale": "both products are targets of channel ch_subsidy_receivable_working_capital",
+      "status": "candidate"
+    },
+    {
+      "rule": "R2_shared_channel",
+      "type": "co_driven",
+      "priority": 3,
+      "group": "R2:ch_subsidy_receivable_working_capital",
+      "from": "icl:rbi_bankwise/credit/industry",
+      "to": "icl:sibc/Statement2/2.4.2",
+      "shared": {
+        "channel": "ch_subsidy_receivable_working_capital",
+        "product_a": "industry",
+        "product_b": "industry"
+      },
+      "rationale": "both products are targets of channel ch_subsidy_receivable_working_capital",
+      "status": "candidate"
+    },
+    {
+      "rule": "R2_shared_channel",
+      "type": "co_driven",
+      "priority": 3,
+      "group": "R2:ch_subsidy_receivable_working_capital",
+      "from": "icl:rbi_bankwise/credit/industry",
+      "to": "icl:sibc/Statement2/2.4.3",
+      "shared": {
+        "channel": "ch_subsidy_receivable_working_capital",
+        "product_a": "industry",
+        "product_b": "industry"
+      },
+      "rationale": "both products are targets of channel ch_subsidy_receivable_working_capital",
+      "status": "candidate"
+    },
+    {
+      "rule": "R2_shared_channel",
+      "type": "co_driven",
+      "priority": 3,
+      "group": "R2:ch_subsidy_receivable_working_capital",
+      "from": "icl:rbi_bankwise/credit/industry",
+      "to": "icl:sibc/Statement2/2.4.4",
+      "shared": {
+        "channel": "ch_subsidy_receivable_working_capital",
+        "product_a": "industry",
+        "product_b": "industry"
+      },
+      "rationale": "both products are targets of channel ch_subsidy_receivable_working_capital",
+      "status": "candidate"
+    },
+    {
+      "rule": "R2_shared_channel",
+      "type": "co_driven",
+      "priority": 3,
+      "group": "R2:ch_subsidy_receivable_working_capital",
+      "from": "icl:rbi_bankwise/credit/industry",
+      "to": "icl:sibc/Statement2/2.5",
+      "shared": {
+        "channel": "ch_subsidy_receivable_working_capital",
+        "product_a": "industry",
+        "product_b": "industry"
+      },
+      "rationale": "both products are targets of channel ch_subsidy_receivable_working_capital",
+      "status": "candidate"
+    },
+    {
+      "rule": "R2_shared_channel",
+      "type": "co_driven",
+      "priority": 3,
+      "group": "R2:ch_subsidy_receivable_working_capital",
+      "from": "icl:rbi_bankwise/credit/industry",
+      "to": "icl:sibc/Statement2/2.6",
+      "shared": {
+        "channel": "ch_subsidy_receivable_working_capital",
+        "product_a": "industry",
+        "product_b": "industry"
+      },
+      "rationale": "both products are targets of channel ch_subsidy_receivable_working_capital",
+      "status": "candidate"
+    },
+    {
+      "rule": "R2_shared_channel",
+      "type": "co_driven",
+      "priority": 3,
+      "group": "R2:ch_subsidy_receivable_working_capital",
+      "from": "icl:rbi_bankwise/credit/industry",
+      "to": "icl:sibc/Statement2/2.7",
+      "shared": {
+        "channel": "ch_subsidy_receivable_working_capital",
+        "product_a": "industry",
+        "product_b": "industry"
+      },
+      "rationale": "both products are targets of channel ch_subsidy_receivable_working_capital",
+      "status": "candidate"
+    },
+    {
+      "rule": "R2_shared_channel",
+      "type": "co_driven",
+      "priority": 3,
+      "group": "R2:ch_subsidy_receivable_working_capital",
+      "from": "icl:rbi_bankwise/credit/industry",
+      "to": "icl:sibc/Statement2/2.8",
+      "shared": {
+        "channel": "ch_subsidy_receivable_working_capital",
+        "product_a": "industry",
+        "product_b": "industry"
+      },
+      "rationale": "both products are targets of channel ch_subsidy_receivable_working_capital",
+      "status": "candidate"
+    },
+    {
+      "rule": "R2_shared_channel",
+      "type": "co_driven",
+      "priority": 3,
+      "group": "R2:ch_subsidy_receivable_working_capital",
+      "from": "icl:rbi_bankwise/credit/industry",
+      "to": "icl:sibc/Statement2/2.9",
+      "shared": {
+        "channel": "ch_subsidy_receivable_working_capital",
+        "product_a": "industry",
+        "product_b": "industry"
+      },
+      "rationale": "both products are targets of channel ch_subsidy_receivable_working_capital",
+      "status": "candidate"
+    },
+    {
+      "rule": "R2_shared_channel",
+      "type": "co_driven",
+      "priority": 3,
+      "group": "R2:ch_subsidy_receivable_working_capital",
+      "from": "icl:rbi_bankwise/credit/industry",
+      "to": "icl:sibc/Statement2/2.9.1",
+      "shared": {
+        "channel": "ch_subsidy_receivable_working_capital",
+        "product_a": "industry",
+        "product_b": "industry"
+      },
+      "rationale": "both products are targets of channel ch_subsidy_receivable_working_capital",
+      "status": "candidate"
+    },
+    {
+      "rule": "R2_shared_channel",
+      "type": "co_driven",
+      "priority": 3,
+      "group": "R2:ch_subsidy_receivable_working_capital",
+      "from": "icl:rbi_bankwise/credit/industry",
+      "to": "icl:sibc/Statement2/2.9.2",
+      "shared": {
+        "channel": "ch_subsidy_receivable_working_capital",
+        "product_a": "industry",
+        "product_b": "industry"
+      },
+      "rationale": "both products are targets of channel ch_subsidy_receivable_working_capital",
+      "status": "candidate"
+    },
+    {
+      "rule": "R2_shared_channel",
+      "type": "co_driven",
+      "priority": 3,
+      "group": "R2:ch_subsidy_receivable_working_capital",
+      "from": "icl:rbi_bankwise/credit/industry",
+      "to": "icl:sibc/Statement2/2.9.3",
+      "shared": {
+        "channel": "ch_subsidy_receivable_working_capital",
+        "product_a": "industry",
+        "product_b": "industry"
+      },
+      "rationale": "both products are targets of channel ch_subsidy_receivable_working_capital",
+      "status": "candidate"
+    },
+    {
+      "rule": "R2_shared_channel",
+      "type": "co_driven",
+      "priority": 3,
+      "group": "R2:ch_subsidy_receivable_working_capital",
+      "from": "icl:rbi_bankwise/credit/industry",
+      "to": "icl:sibc/Statement2/2.9.4",
+      "shared": {
+        "channel": "ch_subsidy_receivable_working_capital",
+        "product_a": "industry",
+        "product_b": "industry"
+      },
+      "rationale": "both products are targets of channel ch_subsidy_receivable_working_capital",
+      "status": "candidate"
+    },
+    {
+      "rule": "R2_shared_channel",
+      "type": "co_driven",
+      "priority": 3,
+      "group": "R2:ch_subsidy_receivable_working_capital",
+      "from": "icl:sibc/Statement1/2",
+      "to": "icl:nbfc//2",
+      "shared": {
+        "channel": "ch_subsidy_receivable_working_capital",
+        "product_a": "industry",
+        "product_b": "industry"
+      },
+      "rationale": "both products are targets of channel ch_subsidy_receivable_working_capital",
+      "status": "candidate"
+    },
+    {
+      "rule": "R2_shared_channel",
+      "type": "co_driven",
+      "priority": 3,
+      "group": "R2:ch_subsidy_receivable_working_capital",
+      "from": "icl:sibc/Statement2/2.1",
+      "to": "icl:nbfc//2",
+      "shared": {
+        "channel": "ch_subsidy_receivable_working_capital",
+        "product_a": "industry",
+        "product_b": "industry"
+      },
+      "rationale": "both products are targets of channel ch_subsidy_receivable_working_capital",
+      "status": "candidate"
+    },
+    {
+      "rule": "R2_shared_channel",
+      "type": "co_driven",
+      "priority": 3,
+      "group": "R2:ch_subsidy_receivable_working_capital",
+      "from": "icl:sibc/Statement2/2.10",
+      "to": "icl:nbfc//2",
+      "shared": {
+        "channel": "ch_subsidy_receivable_working_capital",
+        "product_a": "industry",
+        "product_b": "industry"
+      },
+      "rationale": "both products are targets of channel ch_subsidy_receivable_working_capital",
+      "status": "candidate"
+    },
+    {
+      "rule": "R2_shared_channel",
+      "type": "co_driven",
+      "priority": 3,
+      "group": "R2:ch_subsidy_receivable_working_capital",
+      "from": "icl:sibc/Statement2/2.11",
+      "to": "icl:nbfc//2",
+      "shared": {
+        "channel": "ch_subsidy_receivable_working_capital",
+        "product_a": "industry",
+        "product_b": "industry"
+      },
+      "rationale": "both products are targets of channel ch_subsidy_receivable_working_capital",
+      "status": "candidate"
+    },
+    {
+      "rule": "R2_shared_channel",
+      "type": "co_driven",
+      "priority": 3,
+      "group": "R2:ch_subsidy_receivable_working_capital",
+      "from": "icl:sibc/Statement2/2.12",
+      "to": "icl:nbfc//2",
+      "shared": {
+        "channel": "ch_subsidy_receivable_working_capital",
+        "product_a": "industry",
+        "product_b": "industry"
+      },
+      "rationale": "both products are targets of channel ch_subsidy_receivable_working_capital",
+      "status": "candidate"
+    },
+    {
+      "rule": "R2_shared_channel",
+      "type": "co_driven",
+      "priority": 3,
+      "group": "R2:ch_subsidy_receivable_working_capital",
+      "from": "icl:sibc/Statement2/2.13",
+      "to": "icl:nbfc//2",
+      "shared": {
+        "channel": "ch_subsidy_receivable_working_capital",
+        "product_a": "industry",
+        "product_b": "industry"
+      },
+      "rationale": "both products are targets of channel ch_subsidy_receivable_working_capital",
+      "status": "candidate"
+    },
+    {
+      "rule": "R2_shared_channel",
+      "type": "co_driven",
+      "priority": 3,
+      "group": "R2:ch_subsidy_receivable_working_capital",
+      "from": "icl:sibc/Statement2/2.13.1",
+      "to": "icl:nbfc//2",
+      "shared": {
+        "channel": "ch_subsidy_receivable_working_capital",
+        "product_a": "industry",
+        "product_b": "industry"
+      },
+      "rationale": "both products are targets of channel ch_subsidy_receivable_working_capital",
+      "status": "candidate"
+    },
+    {
+      "rule": "R2_shared_channel",
+      "type": "co_driven",
+      "priority": 3,
+      "group": "R2:ch_subsidy_receivable_working_capital",
+      "from": "icl:sibc/Statement2/2.13.2",
+      "to": "icl:nbfc//2",
+      "shared": {
+        "channel": "ch_subsidy_receivable_working_capital",
+        "product_a": "industry",
+        "product_b": "industry"
+      },
+      "rationale": "both products are targets of channel ch_subsidy_receivable_working_capital",
+      "status": "candidate"
+    },
+    {
+      "rule": "R2_shared_channel",
+      "type": "co_driven",
+      "priority": 3,
+      "group": "R2:ch_subsidy_receivable_working_capital",
+      "from": "icl:sibc/Statement2/2.14",
+      "to": "icl:nbfc//2",
+      "shared": {
+        "channel": "ch_subsidy_receivable_working_capital",
+        "product_a": "industry",
+        "product_b": "industry"
+      },
+      "rationale": "both products are targets of channel ch_subsidy_receivable_working_capital",
+      "status": "candidate"
+    },
+    {
+      "rule": "R2_shared_channel",
+      "type": "co_driven",
+      "priority": 3,
+      "group": "R2:ch_subsidy_receivable_working_capital",
+      "from": "icl:sibc/Statement2/2.14.1",
+      "to": "icl:nbfc//2",
+      "shared": {
+        "channel": "ch_subsidy_receivable_working_capital",
+        "product_a": "industry",
+        "product_b": "industry"
+      },
+      "rationale": "both products are targets of channel ch_subsidy_receivable_working_capital",
+      "status": "candidate"
+    },
+    {
+      "rule": "R2_shared_channel",
+      "type": "co_driven",
+      "priority": 3,
+      "group": "R2:ch_subsidy_receivable_working_capital",
+      "from": "icl:sibc/Statement2/2.14.2",
+      "to": "icl:nbfc//2",
+      "shared": {
+        "channel": "ch_subsidy_receivable_working_capital",
+        "product_a": "industry",
+        "product_b": "industry"
+      },
+      "rationale": "both products are targets of channel ch_subsidy_receivable_working_capital",
+      "status": "candidate"
+    },
+    {
+      "rule": "R2_shared_channel",
+      "type": "co_driven",
+      "priority": 3,
+      "group": "R2:ch_subsidy_receivable_working_capital",
+      "from": "icl:sibc/Statement2/2.15",
+      "to": "icl:nbfc//2",
+      "shared": {
+        "channel": "ch_subsidy_receivable_working_capital",
+        "product_a": "industry",
+        "product_b": "industry"
+      },
+      "rationale": "both products are targets of channel ch_subsidy_receivable_working_capital",
+      "status": "candidate"
+    },
+    {
+      "rule": "R2_shared_channel",
+      "type": "co_driven",
+      "priority": 3,
+      "group": "R2:ch_subsidy_receivable_working_capital",
+      "from": "icl:sibc/Statement2/2.16",
+      "to": "icl:nbfc//2",
+      "shared": {
+        "channel": "ch_subsidy_receivable_working_capital",
+        "product_a": "industry",
+        "product_b": "industry"
+      },
+      "rationale": "both products are targets of channel ch_subsidy_receivable_working_capital",
+      "status": "candidate"
+    },
+    {
+      "rule": "R2_shared_channel",
+      "type": "co_driven",
+      "priority": 3,
+      "group": "R2:ch_subsidy_receivable_working_capital",
+      "from": "icl:sibc/Statement2/2.17",
+      "to": "icl:nbfc//2",
+      "shared": {
+        "channel": "ch_subsidy_receivable_working_capital",
+        "product_a": "industry",
+        "product_b": "industry"
+      },
+      "rationale": "both products are targets of channel ch_subsidy_receivable_working_capital",
+      "status": "candidate"
+    },
+    {
+      "rule": "R2_shared_channel",
+      "type": "co_driven",
+      "priority": 3,
+      "group": "R2:ch_subsidy_receivable_working_capital",
+      "from": "icl:sibc/Statement2/2.19",
+      "to": "icl:nbfc//2",
+      "shared": {
+        "channel": "ch_subsidy_receivable_working_capital",
+        "product_a": "industry",
+        "product_b": "industry"
+      },
+      "rationale": "both products are targets of channel ch_subsidy_receivable_working_capital",
+      "status": "candidate"
+    },
+    {
+      "rule": "R2_shared_channel",
+      "type": "co_driven",
+      "priority": 3,
+      "group": "R2:ch_subsidy_receivable_working_capital",
+      "from": "icl:sibc/Statement2/2.2",
+      "to": "icl:nbfc//2",
+      "shared": {
+        "channel": "ch_subsidy_receivable_working_capital",
+        "product_a": "industry",
+        "product_b": "industry"
+      },
+      "rationale": "both products are targets of channel ch_subsidy_receivable_working_capital",
+      "status": "candidate"
+    },
+    {
+      "rule": "R2_shared_channel",
+      "type": "co_driven",
+      "priority": 3,
+      "group": "R2:ch_subsidy_receivable_working_capital",
+      "from": "icl:sibc/Statement2/2.2.1",
+      "to": "icl:nbfc//2",
+      "shared": {
+        "channel": "ch_subsidy_receivable_working_capital",
+        "product_a": "industry",
+        "product_b": "industry"
+      },
+      "rationale": "both products are targets of channel ch_subsidy_receivable_working_capital",
+      "status": "candidate"
+    },
+    {
+      "rule": "R2_shared_channel",
+      "type": "co_driven",
+      "priority": 3,
+      "group": "R2:ch_subsidy_receivable_working_capital",
+      "from": "icl:sibc/Statement2/2.2.2",
+      "to": "icl:nbfc//2",
+      "shared": {
+        "channel": "ch_subsidy_receivable_working_capital",
+        "product_a": "industry",
+        "product_b": "industry"
+      },
+      "rationale": "both products are targets of channel ch_subsidy_receivable_working_capital",
+      "status": "candidate"
+    },
+    {
+      "rule": "R2_shared_channel",
+      "type": "co_driven",
+      "priority": 3,
+      "group": "R2:ch_subsidy_receivable_working_capital",
+      "from": "icl:sibc/Statement2/2.2.3",
+      "to": "icl:nbfc//2",
+      "shared": {
+        "channel": "ch_subsidy_receivable_working_capital",
+        "product_a": "industry",
+        "product_b": "industry"
+      },
+      "rationale": "both products are targets of channel ch_subsidy_receivable_working_capital",
+      "status": "candidate"
+    },
+    {
+      "rule": "R2_shared_channel",
+      "type": "co_driven",
+      "priority": 3,
+      "group": "R2:ch_subsidy_receivable_working_capital",
+      "from": "icl:sibc/Statement2/2.2.4",
+      "to": "icl:nbfc//2",
+      "shared": {
+        "channel": "ch_subsidy_receivable_working_capital",
+        "product_a": "industry",
+        "product_b": "industry"
+      },
+      "rationale": "both products are targets of channel ch_subsidy_receivable_working_capital",
+      "status": "candidate"
+    },
+    {
+      "rule": "R2_shared_channel",
+      "type": "co_driven",
+      "priority": 3,
+      "group": "R2:ch_subsidy_receivable_working_capital",
+      "from": "icl:sibc/Statement2/2.3",
+      "to": "icl:nbfc//2",
+      "shared": {
+        "channel": "ch_subsidy_receivable_working_capital",
+        "product_a": "industry",
+        "product_b": "industry"
+      },
+      "rationale": "both products are targets of channel ch_subsidy_receivable_working_capital",
+      "status": "candidate"
+    },
+    {
+      "rule": "R2_shared_channel",
+      "type": "co_driven",
+      "priority": 3,
+      "group": "R2:ch_subsidy_receivable_working_capital",
+      "from": "icl:sibc/Statement2/2.4",
+      "to": "icl:nbfc//2",
+      "shared": {
+        "channel": "ch_subsidy_receivable_working_capital",
+        "product_a": "industry",
+        "product_b": "industry"
+      },
+      "rationale": "both products are targets of channel ch_subsidy_receivable_working_capital",
+      "status": "candidate"
+    },
+    {
+      "rule": "R2_shared_channel",
+      "type": "co_driven",
+      "priority": 3,
+      "group": "R2:ch_subsidy_receivable_working_capital",
+      "from": "icl:sibc/Statement2/2.4.1",
+      "to": "icl:nbfc//2",
+      "shared": {
+        "channel": "ch_subsidy_receivable_working_capital",
+        "product_a": "industry",
+        "product_b": "industry"
+      },
+      "rationale": "both products are targets of channel ch_subsidy_receivable_working_capital",
+      "status": "candidate"
+    },
+    {
+      "rule": "R2_shared_channel",
+      "type": "co_driven",
+      "priority": 3,
+      "group": "R2:ch_subsidy_receivable_working_capital",
+      "from": "icl:sibc/Statement2/2.4.2",
+      "to": "icl:nbfc//2",
+      "shared": {
+        "channel": "ch_subsidy_receivable_working_capital",
+        "product_a": "industry",
+        "product_b": "industry"
+      },
+      "rationale": "both products are targets of channel ch_subsidy_receivable_working_capital",
+      "status": "candidate"
+    },
+    {
+      "rule": "R2_shared_channel",
+      "type": "co_driven",
+      "priority": 3,
+      "group": "R2:ch_subsidy_receivable_working_capital",
+      "from": "icl:sibc/Statement2/2.4.3",
+      "to": "icl:nbfc//2",
+      "shared": {
+        "channel": "ch_subsidy_receivable_working_capital",
+        "product_a": "industry",
+        "product_b": "industry"
+      },
+      "rationale": "both products are targets of channel ch_subsidy_receivable_working_capital",
+      "status": "candidate"
+    },
+    {
+      "rule": "R2_shared_channel",
+      "type": "co_driven",
+      "priority": 3,
+      "group": "R2:ch_subsidy_receivable_working_capital",
+      "from": "icl:sibc/Statement2/2.4.4",
+      "to": "icl:nbfc//2",
+      "shared": {
+        "channel": "ch_subsidy_receivable_working_capital",
+        "product_a": "industry",
+        "product_b": "industry"
+      },
+      "rationale": "both products are targets of channel ch_subsidy_receivable_working_capital",
+      "status": "candidate"
+    },
+    {
+      "rule": "R2_shared_channel",
+      "type": "co_driven",
+      "priority": 3,
+      "group": "R2:ch_subsidy_receivable_working_capital",
+      "from": "icl:sibc/Statement2/2.5",
+      "to": "icl:nbfc//2",
+      "shared": {
+        "channel": "ch_subsidy_receivable_working_capital",
+        "product_a": "industry",
+        "product_b": "industry"
+      },
+      "rationale": "both products are targets of channel ch_subsidy_receivable_working_capital",
+      "status": "candidate"
+    },
+    {
+      "rule": "R2_shared_channel",
+      "type": "co_driven",
+      "priority": 3,
+      "group": "R2:ch_subsidy_receivable_working_capital",
+      "from": "icl:sibc/Statement2/2.6",
+      "to": "icl:nbfc//2",
+      "shared": {
+        "channel": "ch_subsidy_receivable_working_capital",
+        "product_a": "industry",
+        "product_b": "industry"
+      },
+      "rationale": "both products are targets of channel ch_subsidy_receivable_working_capital",
+      "status": "candidate"
+    },
+    {
+      "rule": "R2_shared_channel",
+      "type": "co_driven",
+      "priority": 3,
+      "group": "R2:ch_subsidy_receivable_working_capital",
+      "from": "icl:sibc/Statement2/2.7",
+      "to": "icl:nbfc//2",
+      "shared": {
+        "channel": "ch_subsidy_receivable_working_capital",
+        "product_a": "industry",
+        "product_b": "industry"
+      },
+      "rationale": "both products are targets of channel ch_subsidy_receivable_working_capital",
+      "status": "candidate"
+    },
+    {
+      "rule": "R2_shared_channel",
+      "type": "co_driven",
+      "priority": 3,
+      "group": "R2:ch_subsidy_receivable_working_capital",
+      "from": "icl:sibc/Statement2/2.8",
+      "to": "icl:nbfc//2",
+      "shared": {
+        "channel": "ch_subsidy_receivable_working_capital",
+        "product_a": "industry",
+        "product_b": "industry"
+      },
+      "rationale": "both products are targets of channel ch_subsidy_receivable_working_capital",
+      "status": "candidate"
+    },
+    {
+      "rule": "R2_shared_channel",
+      "type": "co_driven",
+      "priority": 3,
+      "group": "R2:ch_subsidy_receivable_working_capital",
+      "from": "icl:sibc/Statement2/2.9",
+      "to": "icl:nbfc//2",
+      "shared": {
+        "channel": "ch_subsidy_receivable_working_capital",
+        "product_a": "industry",
+        "product_b": "industry"
+      },
+      "rationale": "both products are targets of channel ch_subsidy_receivable_working_capital",
+      "status": "candidate"
+    },
+    {
+      "rule": "R2_shared_channel",
+      "type": "co_driven",
+      "priority": 3,
+      "group": "R2:ch_subsidy_receivable_working_capital",
+      "from": "icl:sibc/Statement2/2.9.1",
+      "to": "icl:nbfc//2",
+      "shared": {
+        "channel": "ch_subsidy_receivable_working_capital",
+        "product_a": "industry",
+        "product_b": "industry"
+      },
+      "rationale": "both products are targets of channel ch_subsidy_receivable_working_capital",
+      "status": "candidate"
+    },
+    {
+      "rule": "R2_shared_channel",
+      "type": "co_driven",
+      "priority": 3,
+      "group": "R2:ch_subsidy_receivable_working_capital",
+      "from": "icl:sibc/Statement2/2.9.2",
+      "to": "icl:nbfc//2",
+      "shared": {
+        "channel": "ch_subsidy_receivable_working_capital",
+        "product_a": "industry",
+        "product_b": "industry"
+      },
+      "rationale": "both products are targets of channel ch_subsidy_receivable_working_capital",
+      "status": "candidate"
+    },
+    {
+      "rule": "R2_shared_channel",
+      "type": "co_driven",
+      "priority": 3,
+      "group": "R2:ch_subsidy_receivable_working_capital",
+      "from": "icl:sibc/Statement2/2.9.3",
+      "to": "icl:nbfc//2",
+      "shared": {
+        "channel": "ch_subsidy_receivable_working_capital",
+        "product_a": "industry",
+        "product_b": "industry"
+      },
+      "rationale": "both products are targets of channel ch_subsidy_receivable_working_capital",
+      "status": "candidate"
+    },
+    {
+      "rule": "R2_shared_channel",
+      "type": "co_driven",
+      "priority": 3,
+      "group": "R2:ch_subsidy_receivable_working_capital",
+      "from": "icl:sibc/Statement2/2.9.4",
+      "to": "icl:nbfc//2",
+      "shared": {
+        "channel": "ch_subsidy_receivable_working_capital",
+        "product_a": "industry",
+        "product_b": "industry"
+      },
+      "rationale": "both products are targets of channel ch_subsidy_receivable_working_capital",
+      "status": "candidate"
+    },
+    {
+      "rule": "R2_shared_channel",
+      "type": "co_driven",
+      "priority": 3,
       "group": "R2:ch_supervisory_lending_restriction",
       "from": "icl:rbi_bankwise/credit/gross",
       "to": "icl:sibc/Statement1/I",
@@ -3589,6 +4654,1071 @@
         "product_b": "consumer_durable"
       },
       "rationale": "both products are targets of channel ch_tax_price_cut_financed_purchase",
+      "status": "candidate"
+    },
+    {
+      "rule": "R2_shared_channel",
+      "type": "co_driven",
+      "priority": 3,
+      "group": "R2:ch_tax_price_cut_producer_output",
+      "from": "icl:rbi_bankwise/credit/industry",
+      "to": "icl:nbfc//2",
+      "shared": {
+        "channel": "ch_tax_price_cut_producer_output",
+        "product_a": "industry",
+        "product_b": "industry"
+      },
+      "rationale": "both products are targets of channel ch_tax_price_cut_producer_output",
+      "status": "candidate"
+    },
+    {
+      "rule": "R2_shared_channel",
+      "type": "co_driven",
+      "priority": 3,
+      "group": "R2:ch_tax_price_cut_producer_output",
+      "from": "icl:rbi_bankwise/credit/industry",
+      "to": "icl:sibc/Statement1/2",
+      "shared": {
+        "channel": "ch_tax_price_cut_producer_output",
+        "product_a": "industry",
+        "product_b": "industry"
+      },
+      "rationale": "both products are targets of channel ch_tax_price_cut_producer_output",
+      "status": "candidate"
+    },
+    {
+      "rule": "R2_shared_channel",
+      "type": "co_driven",
+      "priority": 3,
+      "group": "R2:ch_tax_price_cut_producer_output",
+      "from": "icl:rbi_bankwise/credit/industry",
+      "to": "icl:sibc/Statement2/2.1",
+      "shared": {
+        "channel": "ch_tax_price_cut_producer_output",
+        "product_a": "industry",
+        "product_b": "industry"
+      },
+      "rationale": "both products are targets of channel ch_tax_price_cut_producer_output",
+      "status": "candidate"
+    },
+    {
+      "rule": "R2_shared_channel",
+      "type": "co_driven",
+      "priority": 3,
+      "group": "R2:ch_tax_price_cut_producer_output",
+      "from": "icl:rbi_bankwise/credit/industry",
+      "to": "icl:sibc/Statement2/2.10",
+      "shared": {
+        "channel": "ch_tax_price_cut_producer_output",
+        "product_a": "industry",
+        "product_b": "industry"
+      },
+      "rationale": "both products are targets of channel ch_tax_price_cut_producer_output",
+      "status": "candidate"
+    },
+    {
+      "rule": "R2_shared_channel",
+      "type": "co_driven",
+      "priority": 3,
+      "group": "R2:ch_tax_price_cut_producer_output",
+      "from": "icl:rbi_bankwise/credit/industry",
+      "to": "icl:sibc/Statement2/2.11",
+      "shared": {
+        "channel": "ch_tax_price_cut_producer_output",
+        "product_a": "industry",
+        "product_b": "industry"
+      },
+      "rationale": "both products are targets of channel ch_tax_price_cut_producer_output",
+      "status": "candidate"
+    },
+    {
+      "rule": "R2_shared_channel",
+      "type": "co_driven",
+      "priority": 3,
+      "group": "R2:ch_tax_price_cut_producer_output",
+      "from": "icl:rbi_bankwise/credit/industry",
+      "to": "icl:sibc/Statement2/2.12",
+      "shared": {
+        "channel": "ch_tax_price_cut_producer_output",
+        "product_a": "industry",
+        "product_b": "industry"
+      },
+      "rationale": "both products are targets of channel ch_tax_price_cut_producer_output",
+      "status": "candidate"
+    },
+    {
+      "rule": "R2_shared_channel",
+      "type": "co_driven",
+      "priority": 3,
+      "group": "R2:ch_tax_price_cut_producer_output",
+      "from": "icl:rbi_bankwise/credit/industry",
+      "to": "icl:sibc/Statement2/2.13",
+      "shared": {
+        "channel": "ch_tax_price_cut_producer_output",
+        "product_a": "industry",
+        "product_b": "industry"
+      },
+      "rationale": "both products are targets of channel ch_tax_price_cut_producer_output",
+      "status": "candidate"
+    },
+    {
+      "rule": "R2_shared_channel",
+      "type": "co_driven",
+      "priority": 3,
+      "group": "R2:ch_tax_price_cut_producer_output",
+      "from": "icl:rbi_bankwise/credit/industry",
+      "to": "icl:sibc/Statement2/2.13.1",
+      "shared": {
+        "channel": "ch_tax_price_cut_producer_output",
+        "product_a": "industry",
+        "product_b": "industry"
+      },
+      "rationale": "both products are targets of channel ch_tax_price_cut_producer_output",
+      "status": "candidate"
+    },
+    {
+      "rule": "R2_shared_channel",
+      "type": "co_driven",
+      "priority": 3,
+      "group": "R2:ch_tax_price_cut_producer_output",
+      "from": "icl:rbi_bankwise/credit/industry",
+      "to": "icl:sibc/Statement2/2.13.2",
+      "shared": {
+        "channel": "ch_tax_price_cut_producer_output",
+        "product_a": "industry",
+        "product_b": "industry"
+      },
+      "rationale": "both products are targets of channel ch_tax_price_cut_producer_output",
+      "status": "candidate"
+    },
+    {
+      "rule": "R2_shared_channel",
+      "type": "co_driven",
+      "priority": 3,
+      "group": "R2:ch_tax_price_cut_producer_output",
+      "from": "icl:rbi_bankwise/credit/industry",
+      "to": "icl:sibc/Statement2/2.14",
+      "shared": {
+        "channel": "ch_tax_price_cut_producer_output",
+        "product_a": "industry",
+        "product_b": "industry"
+      },
+      "rationale": "both products are targets of channel ch_tax_price_cut_producer_output",
+      "status": "candidate"
+    },
+    {
+      "rule": "R2_shared_channel",
+      "type": "co_driven",
+      "priority": 3,
+      "group": "R2:ch_tax_price_cut_producer_output",
+      "from": "icl:rbi_bankwise/credit/industry",
+      "to": "icl:sibc/Statement2/2.14.1",
+      "shared": {
+        "channel": "ch_tax_price_cut_producer_output",
+        "product_a": "industry",
+        "product_b": "industry"
+      },
+      "rationale": "both products are targets of channel ch_tax_price_cut_producer_output",
+      "status": "candidate"
+    },
+    {
+      "rule": "R2_shared_channel",
+      "type": "co_driven",
+      "priority": 3,
+      "group": "R2:ch_tax_price_cut_producer_output",
+      "from": "icl:rbi_bankwise/credit/industry",
+      "to": "icl:sibc/Statement2/2.14.2",
+      "shared": {
+        "channel": "ch_tax_price_cut_producer_output",
+        "product_a": "industry",
+        "product_b": "industry"
+      },
+      "rationale": "both products are targets of channel ch_tax_price_cut_producer_output",
+      "status": "candidate"
+    },
+    {
+      "rule": "R2_shared_channel",
+      "type": "co_driven",
+      "priority": 3,
+      "group": "R2:ch_tax_price_cut_producer_output",
+      "from": "icl:rbi_bankwise/credit/industry",
+      "to": "icl:sibc/Statement2/2.15",
+      "shared": {
+        "channel": "ch_tax_price_cut_producer_output",
+        "product_a": "industry",
+        "product_b": "industry"
+      },
+      "rationale": "both products are targets of channel ch_tax_price_cut_producer_output",
+      "status": "candidate"
+    },
+    {
+      "rule": "R2_shared_channel",
+      "type": "co_driven",
+      "priority": 3,
+      "group": "R2:ch_tax_price_cut_producer_output",
+      "from": "icl:rbi_bankwise/credit/industry",
+      "to": "icl:sibc/Statement2/2.16",
+      "shared": {
+        "channel": "ch_tax_price_cut_producer_output",
+        "product_a": "industry",
+        "product_b": "industry"
+      },
+      "rationale": "both products are targets of channel ch_tax_price_cut_producer_output",
+      "status": "candidate"
+    },
+    {
+      "rule": "R2_shared_channel",
+      "type": "co_driven",
+      "priority": 3,
+      "group": "R2:ch_tax_price_cut_producer_output",
+      "from": "icl:rbi_bankwise/credit/industry",
+      "to": "icl:sibc/Statement2/2.17",
+      "shared": {
+        "channel": "ch_tax_price_cut_producer_output",
+        "product_a": "industry",
+        "product_b": "industry"
+      },
+      "rationale": "both products are targets of channel ch_tax_price_cut_producer_output",
+      "status": "candidate"
+    },
+    {
+      "rule": "R2_shared_channel",
+      "type": "co_driven",
+      "priority": 3,
+      "group": "R2:ch_tax_price_cut_producer_output",
+      "from": "icl:rbi_bankwise/credit/industry",
+      "to": "icl:sibc/Statement2/2.19",
+      "shared": {
+        "channel": "ch_tax_price_cut_producer_output",
+        "product_a": "industry",
+        "product_b": "industry"
+      },
+      "rationale": "both products are targets of channel ch_tax_price_cut_producer_output",
+      "status": "candidate"
+    },
+    {
+      "rule": "R2_shared_channel",
+      "type": "co_driven",
+      "priority": 3,
+      "group": "R2:ch_tax_price_cut_producer_output",
+      "from": "icl:rbi_bankwise/credit/industry",
+      "to": "icl:sibc/Statement2/2.2",
+      "shared": {
+        "channel": "ch_tax_price_cut_producer_output",
+        "product_a": "industry",
+        "product_b": "industry"
+      },
+      "rationale": "both products are targets of channel ch_tax_price_cut_producer_output",
+      "status": "candidate"
+    },
+    {
+      "rule": "R2_shared_channel",
+      "type": "co_driven",
+      "priority": 3,
+      "group": "R2:ch_tax_price_cut_producer_output",
+      "from": "icl:rbi_bankwise/credit/industry",
+      "to": "icl:sibc/Statement2/2.2.1",
+      "shared": {
+        "channel": "ch_tax_price_cut_producer_output",
+        "product_a": "industry",
+        "product_b": "industry"
+      },
+      "rationale": "both products are targets of channel ch_tax_price_cut_producer_output",
+      "status": "candidate"
+    },
+    {
+      "rule": "R2_shared_channel",
+      "type": "co_driven",
+      "priority": 3,
+      "group": "R2:ch_tax_price_cut_producer_output",
+      "from": "icl:rbi_bankwise/credit/industry",
+      "to": "icl:sibc/Statement2/2.2.2",
+      "shared": {
+        "channel": "ch_tax_price_cut_producer_output",
+        "product_a": "industry",
+        "product_b": "industry"
+      },
+      "rationale": "both products are targets of channel ch_tax_price_cut_producer_output",
+      "status": "candidate"
+    },
+    {
+      "rule": "R2_shared_channel",
+      "type": "co_driven",
+      "priority": 3,
+      "group": "R2:ch_tax_price_cut_producer_output",
+      "from": "icl:rbi_bankwise/credit/industry",
+      "to": "icl:sibc/Statement2/2.2.3",
+      "shared": {
+        "channel": "ch_tax_price_cut_producer_output",
+        "product_a": "industry",
+        "product_b": "industry"
+      },
+      "rationale": "both products are targets of channel ch_tax_price_cut_producer_output",
+      "status": "candidate"
+    },
+    {
+      "rule": "R2_shared_channel",
+      "type": "co_driven",
+      "priority": 3,
+      "group": "R2:ch_tax_price_cut_producer_output",
+      "from": "icl:rbi_bankwise/credit/industry",
+      "to": "icl:sibc/Statement2/2.2.4",
+      "shared": {
+        "channel": "ch_tax_price_cut_producer_output",
+        "product_a": "industry",
+        "product_b": "industry"
+      },
+      "rationale": "both products are targets of channel ch_tax_price_cut_producer_output",
+      "status": "candidate"
+    },
+    {
+      "rule": "R2_shared_channel",
+      "type": "co_driven",
+      "priority": 3,
+      "group": "R2:ch_tax_price_cut_producer_output",
+      "from": "icl:rbi_bankwise/credit/industry",
+      "to": "icl:sibc/Statement2/2.3",
+      "shared": {
+        "channel": "ch_tax_price_cut_producer_output",
+        "product_a": "industry",
+        "product_b": "industry"
+      },
+      "rationale": "both products are targets of channel ch_tax_price_cut_producer_output",
+      "status": "candidate"
+    },
+    {
+      "rule": "R2_shared_channel",
+      "type": "co_driven",
+      "priority": 3,
+      "group": "R2:ch_tax_price_cut_producer_output",
+      "from": "icl:rbi_bankwise/credit/industry",
+      "to": "icl:sibc/Statement2/2.4",
+      "shared": {
+        "channel": "ch_tax_price_cut_producer_output",
+        "product_a": "industry",
+        "product_b": "industry"
+      },
+      "rationale": "both products are targets of channel ch_tax_price_cut_producer_output",
+      "status": "candidate"
+    },
+    {
+      "rule": "R2_shared_channel",
+      "type": "co_driven",
+      "priority": 3,
+      "group": "R2:ch_tax_price_cut_producer_output",
+      "from": "icl:rbi_bankwise/credit/industry",
+      "to": "icl:sibc/Statement2/2.4.1",
+      "shared": {
+        "channel": "ch_tax_price_cut_producer_output",
+        "product_a": "industry",
+        "product_b": "industry"
+      },
+      "rationale": "both products are targets of channel ch_tax_price_cut_producer_output",
+      "status": "candidate"
+    },
+    {
+      "rule": "R2_shared_channel",
+      "type": "co_driven",
+      "priority": 3,
+      "group": "R2:ch_tax_price_cut_producer_output",
+      "from": "icl:rbi_bankwise/credit/industry",
+      "to": "icl:sibc/Statement2/2.4.2",
+      "shared": {
+        "channel": "ch_tax_price_cut_producer_output",
+        "product_a": "industry",
+        "product_b": "industry"
+      },
+      "rationale": "both products are targets of channel ch_tax_price_cut_producer_output",
+      "status": "candidate"
+    },
+    {
+      "rule": "R2_shared_channel",
+      "type": "co_driven",
+      "priority": 3,
+      "group": "R2:ch_tax_price_cut_producer_output",
+      "from": "icl:rbi_bankwise/credit/industry",
+      "to": "icl:sibc/Statement2/2.4.3",
+      "shared": {
+        "channel": "ch_tax_price_cut_producer_output",
+        "product_a": "industry",
+        "product_b": "industry"
+      },
+      "rationale": "both products are targets of channel ch_tax_price_cut_producer_output",
+      "status": "candidate"
+    },
+    {
+      "rule": "R2_shared_channel",
+      "type": "co_driven",
+      "priority": 3,
+      "group": "R2:ch_tax_price_cut_producer_output",
+      "from": "icl:rbi_bankwise/credit/industry",
+      "to": "icl:sibc/Statement2/2.4.4",
+      "shared": {
+        "channel": "ch_tax_price_cut_producer_output",
+        "product_a": "industry",
+        "product_b": "industry"
+      },
+      "rationale": "both products are targets of channel ch_tax_price_cut_producer_output",
+      "status": "candidate"
+    },
+    {
+      "rule": "R2_shared_channel",
+      "type": "co_driven",
+      "priority": 3,
+      "group": "R2:ch_tax_price_cut_producer_output",
+      "from": "icl:rbi_bankwise/credit/industry",
+      "to": "icl:sibc/Statement2/2.5",
+      "shared": {
+        "channel": "ch_tax_price_cut_producer_output",
+        "product_a": "industry",
+        "product_b": "industry"
+      },
+      "rationale": "both products are targets of channel ch_tax_price_cut_producer_output",
+      "status": "candidate"
+    },
+    {
+      "rule": "R2_shared_channel",
+      "type": "co_driven",
+      "priority": 3,
+      "group": "R2:ch_tax_price_cut_producer_output",
+      "from": "icl:rbi_bankwise/credit/industry",
+      "to": "icl:sibc/Statement2/2.6",
+      "shared": {
+        "channel": "ch_tax_price_cut_producer_output",
+        "product_a": "industry",
+        "product_b": "industry"
+      },
+      "rationale": "both products are targets of channel ch_tax_price_cut_producer_output",
+      "status": "candidate"
+    },
+    {
+      "rule": "R2_shared_channel",
+      "type": "co_driven",
+      "priority": 3,
+      "group": "R2:ch_tax_price_cut_producer_output",
+      "from": "icl:rbi_bankwise/credit/industry",
+      "to": "icl:sibc/Statement2/2.7",
+      "shared": {
+        "channel": "ch_tax_price_cut_producer_output",
+        "product_a": "industry",
+        "product_b": "industry"
+      },
+      "rationale": "both products are targets of channel ch_tax_price_cut_producer_output",
+      "status": "candidate"
+    },
+    {
+      "rule": "R2_shared_channel",
+      "type": "co_driven",
+      "priority": 3,
+      "group": "R2:ch_tax_price_cut_producer_output",
+      "from": "icl:rbi_bankwise/credit/industry",
+      "to": "icl:sibc/Statement2/2.8",
+      "shared": {
+        "channel": "ch_tax_price_cut_producer_output",
+        "product_a": "industry",
+        "product_b": "industry"
+      },
+      "rationale": "both products are targets of channel ch_tax_price_cut_producer_output",
+      "status": "candidate"
+    },
+    {
+      "rule": "R2_shared_channel",
+      "type": "co_driven",
+      "priority": 3,
+      "group": "R2:ch_tax_price_cut_producer_output",
+      "from": "icl:rbi_bankwise/credit/industry",
+      "to": "icl:sibc/Statement2/2.9",
+      "shared": {
+        "channel": "ch_tax_price_cut_producer_output",
+        "product_a": "industry",
+        "product_b": "industry"
+      },
+      "rationale": "both products are targets of channel ch_tax_price_cut_producer_output",
+      "status": "candidate"
+    },
+    {
+      "rule": "R2_shared_channel",
+      "type": "co_driven",
+      "priority": 3,
+      "group": "R2:ch_tax_price_cut_producer_output",
+      "from": "icl:rbi_bankwise/credit/industry",
+      "to": "icl:sibc/Statement2/2.9.1",
+      "shared": {
+        "channel": "ch_tax_price_cut_producer_output",
+        "product_a": "industry",
+        "product_b": "industry"
+      },
+      "rationale": "both products are targets of channel ch_tax_price_cut_producer_output",
+      "status": "candidate"
+    },
+    {
+      "rule": "R2_shared_channel",
+      "type": "co_driven",
+      "priority": 3,
+      "group": "R2:ch_tax_price_cut_producer_output",
+      "from": "icl:rbi_bankwise/credit/industry",
+      "to": "icl:sibc/Statement2/2.9.2",
+      "shared": {
+        "channel": "ch_tax_price_cut_producer_output",
+        "product_a": "industry",
+        "product_b": "industry"
+      },
+      "rationale": "both products are targets of channel ch_tax_price_cut_producer_output",
+      "status": "candidate"
+    },
+    {
+      "rule": "R2_shared_channel",
+      "type": "co_driven",
+      "priority": 3,
+      "group": "R2:ch_tax_price_cut_producer_output",
+      "from": "icl:rbi_bankwise/credit/industry",
+      "to": "icl:sibc/Statement2/2.9.3",
+      "shared": {
+        "channel": "ch_tax_price_cut_producer_output",
+        "product_a": "industry",
+        "product_b": "industry"
+      },
+      "rationale": "both products are targets of channel ch_tax_price_cut_producer_output",
+      "status": "candidate"
+    },
+    {
+      "rule": "R2_shared_channel",
+      "type": "co_driven",
+      "priority": 3,
+      "group": "R2:ch_tax_price_cut_producer_output",
+      "from": "icl:rbi_bankwise/credit/industry",
+      "to": "icl:sibc/Statement2/2.9.4",
+      "shared": {
+        "channel": "ch_tax_price_cut_producer_output",
+        "product_a": "industry",
+        "product_b": "industry"
+      },
+      "rationale": "both products are targets of channel ch_tax_price_cut_producer_output",
+      "status": "candidate"
+    },
+    {
+      "rule": "R2_shared_channel",
+      "type": "co_driven",
+      "priority": 3,
+      "group": "R2:ch_tax_price_cut_producer_output",
+      "from": "icl:sibc/Statement1/2",
+      "to": "icl:nbfc//2",
+      "shared": {
+        "channel": "ch_tax_price_cut_producer_output",
+        "product_a": "industry",
+        "product_b": "industry"
+      },
+      "rationale": "both products are targets of channel ch_tax_price_cut_producer_output",
+      "status": "candidate"
+    },
+    {
+      "rule": "R2_shared_channel",
+      "type": "co_driven",
+      "priority": 3,
+      "group": "R2:ch_tax_price_cut_producer_output",
+      "from": "icl:sibc/Statement2/2.1",
+      "to": "icl:nbfc//2",
+      "shared": {
+        "channel": "ch_tax_price_cut_producer_output",
+        "product_a": "industry",
+        "product_b": "industry"
+      },
+      "rationale": "both products are targets of channel ch_tax_price_cut_producer_output",
+      "status": "candidate"
+    },
+    {
+      "rule": "R2_shared_channel",
+      "type": "co_driven",
+      "priority": 3,
+      "group": "R2:ch_tax_price_cut_producer_output",
+      "from": "icl:sibc/Statement2/2.10",
+      "to": "icl:nbfc//2",
+      "shared": {
+        "channel": "ch_tax_price_cut_producer_output",
+        "product_a": "industry",
+        "product_b": "industry"
+      },
+      "rationale": "both products are targets of channel ch_tax_price_cut_producer_output",
+      "status": "candidate"
+    },
+    {
+      "rule": "R2_shared_channel",
+      "type": "co_driven",
+      "priority": 3,
+      "group": "R2:ch_tax_price_cut_producer_output",
+      "from": "icl:sibc/Statement2/2.11",
+      "to": "icl:nbfc//2",
+      "shared": {
+        "channel": "ch_tax_price_cut_producer_output",
+        "product_a": "industry",
+        "product_b": "industry"
+      },
+      "rationale": "both products are targets of channel ch_tax_price_cut_producer_output",
+      "status": "candidate"
+    },
+    {
+      "rule": "R2_shared_channel",
+      "type": "co_driven",
+      "priority": 3,
+      "group": "R2:ch_tax_price_cut_producer_output",
+      "from": "icl:sibc/Statement2/2.12",
+      "to": "icl:nbfc//2",
+      "shared": {
+        "channel": "ch_tax_price_cut_producer_output",
+        "product_a": "industry",
+        "product_b": "industry"
+      },
+      "rationale": "both products are targets of channel ch_tax_price_cut_producer_output",
+      "status": "candidate"
+    },
+    {
+      "rule": "R2_shared_channel",
+      "type": "co_driven",
+      "priority": 3,
+      "group": "R2:ch_tax_price_cut_producer_output",
+      "from": "icl:sibc/Statement2/2.13",
+      "to": "icl:nbfc//2",
+      "shared": {
+        "channel": "ch_tax_price_cut_producer_output",
+        "product_a": "industry",
+        "product_b": "industry"
+      },
+      "rationale": "both products are targets of channel ch_tax_price_cut_producer_output",
+      "status": "candidate"
+    },
+    {
+      "rule": "R2_shared_channel",
+      "type": "co_driven",
+      "priority": 3,
+      "group": "R2:ch_tax_price_cut_producer_output",
+      "from": "icl:sibc/Statement2/2.13.1",
+      "to": "icl:nbfc//2",
+      "shared": {
+        "channel": "ch_tax_price_cut_producer_output",
+        "product_a": "industry",
+        "product_b": "industry"
+      },
+      "rationale": "both products are targets of channel ch_tax_price_cut_producer_output",
+      "status": "candidate"
+    },
+    {
+      "rule": "R2_shared_channel",
+      "type": "co_driven",
+      "priority": 3,
+      "group": "R2:ch_tax_price_cut_producer_output",
+      "from": "icl:sibc/Statement2/2.13.2",
+      "to": "icl:nbfc//2",
+      "shared": {
+        "channel": "ch_tax_price_cut_producer_output",
+        "product_a": "industry",
+        "product_b": "industry"
+      },
+      "rationale": "both products are targets of channel ch_tax_price_cut_producer_output",
+      "status": "candidate"
+    },
+    {
+      "rule": "R2_shared_channel",
+      "type": "co_driven",
+      "priority": 3,
+      "group": "R2:ch_tax_price_cut_producer_output",
+      "from": "icl:sibc/Statement2/2.14",
+      "to": "icl:nbfc//2",
+      "shared": {
+        "channel": "ch_tax_price_cut_producer_output",
+        "product_a": "industry",
+        "product_b": "industry"
+      },
+      "rationale": "both products are targets of channel ch_tax_price_cut_producer_output",
+      "status": "candidate"
+    },
+    {
+      "rule": "R2_shared_channel",
+      "type": "co_driven",
+      "priority": 3,
+      "group": "R2:ch_tax_price_cut_producer_output",
+      "from": "icl:sibc/Statement2/2.14.1",
+      "to": "icl:nbfc//2",
+      "shared": {
+        "channel": "ch_tax_price_cut_producer_output",
+        "product_a": "industry",
+        "product_b": "industry"
+      },
+      "rationale": "both products are targets of channel ch_tax_price_cut_producer_output",
+      "status": "candidate"
+    },
+    {
+      "rule": "R2_shared_channel",
+      "type": "co_driven",
+      "priority": 3,
+      "group": "R2:ch_tax_price_cut_producer_output",
+      "from": "icl:sibc/Statement2/2.14.2",
+      "to": "icl:nbfc//2",
+      "shared": {
+        "channel": "ch_tax_price_cut_producer_output",
+        "product_a": "industry",
+        "product_b": "industry"
+      },
+      "rationale": "both products are targets of channel ch_tax_price_cut_producer_output",
+      "status": "candidate"
+    },
+    {
+      "rule": "R2_shared_channel",
+      "type": "co_driven",
+      "priority": 3,
+      "group": "R2:ch_tax_price_cut_producer_output",
+      "from": "icl:sibc/Statement2/2.15",
+      "to": "icl:nbfc//2",
+      "shared": {
+        "channel": "ch_tax_price_cut_producer_output",
+        "product_a": "industry",
+        "product_b": "industry"
+      },
+      "rationale": "both products are targets of channel ch_tax_price_cut_producer_output",
+      "status": "candidate"
+    },
+    {
+      "rule": "R2_shared_channel",
+      "type": "co_driven",
+      "priority": 3,
+      "group": "R2:ch_tax_price_cut_producer_output",
+      "from": "icl:sibc/Statement2/2.16",
+      "to": "icl:nbfc//2",
+      "shared": {
+        "channel": "ch_tax_price_cut_producer_output",
+        "product_a": "industry",
+        "product_b": "industry"
+      },
+      "rationale": "both products are targets of channel ch_tax_price_cut_producer_output",
+      "status": "candidate"
+    },
+    {
+      "rule": "R2_shared_channel",
+      "type": "co_driven",
+      "priority": 3,
+      "group": "R2:ch_tax_price_cut_producer_output",
+      "from": "icl:sibc/Statement2/2.17",
+      "to": "icl:nbfc//2",
+      "shared": {
+        "channel": "ch_tax_price_cut_producer_output",
+        "product_a": "industry",
+        "product_b": "industry"
+      },
+      "rationale": "both products are targets of channel ch_tax_price_cut_producer_output",
+      "status": "candidate"
+    },
+    {
+      "rule": "R2_shared_channel",
+      "type": "co_driven",
+      "priority": 3,
+      "group": "R2:ch_tax_price_cut_producer_output",
+      "from": "icl:sibc/Statement2/2.19",
+      "to": "icl:nbfc//2",
+      "shared": {
+        "channel": "ch_tax_price_cut_producer_output",
+        "product_a": "industry",
+        "product_b": "industry"
+      },
+      "rationale": "both products are targets of channel ch_tax_price_cut_producer_output",
+      "status": "candidate"
+    },
+    {
+      "rule": "R2_shared_channel",
+      "type": "co_driven",
+      "priority": 3,
+      "group": "R2:ch_tax_price_cut_producer_output",
+      "from": "icl:sibc/Statement2/2.2",
+      "to": "icl:nbfc//2",
+      "shared": {
+        "channel": "ch_tax_price_cut_producer_output",
+        "product_a": "industry",
+        "product_b": "industry"
+      },
+      "rationale": "both products are targets of channel ch_tax_price_cut_producer_output",
+      "status": "candidate"
+    },
+    {
+      "rule": "R2_shared_channel",
+      "type": "co_driven",
+      "priority": 3,
+      "group": "R2:ch_tax_price_cut_producer_output",
+      "from": "icl:sibc/Statement2/2.2.1",
+      "to": "icl:nbfc//2",
+      "shared": {
+        "channel": "ch_tax_price_cut_producer_output",
+        "product_a": "industry",
+        "product_b": "industry"
+      },
+      "rationale": "both products are targets of channel ch_tax_price_cut_producer_output",
+      "status": "candidate"
+    },
+    {
+      "rule": "R2_shared_channel",
+      "type": "co_driven",
+      "priority": 3,
+      "group": "R2:ch_tax_price_cut_producer_output",
+      "from": "icl:sibc/Statement2/2.2.2",
+      "to": "icl:nbfc//2",
+      "shared": {
+        "channel": "ch_tax_price_cut_producer_output",
+        "product_a": "industry",
+        "product_b": "industry"
+      },
+      "rationale": "both products are targets of channel ch_tax_price_cut_producer_output",
+      "status": "candidate"
+    },
+    {
+      "rule": "R2_shared_channel",
+      "type": "co_driven",
+      "priority": 3,
+      "group": "R2:ch_tax_price_cut_producer_output",
+      "from": "icl:sibc/Statement2/2.2.3",
+      "to": "icl:nbfc//2",
+      "shared": {
+        "channel": "ch_tax_price_cut_producer_output",
+        "product_a": "industry",
+        "product_b": "industry"
+      },
+      "rationale": "both products are targets of channel ch_tax_price_cut_producer_output",
+      "status": "candidate"
+    },
+    {
+      "rule": "R2_shared_channel",
+      "type": "co_driven",
+      "priority": 3,
+      "group": "R2:ch_tax_price_cut_producer_output",
+      "from": "icl:sibc/Statement2/2.2.4",
+      "to": "icl:nbfc//2",
+      "shared": {
+        "channel": "ch_tax_price_cut_producer_output",
+        "product_a": "industry",
+        "product_b": "industry"
+      },
+      "rationale": "both products are targets of channel ch_tax_price_cut_producer_output",
+      "status": "candidate"
+    },
+    {
+      "rule": "R2_shared_channel",
+      "type": "co_driven",
+      "priority": 3,
+      "group": "R2:ch_tax_price_cut_producer_output",
+      "from": "icl:sibc/Statement2/2.3",
+      "to": "icl:nbfc//2",
+      "shared": {
+        "channel": "ch_tax_price_cut_producer_output",
+        "product_a": "industry",
+        "product_b": "industry"
+      },
+      "rationale": "both products are targets of channel ch_tax_price_cut_producer_output",
+      "status": "candidate"
+    },
+    {
+      "rule": "R2_shared_channel",
+      "type": "co_driven",
+      "priority": 3,
+      "group": "R2:ch_tax_price_cut_producer_output",
+      "from": "icl:sibc/Statement2/2.4",
+      "to": "icl:nbfc//2",
+      "shared": {
+        "channel": "ch_tax_price_cut_producer_output",
+        "product_a": "industry",
+        "product_b": "industry"
+      },
+      "rationale": "both products are targets of channel ch_tax_price_cut_producer_output",
+      "status": "candidate"
+    },
+    {
+      "rule": "R2_shared_channel",
+      "type": "co_driven",
+      "priority": 3,
+      "group": "R2:ch_tax_price_cut_producer_output",
+      "from": "icl:sibc/Statement2/2.4.1",
+      "to": "icl:nbfc//2",
+      "shared": {
+        "channel": "ch_tax_price_cut_producer_output",
+        "product_a": "industry",
+        "product_b": "industry"
+      },
+      "rationale": "both products are targets of channel ch_tax_price_cut_producer_output",
+      "status": "candidate"
+    },
+    {
+      "rule": "R2_shared_channel",
+      "type": "co_driven",
+      "priority": 3,
+      "group": "R2:ch_tax_price_cut_producer_output",
+      "from": "icl:sibc/Statement2/2.4.2",
+      "to": "icl:nbfc//2",
+      "shared": {
+        "channel": "ch_tax_price_cut_producer_output",
+        "product_a": "industry",
+        "product_b": "industry"
+      },
+      "rationale": "both products are targets of channel ch_tax_price_cut_producer_output",
+      "status": "candidate"
+    },
+    {
+      "rule": "R2_shared_channel",
+      "type": "co_driven",
+      "priority": 3,
+      "group": "R2:ch_tax_price_cut_producer_output",
+      "from": "icl:sibc/Statement2/2.4.3",
+      "to": "icl:nbfc//2",
+      "shared": {
+        "channel": "ch_tax_price_cut_producer_output",
+        "product_a": "industry",
+        "product_b": "industry"
+      },
+      "rationale": "both products are targets of channel ch_tax_price_cut_producer_output",
+      "status": "candidate"
+    },
+    {
+      "rule": "R2_shared_channel",
+      "type": "co_driven",
+      "priority": 3,
+      "group": "R2:ch_tax_price_cut_producer_output",
+      "from": "icl:sibc/Statement2/2.4.4",
+      "to": "icl:nbfc//2",
+      "shared": {
+        "channel": "ch_tax_price_cut_producer_output",
+        "product_a": "industry",
+        "product_b": "industry"
+      },
+      "rationale": "both products are targets of channel ch_tax_price_cut_producer_output",
+      "status": "candidate"
+    },
+    {
+      "rule": "R2_shared_channel",
+      "type": "co_driven",
+      "priority": 3,
+      "group": "R2:ch_tax_price_cut_producer_output",
+      "from": "icl:sibc/Statement2/2.5",
+      "to": "icl:nbfc//2",
+      "shared": {
+        "channel": "ch_tax_price_cut_producer_output",
+        "product_a": "industry",
+        "product_b": "industry"
+      },
+      "rationale": "both products are targets of channel ch_tax_price_cut_producer_output",
+      "status": "candidate"
+    },
+    {
+      "rule": "R2_shared_channel",
+      "type": "co_driven",
+      "priority": 3,
+      "group": "R2:ch_tax_price_cut_producer_output",
+      "from": "icl:sibc/Statement2/2.6",
+      "to": "icl:nbfc//2",
+      "shared": {
+        "channel": "ch_tax_price_cut_producer_output",
+        "product_a": "industry",
+        "product_b": "industry"
+      },
+      "rationale": "both products are targets of channel ch_tax_price_cut_producer_output",
+      "status": "candidate"
+    },
+    {
+      "rule": "R2_shared_channel",
+      "type": "co_driven",
+      "priority": 3,
+      "group": "R2:ch_tax_price_cut_producer_output",
+      "from": "icl:sibc/Statement2/2.7",
+      "to": "icl:nbfc//2",
+      "shared": {
+        "channel": "ch_tax_price_cut_producer_output",
+        "product_a": "industry",
+        "product_b": "industry"
+      },
+      "rationale": "both products are targets of channel ch_tax_price_cut_producer_output",
+      "status": "candidate"
+    },
+    {
+      "rule": "R2_shared_channel",
+      "type": "co_driven",
+      "priority": 3,
+      "group": "R2:ch_tax_price_cut_producer_output",
+      "from": "icl:sibc/Statement2/2.8",
+      "to": "icl:nbfc//2",
+      "shared": {
+        "channel": "ch_tax_price_cut_producer_output",
+        "product_a": "industry",
+        "product_b": "industry"
+      },
+      "rationale": "both products are targets of channel ch_tax_price_cut_producer_output",
+      "status": "candidate"
+    },
+    {
+      "rule": "R2_shared_channel",
+      "type": "co_driven",
+      "priority": 3,
+      "group": "R2:ch_tax_price_cut_producer_output",
+      "from": "icl:sibc/Statement2/2.9",
+      "to": "icl:nbfc//2",
+      "shared": {
+        "channel": "ch_tax_price_cut_producer_output",
+        "product_a": "industry",
+        "product_b": "industry"
+      },
+      "rationale": "both products are targets of channel ch_tax_price_cut_producer_output",
+      "status": "candidate"
+    },
+    {
+      "rule": "R2_shared_channel",
+      "type": "co_driven",
+      "priority": 3,
+      "group": "R2:ch_tax_price_cut_producer_output",
+      "from": "icl:sibc/Statement2/2.9.1",
+      "to": "icl:nbfc//2",
+      "shared": {
+        "channel": "ch_tax_price_cut_producer_output",
+        "product_a": "industry",
+        "product_b": "industry"
+      },
+      "rationale": "both products are targets of channel ch_tax_price_cut_producer_output",
+      "status": "candidate"
+    },
+    {
+      "rule": "R2_shared_channel",
+      "type": "co_driven",
+      "priority": 3,
+      "group": "R2:ch_tax_price_cut_producer_output",
+      "from": "icl:sibc/Statement2/2.9.2",
+      "to": "icl:nbfc//2",
+      "shared": {
+        "channel": "ch_tax_price_cut_producer_output",
+        "product_a": "industry",
+        "product_b": "industry"
+      },
+      "rationale": "both products are targets of channel ch_tax_price_cut_producer_output",
+      "status": "candidate"
+    },
+    {
+      "rule": "R2_shared_channel",
+      "type": "co_driven",
+      "priority": 3,
+      "group": "R2:ch_tax_price_cut_producer_output",
+      "from": "icl:sibc/Statement2/2.9.3",
+      "to": "icl:nbfc//2",
+      "shared": {
+        "channel": "ch_tax_price_cut_producer_output",
+        "product_a": "industry",
+        "product_b": "industry"
+      },
+      "rationale": "both products are targets of channel ch_tax_price_cut_producer_output",
+      "status": "candidate"
+    },
+    {
+      "rule": "R2_shared_channel",
+      "type": "co_driven",
+      "priority": 3,
+      "group": "R2:ch_tax_price_cut_producer_output",
+      "from": "icl:sibc/Statement2/2.9.4",
+      "to": "icl:nbfc//2",
+      "shared": {
+        "channel": "ch_tax_price_cut_producer_output",
+        "product_a": "industry",
+        "product_b": "industry"
+      },
+      "rationale": "both products are targets of channel ch_tax_price_cut_producer_output",
       "status": "candidate"
     },
     {

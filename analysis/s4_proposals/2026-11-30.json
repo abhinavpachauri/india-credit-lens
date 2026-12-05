@@ -1,0 +1,549 @@
+{
+  "_meta": {
+    "description": "S4 inference proposals — HYPOTHESES, sourcing-gated. NEVER auto-promoted; review + source + promote by hand.",
+    "spec_ref": "analysis/COMPOSITION_SPEC.md §8",
+    "period": "2026-11-30"
+  },
+  "gaps_detected": {
+    "unexplained": {
+      "rbi_bankwise": [],
+      "sibc": [
+        {
+          "entity": "Vehicles, Vehicle Parts and Transport Equipment",
+          "urn": "icl:sibc/Statement2/2.15",
+          "product": "industry",
+          "direction": "rising",
+          "against": "Industry (Micro and Small, Medium and Large)",
+          "gap_change_pp": 8.9,
+          "prices": "does_not_hold"
+        },
+        {
+          "entity": "Petro Chemicals",
+          "urn": "icl:sibc/Statement2/2.9.3",
+          "product": "industry",
+          "direction": "falling",
+          "against": "Chemicals and Chemical Products",
+          "gap_change_pp": -18.6,
+          "prices": "not_decomposable",
+          "mechanism": "one-month step: level -12.2% in 2026-10"
+        },
+        {
+          "entity": "Food Credit",
+          "urn": "icl:sibc/Statement1/II",
+          "product": "food_credit",
+          "direction": "falling",
+          "against": "Bank Credit (II + III)",
+          "gap_change_pp": -50.7,
+          "prices": "not_decomposable"
+        },
+        {
+          "entity": "Fertiliser",
+          "urn": "icl:sibc/Statement2/2.9.1",
+          "product": "industry",
+          "direction": "rising",
+          "against": "Chemicals and Chemical Products",
+          "gap_change_pp": 18.1,
+          "prices": "does_not_hold"
+        },
+        {
+          "entity": "Power",
+          "urn": "icl:sibc/Statement2/2.18.1",
+          "product": "infrastructure_credit",
+          "direction": "falling",
+          "against": "Infrastructure",
+          "gap_change_pp": -2.5,
+          "prices": "does_not_hold"
+        }
+      ],
+      "atm_pos": [
+        {
+          "entity": "CC e-commerce value",
+          "urn": "icl:atm_pos/spend_value/cc_ecom_txn_val",
+          "product": "credit_card",
+          "direction": "rising",
+          "against": "Credit card spend (value)",
+          "gap_change_pp": 14.95,
+          "prices": "not_decomposable"
+        },
+        {
+          "entity": "DC e-commerce value",
+          "urn": "icl:atm_pos/spend_value/dc_ecom_txn_val",
+          "product": "debit_card",
+          "direction": "rising",
+          "against": "Debit card spend (value)",
+          "gap_change_pp": 25.38,
+          "prices": "not_decomposable"
+        },
+        {
+          "entity": "CC e-commerce volume",
+          "urn": "icl:atm_pos/spend_volume/cc_ecom_txn_vol",
+          "product": "credit_card",
+          "direction": "rising",
+          "against": "Credit card spend (volume)",
+          "gap_change_pp": 7.4,
+          "prices": "not_decomposable",
+          "mechanism": "one-month step: level +13.7% in 2026-10"
+        },
+        {
+          "entity": "DC e-commerce volume",
+          "urn": "icl:atm_pos/spend_volume/dc_ecom_txn_vol",
+          "product": "debit_card",
+          "direction": "rising",
+          "against": "Debit card spend (volume)",
+          "gap_change_pp": 11.56,
+          "prices": "not_decomposable"
+        },
+        {
+          "entity": "Credit card spend (value)",
+          "urn": "icl:atm_pos/spend_value/cc_spend_value",
+          "product": "credit_card",
+          "direction": "rising",
+          "against": "Total card spend (value)",
+          "gap_change_pp": 12.52,
+          "prices": "not_decomposable"
+        }
+      ],
+      "nbfc": []
+    },
+    "mismatches": {
+      "rbi_bankwise": [],
+      "sibc": [
+        "force_vehicle_scrappage_replacement"
+      ],
+      "atm_pos": [],
+      "nbfc": []
+    },
+    "cross": [
+      {
+        "from": "icl:atm_pos/spend_value/cc_atm_withdrawal_val",
+        "to": "icl:rbi_bankwise/credit/cards",
+        "shared": {
+          "product": "credit_card"
+        },
+        "rule": "R1_stock_flow"
+      },
+      {
+        "from": "icl:atm_pos/spend_value/cc_ecom_txn_val",
+        "to": "icl:rbi_bankwise/credit/cards",
+        "shared": {
+          "product": "credit_card"
+        },
+        "rule": "R1_stock_flow"
+      },
+      {
+        "from": "icl:atm_pos/spend_value/cc_other_txn_val",
+        "to": "icl:rbi_bankwise/credit/cards",
+        "shared": {
+          "product": "credit_card"
+        },
+        "rule": "R1_stock_flow"
+      },
+      {
+        "from": "icl:atm_pos/spend_value/cc_pos_txn_val",
+        "to": "icl:rbi_bankwise/credit/cards",
+        "shared": {
+          "product": "credit_card"
+        },
+        "rule": "R1_stock_flow"
+      },
+      {
+        "from": "icl:atm_pos/spend_value/cc_spend_value",
+        "to": "icl:rbi_bankwise/credit/cards",
+        "shared": {
+          "product": "credit_card"
+        },
+        "rule": "R1_stock_flow"
+      },
+      {
+        "from": "icl:atm_pos/spend_volume/cc_atm_withdrawal_vol",
+        "to": "icl:rbi_bankwise/credit/cards",
+        "shared": {
+          "product": "credit_card"
+        },
+        "rule": "R1_stock_flow"
+      },
+      {
+        "from": "icl:atm_pos/spend_volume/cc_ecom_txn_vol",
+        "to": "icl:rbi_bankwise/credit/cards",
+        "shared": {
+          "product": "credit_card"
+        },
+        "rule": "R1_stock_flow"
+      },
+      {
+        "from": "icl:atm_pos/spend_volume/cc_other_txn_vol",
+        "to": "icl:rbi_bankwise/credit/cards",
+        "shared": {
+          "product": "credit_card"
+        },
+        "rule": "R1_stock_flow"
+      },
+      {
+        "from": "icl:atm_pos/spend_volume/cc_pos_txn_vol",
+        "to": "icl:rbi_bankwise/credit/cards",
+        "shared": {
+          "product": "credit_card"
+        },
+        "rule": "R1_stock_flow"
+      },
+      {
+        "from": "icl:atm_pos/spend_volume/cc_spend_volume",
+        "to": "icl:rbi_bankwise/credit/cards",
+        "shared": {
+          "product": "credit_card"
+        },
+        "rule": "R1_stock_flow"
+      }
+    ]
+  },
+  "proposals": [
+    {
+      "kind": "channel",
+      "label": "EV/vehicle purchase incentive scheme → vehicle credit demand",
+      "mechanism": "A government interest-subvention or purchase-incentive scheme for EVs or commercial vehicles lowers effective borrowing cost or front-loads replacement purchases, pulling buyers to bank-financed purchase independent of the scrappage-driven channel already in the model.",
+      "affects": "SIBC Vehicles, Vehicle Parts and Transport Equipment (icl:sibc/Statement2/2.15)",
+      "required_source": "Ministry of Heavy Industries PM E-DRIVE (or successor) scheme notification giving outlay and effective dates",
+      "source_ladder": [
+        "Ministry of Heavy Industries scheme notification/guidelines",
+        "PIB press release announcing scheme launch, extension or outlay",
+        "SIAM (Society of Indian Automobile Manufacturers) monthly sales/dispatch bulletin showing the segment-wise demand spike"
+      ],
+      "claim_type": "hypothesis",
+      "from_pipeline": "sibc",
+      "status": "proposed",
+      "triage": {
+        "verdict": "expired",
+        "note": "PM E-DRIVE has run since 1 Oct 2024 (extended to 31 Mar 2028, PIB factsheet 1 Oct 2026): a standing EV-only scheme that predates the window and is too small a share of vehicle output to explain a move. While searching, the editor found the actual cause for the Vehicles line, the GST cut of 22 Sep 2025 on small cars and motorcycles (PIB 2163555), promoted as force_gst_rate_cut_vehicles_2025_09. Triaged by the editor 2026-12-05.",
+        "decided_on": "2026-12-05"
+      }
+    },
+    {
+      "kind": "channel",
+      "label": "Risk-weight recalibration on vehicle-loan exposures → vehicle loan origination economics",
+      "mechanism": "RBI revises the standardised risk weight applied to bank exposures on vehicle/auto loans, distinct from the existing unsecured-lending capital-weight channel, making vehicle lending more capital-efficient and pulling incremental origination onto bank books.",
+      "affects": "SIBC Vehicles, Vehicle Parts and Transport Equipment (icl:sibc/Statement2/2.15)",
+      "required_source": "RBI circular or Master Direction amending risk weights for retail/vehicle loan exposures",
+      "source_ladder": [
+        "RBI circular specific to vehicle/auto loan risk weights",
+        "RBI Master Direction on Capital Adequacy (Basel III capital regulations)",
+        "ICRA or CRISIL rating-agency note on bank capital treatment of auto-loan books"
+      ],
+      "claim_type": "hypothesis",
+      "from_pipeline": "sibc",
+      "status": "proposed",
+      "attempts": [
+        {
+          "rung": "chrome",
+          "target": "RBI circular or Master Direction amending risk weights for retail/vehicle loan exposures",
+          "url": "",
+          "tier": null,
+          "verdict": "deferred",
+          "llm_verdict": null,
+          "date": "2026-12-05",
+          "retryable": true,
+          "note": "Deferred by the editor 2026-12-05. Lead: an RBI risk-weight revision dated 27 Apr 2026 (RBI Master Directions; ICRA Indian Banking research, 27 Apr 2026) that touches vehicle loans. It acts on banks' retail vehicle-loan book, a different SIBC line, which did not move this month; the moving line (2.15) is credit to vehicle makers, now attributed to force_gst_rate_cut_vehicles_2025_09. Revisit if retail Vehicle Loans moves."
+        }
+      ]
+    },
+    {
+      "kind": "instance",
+      "label": "Petrochemical plant shutdown or major loan repayment event → working-capital credit step-down",
+      "mechanism": "A major cracker/petrochemical plant undergoes a planned shutdown, capacity rationalisation, or a large one-off debt repayment/refinancing, producing a one-month step-down in bank credit to the sub-sector that is unrelated to feedstock price.",
+      "affects": "SIBC Petro Chemicals (icl:sibc/Statement2/2.9.3)",
+      "required_source": "Company (e.g. Reliance Industries, ONGC Petro Additions, HPCL, IOCL) stock-exchange filing or annual report disclosing the Oct 2026 plant/debt event",
+      "source_ladder": [
+        "Company BSE/NSE exchange filing or annual report (shutdown/debt repayment disclosure)",
+        "PPAC (Petroleum Planning & Analysis Cell) monthly petrochemical production/trade bulletin",
+        "Trade or financial press report (e.g. Business Standard, Economic Times) on the specific plant event"
+      ],
+      "claim_type": "hypothesis",
+      "from_pipeline": "sibc",
+      "status": "proposed",
+      "attempts": [
+        {
+          "rung": "chrome",
+          "target": "Company (e.g. Reliance Industries, ONGC Petro Additions, HPCL, IOCL) stock-exchange filing or annual report disclosing the Oct 2026 plant/debt event",
+          "url": "",
+          "tier": null,
+          "verdict": "not_found",
+          "llm_verdict": null,
+          "date": "2026-12-05",
+          "retryable": true,
+          "note": "Searched in the editor's Chrome 2026-12-05 (petrochemical loan repayment Oct 2026; OPaL debt 2026; ICRA OPaL rationale 23 Oct 2026; OPaL Series XV NCD key information document). OPaL's NCDs to prepay existing debt were allotted 20 Nov 2026, after the October data, and ICRA still rates Rs 20,018 crore of OPaL term loans; no repayment or shutdown dated October found. Lead for November's data: the OPaL prepayment. RBI's ECB list for Sep 2026 shows no rupee-loan refinancing in NIC 20; the Oct 2026 list is not yet published."
+        }
+      ]
+    },
+    {
+      "kind": "channel",
+      "label": "Anti-dumping/customs duty change on petrochemical imports → import substitution of bank-financed working capital",
+      "mechanism": "DGTR or the Finance Ministry revokes or imposes an anti-dumping/customs duty on a petrochemical product (e.g. PVC, PTA), shifting producers from domestic bank-financed inventory toward cheaper imports and reducing working-capital credit need.",
+      "affects": "SIBC Petro Chemicals (icl:sibc/Statement2/2.9.3)",
+      "required_source": "DGTR final finding or Ministry of Finance customs notification on the duty change",
+      "source_ladder": [
+        "DGTR notification (anti-dumping duty determination)",
+        "CBIC customs notification implementing the duty change",
+        "Industry association statement (e.g. Indian Chemical Council, FICCI) on import impact"
+      ],
+      "claim_type": "hypothesis",
+      "from_pipeline": "sibc",
+      "status": "proposed",
+      "attempts": [
+        {
+          "rung": "chrome",
+          "target": "DGTR final finding or Ministry of Finance customs notification on the duty change",
+          "url": "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2279424",
+          "tier": "official",
+          "verdict": "excerpt_verified_temporal_unchecked",
+          "llm_verdict": null,
+          "date": "2026-12-05",
+          "retryable": false,
+          "note": "verified via editor browser (host refuses automated reads)",
+          "editor_note": "Editor 2026-12-05: sourced, held. Official and real: full customs duty exemption on ~40 critical petrochemical products, 2 Apr - 15 Jul 2026 (West Asia conflict; PIB 2 Apr and 30 Jun 2026). It does not fit the October fall: the exemption ended in mid-July while SIBC Petro Chemicals rose every month to September (Rs 44,346 crore, +7.0% in Sep), and an exemption ending would add domestic working capital, not remove it."
+        }
+      ]
+    },
+    {
+      "kind": "channel",
+      "label": "FCI financing shifted from bank cash credit to NSSF/budgetary support → food credit step-down",
+      "mechanism": "Government increasingly funds FCI's procurement and food-subsidy carrying cost through National Small Savings Fund loans or direct budgetary allocation instead of the consortium bank cash-credit limit, mechanically shrinking the Food Credit line with no change in actual procurement volume.",
+      "affects": "SIBC Food Credit (icl:sibc/Statement1/II)",
+      "required_source": "Union Budget Demand for Grants, Department of Food & Public Distribution — footnote on FCI financing mix / NSSF loan amount",
+      "source_ladder": [
+        "Union Budget documents — Demand for Grants, Dept. of Food & Public Distribution",
+        "FCI Annual Report or Economic Survey chapter on food-subsidy financing",
+        "PIB release or financial press report (e.g. Business Standard, Mint) on FCI's cash-credit limit vs NSSF borrowing"
+      ],
+      "claim_type": "hypothesis",
+      "from_pipeline": "sibc",
+      "status": "proposed",
+      "triage": {
+        "verdict": "not_a_force",
+        "note": "Seasonality, not a financing shift: Food Credit rose 28% in Oct 2026 (Rs 0.96 to a record Rs 1.23 lakh crore). The -50.7 pp YoY gap is last October's larger kharif-procurement jump (+65%, Rs 0.43 to 0.70 lakh crore) in the base. A move of FCI funding off bank cash credit would show as a fall in the level; there is none. Triaged by the editor 2026-12-05.",
+        "decided_on": "2026-12-05"
+      }
+    },
+    {
+      "kind": "channel",
+      "label": "Nutrient-based subsidy arrears/payment delay → fertiliser working-capital credit buildup",
+      "mechanism": "Government subsidy disbursement to fertiliser manufacturers lags behind sales, forcing companies to draw more bank working-capital credit to bridge the subsidy receivable gap, independent of input prices.",
+      "affects": "SIBC Fertiliser (icl:sibc/Statement2/2.9.1)",
+      "required_source": "Department of Fertilizers (Ministry of Chemicals & Fertilizers) subsidy disbursement/arrears statement or Lok Sabha reply",
+      "source_ladder": [
+        "Department of Fertilizers subsidy release/arrears press release or parliamentary reply",
+        "PIB release on fertiliser subsidy budget allocation and release schedule",
+        "Fertiliser Association of India (FAI) report on industry receivables"
+      ],
+      "claim_type": "inference",
+      "from_pipeline": "sibc",
+      "status": "proposed",
+      "attempts": [
+        {
+          "rung": "chrome",
+          "target": "Department of Fertilizers (Ministry of Chemicals & Fertilizers) subsidy disbursement/arrears statement or Lok Sabha reply",
+          "url": "https://www.careratings.com/upload/CompanyFiles/PR/202610121001_Rashtriya_Chemicals_and_Fertilizers_Limited.pdf",
+          "tier": "report",
+          "verdict": "excerpt_verified",
+          "llm_verdict": null,
+          "date": "2026-12-05",
+          "retryable": false,
+          "note": "verified via editor browser (host refuses automated reads)"
+        }
+      ],
+      "promotable": true,
+      "source_url": "https://www.careratings.com/upload/CompanyFiles/PR/202610121001_Rashtriya_Chemicals_and_Fertilizers_Limited.pdf",
+      "source_excerpt": "FY27 fertilizer subsidy budget of ₹1.71 lakh crore may remain inadequate in view of significant increase in fertilizer and raw material prices",
+      "source_verified_date": "2026-12-05"
+    },
+    {
+      "kind": "channel",
+      "label": "Discom dues resolution / stressed power-asset restructuring → power infrastructure credit step-down",
+      "mechanism": "Resolution of discom payment dues to generators (e.g. under the Late Payment Surcharge Rules) or an IBC-driven resolution of a large stressed power asset reduces or reclassifies outstanding bank credit to the power sector.",
+      "affects": "SIBC Power (icl:sibc/Statement2/2.18.1)",
+      "required_source": "Ministry of Power / PFC-REC data on discom dues and LPS-scheme compliance, or an NCLT/IBBI order on a specific stressed power-asset resolution",
+      "source_ladder": [
+        "Ministry of Power / PFC-REC press release or PRAAPTI portal data on discom dues and LPS compliance",
+        "CEA (Central Electricity Authority) monthly report on power-sector financials",
+        "Financial press report (e.g. Economic Times, Mint) on the specific resolution or refinancing event"
+      ],
+      "claim_type": "hypothesis",
+      "from_pipeline": "sibc",
+      "status": "proposed",
+      "attempts": [
+        {
+          "rung": "chrome",
+          "target": "Ministry of Power / PFC-REC data on discom dues and LPS-scheme compliance, or an NCLT/IBBI order on a specific stressed power-asset resolution",
+          "url": "",
+          "tier": null,
+          "verdict": "deferred",
+          "llm_verdict": null,
+          "date": "2026-12-05",
+          "retryable": true,
+          "note": "Deferred by the editor 2026-12-05: Power's move (-2.5 pp) is small and follows a +4.2% September jump (Oct -0.6%), so it may be a giveback rather than a new cause. Not searched; revisit if the gap persists in November's data."
+        }
+      ]
+    },
+    {
+      "kind": "channel",
+      "label": "Festive flagship e-commerce sale (Oct 2026) → card e-commerce spend step-up",
+      "mechanism": "Major online retailers run month-long flagship festive sale campaigns (Amazon Great Indian Festival, Flipkart Big Billion Days) timed to Dussehra/Diwali, which in 2026 fell in October; the campaign concentrates a large volume of discretionary purchases into card-based e-commerce checkout in a single month, producing a one-time step in both credit and debit card e-commerce value and volume without a matching rise in in-store/POS spend.",
+      "affects": "credit_card and debit_card e-commerce spend, value and volume (icl:atm_pos/spend_value/cc_ecom_txn_val, dc_ecom_txn_val, spend_volume/cc_ecom_txn_vol, dc_ecom_txn_vol)",
+      "required_source": "Amazon India and Flipkart official press releases on 2026 festive sale (Great Indian Festival / Big Billion Days) GMV, dates and card-payment share",
+      "source_ladder": [
+        "Amazon India / Flipkart official press release announcing 2026 festive sale results (dates, GMV, card-payment mix)",
+        "RBI Monthly Bulletin 'Payment and Settlement Systems' or Payment System Indicators article covering October 2026 noting festive-season digital payment growth",
+        "Reputed financial press report (Economic Times / Mint / Business Standard) quantifying October 2026 festive e-commerce sales GMV"
+      ],
+      "claim_type": "hypothesis",
+      "from_pipeline": "atm_pos",
+      "status": "proposed",
+      "triage": {
+        "verdict": "not_a_force",
+        "note": "Calendar shift, not a driver: the festive e-commerce peak moved from September 2025 (sales opened 22-23 Sep) to October 2026. CC e-commerce value Sep/Oct: 14,412/12,582 (2025) vs 12,607/15,431 (2026); the two months together grew 3.9%, the same as August's YoY (+3.9%). DC e-commerce value: +6.2% over Sep+Oct vs +8.4% in Aug. A festival date is seasonality (TRIAGE_VERDICTS). Triaged by the editor 2026-12-05.",
+        "decided_on": "2026-12-05"
+      }
+    },
+    {
+      "kind": "instance",
+      "label": "Bank no-cost-EMI and instant-discount tie-ups on the Oct 2026 festive sale → credit card e-commerce value lift",
+      "mechanism": "Card-issuing banks run instant-discount and no-cost-EMI tie-ups with the e-commerce platforms specifically for the festival sale window, which pulls big-ticket electronics/appliance purchases onto credit cards rather than debit cards or cash, raising credit card e-commerce value by more than overall credit card spend or debit e-commerce value.",
+      "affects": "credit_card e-commerce spend value, relative to total credit card spend value (icl:atm_pos/spend_value/cc_ecom_txn_val vs cc_spend_value)",
+      "required_source": "Issuing bank's official festive-offer page or press release (e.g. HDFC Bank, SBI Card, ICICI Bank) naming the October 2026 platform tie-up, discount/EMI terms and validity dates",
+      "source_ladder": [
+        "Issuing bank's official offer page or press release for the October 2026 festive sale tie-up (card + platform named, with dates)",
+        "Card network (Visa/Mastercard/RuPay/NPCI) press release on its festive-season campaign for 2026",
+        "Financial press report (Economic Times / Business Standard) on bank card offers during the 2026 festive sales"
+      ],
+      "claim_type": "hypothesis",
+      "from_pipeline": "atm_pos",
+      "status": "proposed",
+      "triage": {
+        "verdict": "not_a_force",
+        "note": "Same calendar shift as #7: issuer festive offers ride the sale dates, which moved from September 2025 to October 2026; across Sep+Oct CC e-commerce value grew 3.9%, its underlying pace (Aug +3.9%). Seasonality, not an external driver. Triaged by the editor 2026-12-05.",
+        "decided_on": "2026-12-05"
+      }
+    },
+    {
+      "kind": "channel",
+      "label": "Card-on-File Tokenisation (CoFT) coverage expansion → e-commerce checkout friction reduction",
+      "mechanism": "RBI's Card-on-File Tokenisation framework, extended over 2025–2026 to cover more merchants and recurring/guest checkouts, lowers decline rates and friction specifically for online card transactions (not in-store swipes), so e-commerce card volume and value grow faster than overall card spend as tokenised coverage approaches maturity.",
+      "affects": "credit_card and debit_card e-commerce spend volume, relative to total card spend volume (icl:atm_pos/spend_volume/cc_ecom_txn_vol, dc_ecom_txn_vol vs cc_spend_value)",
+      "required_source": "RBI circular/FAQ updates on Card-on-File Tokenisation (CoFT) and RBI Payment System Statistics on tokenised-transaction share through 2026",
+      "source_ladder": [
+        "RBI circular or updated FAQ on Card-on-File Tokenisation (CoFT), with the merchant-coverage/compliance timeline through 2026",
+        "RBI Monthly Bulletin or Payment System Indicators article reporting tokenised e-commerce transaction share/decline-rate trend",
+        "NPCI or reputed financial press report (Economic Times / Mint) on CoFT adoption rates and e-commerce checkout success-rate improvement in 2026"
+      ],
+      "claim_type": "hypothesis",
+      "from_pipeline": "atm_pos",
+      "status": "proposed",
+      "attempts": [
+        {
+          "rung": "chrome",
+          "target": "RBI circular/FAQ updates on Card-on-File Tokenisation (CoFT) and RBI Payment System Statistics on tokenised-transaction share through 2026",
+          "url": "",
+          "tier": null,
+          "verdict": "deferred",
+          "llm_verdict": null,
+          "date": "2026-12-05",
+          "retryable": true,
+          "note": "Deferred by the editor 2026-12-05: October's card e-commerce moves are explained by the festive calendar shifting from September 2025 to October 2026 (see #7, triaged not_a_force); a tokenisation-coverage cause would need a residual once Sep+Oct are read together. Not searched."
+        }
+      ]
+    },
+    {
+      "kind": "channel",
+      "label": "Cash-advance no-grace-period rule → immediate revolve of credit-card ATM withdrawals",
+      "mechanism": "RBI's card-conduct rules deny any interest-free period on credit-card cash withdrawals, so almost the full value of a cash advance begins accruing as outstanding balance immediately, making cc_atm_withdrawal_val/cc_atm_withdrawal_vol track the bankwise credit-cards stock far more tightly, and with less lag, than purchase spend does.",
+      "affects": "icl:rbi_bankwise/credit/cards",
+      "required_source": "RBI Master Direction – Credit Card and Debit Card – Issuance and Conduct Directions, 2022 (as updated), clause on cash withdrawal / finance charges from the transaction date",
+      "source_ladder": [
+        "RBI Master Direction – Credit Card and Debit Card – Issuance and Conduct Directions, 2022, cash-withdrawal/finance-charge clause",
+        "RBI Financial Stability Report or Monetary Policy Report section discussing consumer credit-card revolve and cash-advance trends",
+        "Financial press piece quantifying Indian credit-card cash-advance revolve rates (e.g. Mint/Economic Times banking coverage, or a TransUnion CIBIL credit-card market report)"
+      ],
+      "claim_type": "hypothesis",
+      "status": "proposed",
+      "triage": {
+        "verdict": "expired",
+        "note": "The no-grace-period rule on card cash advances is in RBI's Master Direction on credit and debit cards (2022), in force since 1 Jul 2022. A standing rule since 2022 cannot cause a move in the Oct 2026 window. Triaged by the editor 2026-12-05.",
+        "decided_on": "2026-12-05"
+      }
+    },
+    {
+      "kind": "channel",
+      "label": "No-cost EMI conversion reclassifies large-ticket card spend out of the credit-card stock line",
+      "mechanism": "When a cardholder converts a large POS or e-com purchase into a bank's no-cost/low-cost EMI scheme, the bank moves that balance off the revolving credit-card book onto a separate EMI/personal-loan ledger, so a surge in cc_pos_txn_val or cc_ecom_txn_val need not show up as a matching rise in the rbi_bankwise credit-cards stock for that bank.",
+      "affects": "icl:rbi_bankwise/credit/cards (leakage to other rbi_bankwise retail lines)",
+      "required_source": "RBI Master Direction – Credit Card and Debit Card – Issuance and Conduct Directions, 2022, provisions requiring disclosure of EMI-conversion terms to the cardholder",
+      "source_ladder": [
+        "RBI Master Direction, EMI-conversion disclosure provisions",
+        "The specific bank's own EMI-conversion scheme terms (e.g. HDFC Bank 'SmartEMI', SBI Card 'Flexipay', ICICI Bank 'FlexiPay')",
+        "Financial press coverage of the no-cost-EMI share of Indian credit-card spend (e.g. Moneycontrol/Mint banking-sector reporting)"
+      ],
+      "claim_type": "hypothesis",
+      "status": "proposed",
+      "triage": {
+        "verdict": "not_a_force",
+        "note": "How banks book an EMI conversion (off the revolving card ledger) is an accounting convention with no external event in the window; it describes the card-spend-to-stock relationship, not a cause of a move. Triaged by the editor 2026-12-05.",
+        "decided_on": "2026-12-05"
+      }
+    },
+    {
+      "kind": "channel",
+      "label": "Minimum Amount Due / billing-cycle mechanics set the purchase-spend revolve ratio",
+      "mechanism": "RBI's prescribed Minimum Amount Due computation and billing-cycle length determine what share of a month's POS/e-com credit-card spend a cardholder base typically carries forward rather than pays in full, setting a structural, non-1:1 ratio between cc_spend_value and the period change in the rbi_bankwise credit-cards stock.",
+      "affects": "icl:rbi_bankwise/credit/cards",
+      "required_source": "RBI Master Direction – Credit Card and Debit Card – Issuance and Conduct Directions, 2022, section on Minimum Amount Due and billing-statement norms",
+      "source_ladder": [
+        "RBI Master Direction, Minimum Amount Due section",
+        "RBI published FAQs on Credit Card (rbi.org.in) explaining Minimum Amount Due computation",
+        "Financial press explainer on Indian credit-card revolve rates (e.g. Mint/ET Wealth)"
+      ],
+      "claim_type": "hypothesis",
+      "status": "proposed",
+      "triage": {
+        "verdict": "expired",
+        "note": "Minimum Amount Due and billing-cycle rules are in RBI's Master Direction on credit and debit cards (2022), in force since 1 Jul 2022: a standing structure, not an event in the Oct 2026 window. Triaged by the editor 2026-12-05.",
+        "decided_on": "2026-12-05"
+      }
+    },
+    {
+      "kind": "instance",
+      "label": "A bank's co-branded credit-card launch lifts cards-in-force and category spend together",
+      "mechanism": "A new co-branded card tie-up with an e-commerce or travel partner issues a batch of new cards and simultaneously channels the partner's transaction volume onto those cards, so a joint jump in that bank's rbi_bankwise/credit/cards and in cc_ecom_txn_val or cc_pos_txn_val reflects one launch event, not a spend-drives-stock mechanism.",
+      "affects": "icl:rbi_bankwise/credit/cards and icl:atm_pos/spend_value for the launching bank",
+      "required_source": "The issuing bank's press release or investor presentation announcing the specific co-branded card launch and cards-issued figures",
+      "source_ladder": [
+        "Bank's press release/investor presentation on the co-branded launch",
+        "RBI/NPCI data bulletin on gross card additions for the bank's group in the relevant month",
+        "Financial press coverage of the launch (e.g. Economic Times, Business Standard banking section)"
+      ],
+      "claim_type": "hypothesis",
+      "status": "proposed",
+      "triage": {
+        "verdict": "unsourceable",
+        "note": "Names no bank and no launch, so there is no instrument to search for; a co-brand launch would show as one issuer's move, which the dominance rule attributes. Triaged by the editor 2026-12-05.",
+        "decided_on": "2026-12-05"
+      }
+    },
+    {
+      "kind": "channel",
+      "label": "Card-on-File Tokenisation migration friction decouples e-com credit-card spend moves from stock",
+      "mechanism": "RBI's card-on-file tokenisation mandate forced a one-time re-authentication of stored card credentials at e-commerce merchants; around each enforcement deadline, cc_ecom_txn_val/cc_ecom_txn_vol can fall or jump sharply as saved-card checkouts are disrupted or restored, with no corresponding move in the credit-cards stock since no cards are opened or closed.",
+      "affects": "icl:atm_pos/spend_value/cc_ecom_txn_val and icl:atm_pos/spend_volume/cc_ecom_txn_vol",
+      "required_source": "RBI circular on Card-on-File Tokenisation (CoFT) requirements and its enforcement-deadline extensions (rbi.org.in)",
+      "source_ladder": [
+        "RBI circular(s) on Card-on-File Tokenisation and deadline extensions",
+        "NPCI or RBI press release on CoFT deadline extensions",
+        "Financial press coverage of e-commerce checkout disruption from tokenisation migration (e.g. Economic Times/Moneycontrol tech-finance coverage)"
+      ],
+      "claim_type": "hypothesis",
+      "status": "proposed",
+      "triage": {
+        "verdict": "expired",
+        "note": "The card-on-file tokenisation enforcement deadline was 1 Oct 2022; its disruption sits years outside the Oct 2026 window. Triaged by the editor 2026-12-05.",
+        "decided_on": "2026-12-05"
+      }
+    }
+  ]
+}
