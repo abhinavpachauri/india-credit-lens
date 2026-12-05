@@ -3,48 +3,48 @@
     "id": "cc-ecom-vs-pos-share",
     "group": "cc",
     "cut": "total",
-    "period": "Sep 2026",
+    "period": "Oct 2026",
     "type": "insight",
-    "title": "Ecommerce volume share dips slightly to 50.4%, stays high",
-    "body": "Ecommerce transactions were 50.41% of total credit card transaction volume in Sep 2026. Share eased from 50.47% to 50.41%, a dip of 0.06 points, while staying above the 50.0% level that marks the top quartile of the past 33 months.",
-    "implication": "Ecommerce has now held above 50% of total card transaction volume for four straight months running (Jun 2026 onward), even though the share eased marginally to 50.41% this period.",
+    "title": "Ecommerce share of CC volume hits 51.63%, a new high",
+    "body": "Ecommerce transactions were 51.63% of total credit card transaction volume in Oct 2026. Share rose from 50.41% to 51.63%, a gain of 1.22 points, at or near the highest level in this 34-month series.",
+    "implication": "At 51.63%, ecommerce has now held more than half of total card transaction volume for five consecutive months (Jun 2026 onward) and is at its highest share yet in this series.",
     "reasoning": {
       "signals": [
         {
           "key": "groups.cc.total.cross.cc_ecom_txn_vol.share_pct",
-          "value": 50.41
+          "value": 51.63
         },
         {
           "key": "groups.cc.total.cross.cc_pos_txn_vol.share_pct",
-          "value": 48.82
+          "value": 47.65
         },
         {
           "key": "groups.cc.total.cross.cc_ecom_txn_vol.prior_share_pct",
-          "value": 50.47
+          "value": 50.41
         },
         {
           "key": "groups.cc.total.cross.cc_ecom_txn_vol.share_delta_pp",
-          "value": -0.06
+          "value": 1.22
         }
       ],
       "chain": [
-        "Ecommerce's share of total card volume was 50.41% in Sep 2026, down slightly from 50.47% in Aug 2026.",
-        "That keeps the reading above the 50.0% level marking the top quartile of the 33-month series \u2014 the fourth straight month above 50%, following 50.2% in Jun 2026, 50.8% in Jul, and 50.5% in Aug.",
-        "Four consecutive months above the 50% mark show ecommerce holding a majority share of total card volume even as the reading eases slightly this period."
+        "Ecommerce's share of total card transaction volume rose to 51.63% in Oct 2026, up 1.22 points from 50.41% in Sep 2026.",
+        "This is the fifth straight month the share has held above 50%, running from 50.2% in Jun 2026 through to 51.63% now.",
+        "A share sustained above 50% for five months, and now at its highest point in the 34-month series, shows ecommerce holding the larger half of card volume rather than crossing it briefly."
       ]
     },
     "basis": {
       "facts": [
-        "cc_ecom_txn_vol.share_pct: 50.41",
-        "cc_pos_txn_vol.share_pct: 48.82",
-        "cc_ecom_txn_vol.prior_share_pct: 50.47",
-        "cc_ecom_txn_vol.share_delta_pp: -0.06",
+        "cc_ecom_txn_vol.share_pct: 51.63",
+        "cc_pos_txn_vol.share_pct: 47.65",
+        "cc_ecom_txn_vol.prior_share_pct: 50.41",
+        "cc_ecom_txn_vol.share_delta_pp: 1.22",
         "Source: web/public/data/atm_pos_consolidated.csv"
       ],
       "inferences": [
-        "Ecommerce's share of total card volume was 50.41% in Sep 2026, down slightly from 50.47% in Aug 2026.",
-        "That keeps the reading above the 50.0% level marking the top quartile of the 33-month series \u2014 the fourth straight month above 50%, following 50.2% in Jun 2026, 50.8% in Jul, and 50.5% in Aug.",
-        "Four consecutive months above the 50% mark show ecommerce holding a majority share of total card volume even as the reading eases slightly this period."
+        "Ecommerce's share of total card transaction volume rose to 51.63% in Oct 2026, up 1.22 points from 50.41% in Sep 2026.",
+        "This is the fifth straight month the share has held above 50%, running from 50.2% in Jun 2026 through to 51.63% now.",
+        "A share sustained above 50% for five months, and now at its highest point in the 34-month series, shows ecommerce holding the larger half of card volume rather than crossing it briefly."
       ]
     },
     "sourceSignals": [
@@ -81,43 +81,43 @@
     "id": "cc-cards-streak",
     "group": "cc",
     "cut": "total",
-    "period": "Sep 2026",
+    "period": "Oct 2026",
     "type": "insight",
-    "title": "Credit cards outstanding streak hits 15 months, one short of record 16",
-    "body": "Credit cards outstanding have now grown for 15 consecutive periods, up from 14 the prior period. The streak extended from 14 to 15 months, continuing the run that began after the streak reset to zero in Jun 2025.",
-    "implication": "At 15 consecutive months, the current streak is one month short of the 16-month record set in May 2025 \u2014 sustained expansion, not yet a new high.",
+    "title": "Credit cards outstanding grow for 16th straight month, ties record",
+    "body": "Credit cards outstanding have now grown for 16 consecutive periods, up from 15 the prior period. The streak extended from 15 to 16 months, matching the 16-month record set in May 2025.",
+    "implication": "At 16 consecutive months, the current streak has caught up to the 16-month record set in May 2025, matching it rather than yet breaking it.",
     "reasoning": {
       "signals": [
         {
           "key": "groups.cc.total.metrics.credit_cards.latest",
-          "value": 125315381.0
+          "value": 126716195.0
         },
         {
           "key": "groups.cc.total.metrics.credit_cards.streak_months",
-          "value": 15.0
+          "value": 16.0
         },
         {
           "key": "groups.cc.total.metrics.credit_cards.qoq_pct",
-          "value": 3.06
+          "value": 1.12
         }
       ],
       "chain": [
-        "The current growth streak reached 15 consecutive periods in Sep 2026, up from 14 in Aug 2026.",
-        "This run began after the streak reset to 0 periods in Jun 2025 and has climbed every month since.",
-        "The series' longest run on record is 16 periods, reached in May 2025 before the Jun 2025 reset."
+        "The current growth streak reached 16 consecutive periods in Oct 2026, up from 15 in Sep 2026.",
+        "This 16-period streak equals the previous longest run, also 16 periods, which ended when the streak reset to 0 in Jun 2025.",
+        "The series is now at or near its maximum across this 33-period window, having matched rather than yet exceeded the prior record."
       ]
     },
     "basis": {
       "facts": [
-        "credit_cards.latest: 125315381.0",
-        "credit_cards.streak_months: 15.0",
-        "credit_cards.qoq_pct: 3.06",
+        "credit_cards.latest: 126716195.0",
+        "credit_cards.streak_months: 16.0",
+        "credit_cards.qoq_pct: 1.12",
         "Source: web/public/data/atm_pos_consolidated.csv"
       ],
       "inferences": [
-        "The current growth streak reached 15 consecutive periods in Sep 2026, up from 14 in Aug 2026.",
-        "This run began after the streak reset to 0 periods in Jun 2025 and has climbed every month since.",
-        "The series' longest run on record is 16 periods, reached in May 2025 before the Jun 2025 reset."
+        "The current growth streak reached 16 consecutive periods in Oct 2026, up from 15 in Sep 2026.",
+        "This 16-period streak equals the previous longest run, also 16 periods, which ended when the streak reset to 0 in Jun 2025.",
+        "The series is now at or near its maximum across this 33-period window, having matched rather than yet exceeded the prior record."
       ]
     },
     "sourceSignals": [
@@ -150,48 +150,48 @@
     "id": "cc-cards-yoy",
     "group": "cc",
     "cut": "total",
-    "period": "Sep 2026",
+    "period": "Oct 2026",
     "type": "insight",
-    "title": "Credit cards outstanding YoY growth hits 10.40%, near series high",
-    "body": "Credit cards outstanding grew 10.40% year-on-year in Sep 2026, up from 10.27% prior period. YoY growth rose from 9.9% in Jul 2026 to 10.3% in Aug 2026 to 10.40% in Sep 2026, now above the 7.1%-9.0% range that bounded most of the past 21 periods.",
-    "implication": "Year-on-year growth in credit cards outstanding has pushed to 10.40%, at or near the highest point in this 21-period window, extending the climb seen through Jul and Aug 2026 rather than leveling off.",
+    "title": "Credit cards outstanding YoY growth hits 11.02%, a new high",
+    "body": "Credit cards outstanding grew 11.02% year-on-year in Oct 2026, up from 10.40% the prior period. YoY growth rose from 10.3% in Aug 2026 to 10.40% in Sep 2026 to 11.02% in Oct 2026, now above the 7.1%-9.5% range that bounded most of the past 21 periods.",
+    "implication": "Year-on-year growth in credit cards outstanding has pushed to 11.02%, at or near the highest point in this 22-period window, extending the climb seen through Aug and Sep 2026 rather than leveling off.",
     "reasoning": {
       "signals": [
         {
           "key": "groups.cc.total.metrics.credit_cards.yoy_pct",
-          "value": 10.4
+          "value": 11.02
         },
         {
           "key": "groups.cc.total.metrics.credit_cards.yoy_prior_pct",
-          "value": 10.27
+          "value": 10.4
         },
         {
           "key": "groups.cc.total.metrics.credit_cards.yoy_accel_pp",
-          "value": 0.13
+          "value": 0.62
         },
         {
           "key": "groups.cc.total.metrics.credit_cards.latest",
-          "value": 125315381.0
+          "value": 126716195.0
         }
       ],
       "chain": [
-        "Credit cards outstanding grew 10.40% year-on-year in Sep 2026, up 0.13 points from 10.27% in Aug 2026.",
-        "This continues a climb from 9.9% in Jul 2026 and 10.3% in Aug 2026.",
-        "The 10.40% reading is at or near the maximum of this 21-period window, whose typical range was 7.1% to 9.0%."
+        "Year-on-year growth in credit cards outstanding reached 11.02% in Oct 2026, up from 10.40% in Sep 2026 and 10.3% in Aug 2026.",
+        "This is above the 7.1%-9.5% band that bounded most of the past 22 periods, and the series is now at or near its highest point in that window.",
+        "The climb has run for three straight months \u2014 9.9% in Jul, 10.3% in Aug, 10.40% in Sep, 11.02% in Oct \u2014 rather than leveling off."
       ]
     },
     "basis": {
       "facts": [
-        "credit_cards.yoy_pct: 10.4",
-        "credit_cards.yoy_prior_pct: 10.27",
-        "credit_cards.yoy_accel_pp: 0.13",
-        "credit_cards.latest: 125315381.0",
+        "credit_cards.yoy_pct: 11.02",
+        "credit_cards.yoy_prior_pct: 10.4",
+        "credit_cards.yoy_accel_pp: 0.62",
+        "credit_cards.latest: 126716195.0",
         "Source: web/public/data/atm_pos_consolidated.csv"
       ],
       "inferences": [
-        "Credit cards outstanding grew 10.40% year-on-year in Sep 2026, up 0.13 points from 10.27% in Aug 2026.",
-        "This continues a climb from 9.9% in Jul 2026 and 10.3% in Aug 2026.",
-        "The 10.40% reading is at or near the maximum of this 21-period window, whose typical range was 7.1% to 9.0%."
+        "Year-on-year growth in credit cards outstanding reached 11.02% in Oct 2026, up from 10.40% in Sep 2026 and 10.3% in Aug 2026.",
+        "This is above the 7.1%-9.5% band that bounded most of the past 22 periods, and the series is now at or near its highest point in that window.",
+        "The climb has run for three straight months \u2014 9.9% in Jul, 10.3% in Aug, 10.40% in Sep, 11.02% in Oct \u2014 rather than leveling off."
       ]
     },
     "sourceSignals": [
@@ -225,37 +225,37 @@
     "id": "cc-spend-yoy",
     "group": "cc",
     "cut": "total",
-    "period": "Sep 2026",
+    "period": "Oct 2026",
     "type": "insight",
-    "title": "CC spend YoY \u2014 ecommerce 22.3% vs in-store POS 23.4%",
-    "body": "On a year-on-year basis, credit card ecommerce transaction volume grew 22.3% and in-store POS volume grew 23.4% as of Sep 2026. Year-on-year removes the heavy seasonality in the monthly numbers \u2014 in-store is outpacing online on a clean comparison.",
-    "implication": "Credit card spend is growing across both channels year-on-year (POS faster). A spend mix tilting online is a mix of more card-not-present volume, where fraud and dispute rates run higher \u2014 so the channel mix carries risk information the headline spend growth does not.",
+    "title": "CC spend YoY \u2014 ecommerce 38.4% vs in-store POS 24.9%",
+    "body": "On a year-on-year basis, credit card ecommerce transaction volume grew 38.4% and in-store POS volume grew 24.9% as of Oct 2026. Year-on-year removes the heavy seasonality in the monthly numbers \u2014 online is outpacing in-store on a clean comparison.",
+    "implication": "Credit card spend is growing across both channels year-on-year (ecom faster). A spend mix tilting online is a mix of more card-not-present volume, where fraud and dispute rates run higher \u2014 so the channel mix carries risk information the headline spend growth does not.",
     "reasoning": {
       "signals": [
         {
           "key": "groups.cc.total.metrics.cc_ecom_txn_vol.yoy_pct",
-          "value": 22.31
+          "value": 38.35
         },
         {
           "key": "groups.cc.total.metrics.cc_pos_txn_vol.yoy_pct",
-          "value": 23.4
+          "value": 24.92
         }
       ],
       "chain": [
-        "CC ecommerce volume up 22.3% YoY vs POS up 23.4% YoY \u2014 both growing, seasonally clean",
-        "In-store POS is the faster-growing channel on a year-on-year basis",
+        "CC ecommerce volume up 38.4% YoY vs POS up 24.9% YoY \u2014 both growing, seasonally clean",
+        "Online (CNP) is the faster-growing channel on a year-on-year basis",
         "Channel mix shift changes the fraud and dispute profile \u2014 risk models must track mix, not just total spend"
       ]
     },
     "basis": {
       "facts": [
-        "cc_ecom_txn_vol.yoy_pct: 22.31",
-        "cc_pos_txn_vol.yoy_pct: 23.4",
+        "cc_ecom_txn_vol.yoy_pct: 38.35",
+        "cc_pos_txn_vol.yoy_pct: 24.92",
         "Source: web/public/data/atm_pos_consolidated.csv"
       ],
       "inferences": [
-        "CC ecommerce volume up 22.3% YoY vs POS up 23.4% YoY \u2014 both growing, seasonally clean",
-        "In-store POS is the faster-growing channel on a year-on-year basis",
+        "CC ecommerce volume up 38.4% YoY vs POS up 24.9% YoY \u2014 both growing, seasonally clean",
+        "Online (CNP) is the faster-growing channel on a year-on-year basis",
         "Channel mix shift changes the fraud and dispute profile \u2014 risk models must track mix, not just total spend"
       ]
     },
@@ -287,46 +287,46 @@
     "id": "cc-category-share-shift",
     "group": "cc",
     "cut": "by_type",
-    "period": "Sep 2026",
+    "period": "Oct 2026",
     "type": "insight",
-    "title": "SFB banks gained CC card share in Sep 2026 (+0.1pp)",
-    "body": "SFB banks hold 2.1% of total credit cards outstanding in Sep 2026 (+0.1pp vs prior month). Foreign banks lost the most share at -0.1pp, now at 3.3%. SFB growth in credit cards reflects increased fintech partnerships.",
+    "title": "SFB banks gained CC card share in Oct 2026 (+0.1pp)",
+    "body": "SFB banks hold 2.3% of total credit cards outstanding in Oct 2026 (+0.1pp vs prior month). Private banks lost the most share at -0.1pp, now at 70.3%. SFB growth in credit cards reflects increased fintech partnerships.",
     "implication": "SFB banks picking up credit card share \u2014 even by 0.1pp \u2014 signals a change in who's acquiring customers. SFBs (Small Finance Banks \u2014 banks that focus on underserved segments like AU or Equitas) growing in credit cards usually means fintech partnerships or co-branded products are kicking in. Which bank type is gaining share is itself a portfolio-quality signal \u2014 customer profiles and risk behaviour differ sharply between them.",
     "reasoning": {
       "signals": [
         {
           "key": "groups.cc.by_type.categories.SFB.share_pct",
-          "value": 2.15
+          "value": 2.27
         },
         {
           "key": "groups.cc.by_type.categories.SFB.share_delta_pp",
-          "value": 0.11
+          "value": 0.12
         },
         {
-          "key": "groups.cc.by_type.categories.Foreign.share_pct",
-          "value": 3.32
+          "key": "groups.cc.by_type.categories.Private.share_pct",
+          "value": 70.29
         },
         {
-          "key": "groups.cc.by_type.categories.Foreign.share_delta_pp",
-          "value": -0.1
+          "key": "groups.cc.by_type.categories.Private.share_delta_pp",
+          "value": -0.14
         }
       ],
       "chain": [
-        "SFB banks gained 0.1pp CC share \u2014 Foreign banks lost 0.1pp",
+        "SFB banks gained 0.1pp CC share \u2014 Private banks lost 0.1pp",
         "SFB growth signals fintech partnerships or co-branded card activity in underserved segments",
         "Customer risk profiles differ significantly across bank types \u2014 portfolio benchmarking must account for this mix shift"
       ]
     },
     "basis": {
       "facts": [
-        "SFB.share_pct: 2.15",
-        "SFB.share_delta_pp: 0.11",
-        "Foreign.share_pct: 3.32",
-        "Foreign.share_delta_pp: -0.1",
+        "SFB.share_pct: 2.27",
+        "SFB.share_delta_pp: 0.12",
+        "Private.share_pct: 70.29",
+        "Private.share_delta_pp: -0.14",
         "Source: web/public/data/atm_pos_consolidated.csv"
       ],
       "inferences": [
-        "SFB banks gained 0.1pp CC share \u2014 Foreign banks lost 0.1pp",
+        "SFB banks gained 0.1pp CC share \u2014 Private banks lost 0.1pp",
         "SFB growth signals fintech partnerships or co-branded card activity in underserved segments",
         "Customer risk profiles differ significantly across bank types \u2014 portfolio benchmarking must account for this mix shift"
       ]
@@ -334,8 +334,8 @@
     "sourceSignals": [
       "groups.cc.by_type.categories.SFB.share_pct",
       "groups.cc.by_type.categories.SFB.share_delta_pp",
-      "groups.cc.by_type.categories.Foreign.share_pct",
-      "groups.cc.by_type.categories.Foreign.share_delta_pp"
+      "groups.cc.by_type.categories.Private.share_pct",
+      "groups.cc.by_type.categories.Private.share_delta_pp"
     ],
     "effect": {
       "highlight": [
@@ -359,46 +359,46 @@
     "id": "cc-top5-concentration",
     "group": "cc",
     "cut": "top_n",
-    "period": "Sep 2026",
+    "period": "Oct 2026",
     "type": "insight",
-    "title": "Top 5 banks hold 73.4% of CC cards \u2014 HDFC BANK LTD leads at 21.9%",
-    "body": "In Sep 2026, the top 5 banks account for 73.4% of total credit cards outstanding (-0.1pp vs prior month). HDFC BANK LTD leads with 21.9% share (+1.0% MoM).",
-    "implication": "73.4% of all credit cards in India are with just 5 banks. In practice, this means the national credit card data from RBI tells you largely what HDFC, SBI, ICICI, Axis, and Kotak are doing \u2014 not the market as a whole. If your strategy relies on industry-level CC data, keep this concentration in mind.",
+    "title": "Top 5 banks hold 73.3% of CC cards \u2014 HDFC BANK LTD leads at 21.6%",
+    "body": "In Oct 2026, the top 5 banks account for 73.3% of total credit cards outstanding (-0.1pp vs prior month). HDFC BANK LTD leads with 21.6% share (+0.2% MoM).",
+    "implication": "73.3% of all credit cards in India are with just 5 banks. In practice, this means the national credit card data from RBI tells you largely what HDFC, SBI, ICICI, Axis, and Kotak are doing \u2014 not the market as a whole. If your strategy relies on industry-level CC data, keep this concentration in mind.",
     "reasoning": {
       "signals": [
         {
           "key": "groups.cc.top_n.top5_share_pct",
-          "value": 73.39
+          "value": 73.26
         },
         {
           "key": "groups.cc.top_n.top5_share_delta_pp",
-          "value": -0.08
+          "value": -0.13
         },
         {
           "key": "groups.cc.top_n.banks.0.share_pct",
-          "value": 21.85
+          "value": 21.65
         },
         {
           "key": "groups.cc.top_n.banks.0.mom_pct",
-          "value": 1.03
+          "value": 0.19
         }
       ],
       "chain": [
-        "Top 5 banks hold 73.4% of all CC cards \u2014 HDFC BANK LTD alone accounts for 21.9%",
+        "Top 5 banks hold 73.3% of all CC cards \u2014 HDFC BANK LTD alone accounts for 21.6%",
         "RBI aggregate CC data is effectively proxied by these 5 institutions \u2014 smaller banks are statistically marginal",
         "Industry-level CC strategy analysis must account for this concentration \u2014 it reflects large-bank dynamics, not the full market"
       ]
     },
     "basis": {
       "facts": [
-        "top_n.top5_share_pct: 73.39",
-        "top_n.top5_share_delta_pp: -0.08",
-        "0.share_pct: 21.85",
-        "0.mom_pct: 1.03",
+        "top_n.top5_share_pct: 73.26",
+        "top_n.top5_share_delta_pp: -0.13",
+        "0.share_pct: 21.65",
+        "0.mom_pct: 0.19",
         "Source: web/public/data/atm_pos_consolidated.csv"
       ],
       "inferences": [
-        "Top 5 banks hold 73.4% of all CC cards \u2014 HDFC BANK LTD alone accounts for 21.9%",
+        "Top 5 banks hold 73.3% of all CC cards \u2014 HDFC BANK LTD alone accounts for 21.6%",
         "RBI aggregate CC data is effectively proxied by these 5 institutions \u2014 smaller banks are statistically marginal",
         "Industry-level CC strategy analysis must account for this concentration \u2014 it reflects large-bank dynamics, not the full market"
       ]
@@ -431,36 +431,36 @@
     "id": "gap-foreign-cc-decline",
     "group": "cc",
     "cut": "by_type",
-    "period": "Sep 2026",
+    "period": "Oct 2026",
     "type": "gap",
-    "title": "Gap: Foreign bank CC share at 3.3% (-0.1pp MoM) \u2014 premium segment shrinking",
-    "body": "Foreign banks hold only 3.3% of total credit cards outstanding in Sep 2026, down 0.10pp vs prior month. Foreign banks traditionally serve the high-income, high-spend segment \u2014 their declining share signals continued loss of the premium CC market to private Indian banks.",
-    "implication": "Foreign banks (Amex, Standard Chartered, etc.) traditionally served high-income customers \u2014 high credit limits, frequent international travel, premium cards. With their share at just 3.3% and still falling, those customers are now largely being served by Indian private banks instead. For anyone analysing RBI's credit card data, this means the premium borrower segment is now in the domestic bank numbers \u2014 not in a separate foreign bank bucket.",
+    "title": "Gap: Foreign bank CC share at 3.2% (-0.1pp MoM) \u2014 premium segment shrinking",
+    "body": "Foreign banks hold only 3.2% of total credit cards outstanding in Oct 2026, down 0.07pp vs prior month. Foreign banks traditionally serve the high-income, high-spend segment \u2014 their declining share signals continued loss of the premium CC market to private Indian banks.",
+    "implication": "Foreign banks (Amex, Standard Chartered, etc.) traditionally served high-income customers \u2014 high credit limits, frequent international travel, premium cards. With their share at just 3.2% and still falling, those customers are now largely being served by Indian private banks instead. For anyone analysing RBI's credit card data, this means the premium borrower segment is now in the domestic bank numbers \u2014 not in a separate foreign bank bucket.",
     "reasoning": {
       "signals": [
         {
           "key": "groups.cc.by_type.categories.Foreign.share_pct",
-          "value": 3.32
+          "value": 3.25
         },
         {
           "key": "groups.cc.by_type.categories.Foreign.share_delta_pp",
-          "value": -0.1
+          "value": -0.07
         }
       ],
       "chain": [
-        "Foreign banks hold only 3.3% of CC cards and declining \u2014 premium card segment exiting to Indian private banks",
+        "Foreign banks hold only 3.2% of CC cards and declining \u2014 premium card segment exiting to Indian private banks",
         "Foreign banks (Amex, Standard Chartered) traditionally served high-income, high-limit, internationally-active customers",
         "Premium cardholder behaviour is under-represented in RBI aggregate CC data \u2014 now consolidated into private bank numbers"
       ]
     },
     "basis": {
       "facts": [
-        "Foreign.share_pct: 3.32",
-        "Foreign.share_delta_pp: -0.1",
+        "Foreign.share_pct: 3.25",
+        "Foreign.share_delta_pp: -0.07",
         "Source: web/public/data/atm_pos_consolidated.csv"
       ],
       "inferences": [
-        "Foreign banks hold only 3.3% of CC cards and declining \u2014 premium card segment exiting to Indian private banks",
+        "Foreign banks hold only 3.2% of CC cards and declining \u2014 premium card segment exiting to Indian private banks",
         "Foreign banks (Amex, Standard Chartered) traditionally served high-income, high-limit, internationally-active customers",
         "Premium cardholder behaviour is under-represented in RBI aggregate CC data \u2014 now consolidated into private bank numbers"
       ]
@@ -488,46 +488,184 @@
     "representation": "deterministic"
   },
   {
-    "id": "dc-ecom-share",
+    "id": "dc-atm-share-structural",
     "group": "dc",
     "cut": "total",
-    "period": "Sep 2026",
+    "period": "Oct 2026",
     "type": "insight",
-    "title": "DC ecommerce volume share holds near median at 5.26%",
-    "body": "Ecommerce transactions held 5.26% of total debit card transaction volume in Sep 2026. Share eased slightly from 5.36% in Aug 2026 to 5.26%, a 0.10 point move, staying near the median of this 33-month series.",
-    "implication": "Volume share's 5.26% reading stays near the middle of its historical range, in contrast to the value share which has held above its upper quartile \u2014 ecommerce is pulling bigger average tickets, not more transactions.",
+    "title": "ATM share of DC transaction volume little changed at 80.01%",
+    "body": "ATM withdrawals made up 80.01% of total debit card transaction volume in Oct 2026. Share eased 80.44% \u2192 80.01%, down 0.43 points, staying inside its 34-month 78.4%-80.6% range.",
+    "implication": "ATM continues to take the large majority of debit card transaction volume at 80.01%, a reading close to the median of the 78.4%-80.6% band this series has held for 34 months.",
     "reasoning": {
       "signals": [
         {
+          "key": "groups.dc.total.cross.dc_atm_withdrawal_vol.share_pct",
+          "value": 80.01
+        },
+        {
+          "key": "groups.dc.total.cross.dc_atm_withdrawal_vol.share_delta_pp",
+          "value": -0.43
+        },
+        {
           "key": "groups.dc.total.cross.dc_ecom_txn_vol.share_pct",
-          "value": 5.26
+          "value": 5.51
         },
         {
           "key": "groups.dc.total.cross.dc_ecom_txn_vol.share_delta_pp",
-          "value": -0.1
-        },
-        {
-          "key": "groups.dc.total.cross.dc_atm_withdrawal_vol.share_pct",
-          "value": 80.44
+          "value": 0.25
         }
       ],
       "chain": [
-        "DC ecommerce volume share is 5.26% in Sep 2026, down 0.10 points from 5.36% in Aug 2026.",
-        "That keeps it near the median of this 33-month series, between the 25th percentile of 5.0% and the 75th percentile of 5.5%.",
-        "Unlike the value share, which has traded above the upper quartile, volume share has stayed within its middle range."
+        "ATM's share of DC transaction volume was 80.01% in Oct 2026, down 0.43 points from 80.44% in Sep 2026.",
+        "A move of this size sits within the range this series has moved in before, with the share holding between 78.4% and 80.6% over 34 months.",
+        "At 80.01%, the share sits near the median of that range."
       ]
     },
     "basis": {
       "facts": [
-        "dc_ecom_txn_vol.share_pct: 5.26",
-        "dc_ecom_txn_vol.share_delta_pp: -0.1",
-        "dc_atm_withdrawal_vol.share_pct: 80.44",
+        "dc_atm_withdrawal_vol.share_pct: 80.01",
+        "dc_atm_withdrawal_vol.share_delta_pp: -0.43",
+        "dc_ecom_txn_vol.share_pct: 5.51",
+        "dc_ecom_txn_vol.share_delta_pp: 0.25",
         "Source: web/public/data/atm_pos_consolidated.csv"
       ],
       "inferences": [
-        "DC ecommerce volume share is 5.26% in Sep 2026, down 0.10 points from 5.36% in Aug 2026.",
-        "That keeps it near the median of this 33-month series, between the 25th percentile of 5.0% and the 75th percentile of 5.5%.",
-        "Unlike the value share, which has traded above the upper quartile, volume share has stayed within its middle range."
+        "ATM's share of DC transaction volume was 80.01% in Oct 2026, down 0.43 points from 80.44% in Sep 2026.",
+        "A move of this size sits within the range this series has moved in before, with the share holding between 78.4% and 80.6% over 34 months.",
+        "At 80.01%, the share sits near the median of that range."
+      ]
+    },
+    "sourceSignals": [
+      "groups.dc.total.cross.dc_atm_withdrawal_vol.share_pct",
+      "groups.dc.total.cross.dc_atm_withdrawal_vol.share_delta_pp",
+      "groups.dc.total.cross.dc_ecom_txn_vol.share_pct",
+      "groups.dc.total.cross.dc_ecom_txn_vol.share_delta_pp"
+    ],
+    "effect": {
+      "highlight": [
+        "Total"
+      ],
+      "tab": "trend",
+      "trendMode": "absolute",
+      "focusCard": "dc_atm",
+      "cut": {
+        "shape": "share_of",
+        "metrics": [
+          "dc_atm_withdrawal_vol",
+          "dc_ecom_txn_vol",
+          "dc_other_txn_vol",
+          "dc_pos_txn_vol",
+          "dc_pos_withdrawal_vol"
+        ]
+      }
+    },
+    "exploreAction": null,
+    "representation": "llm",
+    "eval_signal": "dc-atm-vol-share",
+    "prompt_version": "1.12"
+  },
+  {
+    "id": "dc-pos-cash-decline",
+    "group": "dc",
+    "cut": "total",
+    "period": "Oct 2026",
+    "type": "insight",
+    "title": "DC POS withdrawal decline streak extends to 2 months",
+    "body": "The POS cash withdrawal volume decline streak stood at 2 consecutive months in Oct 2026. The streak rose from 1 in Sep 2026 to 2 in Oct 2026, as volume continued its decline.",
+    "implication": "At 2 consecutive months, the current decline streak is well short of the 11-month run that ended in the Oct 2025 reset or the 6-month run that ended in the Aug 2026 reset.",
+    "reasoning": {
+      "signals": [
+        {
+          "key": "groups.dc.total.metrics.dc_pos_withdrawal_vol.mom_pct",
+          "value": -2.97
+        },
+        {
+          "key": "groups.dc.total.metrics.dc_pos_withdrawal_vol.streak_months",
+          "value": 2.0
+        }
+      ],
+      "chain": [
+        "The decline streak reached 2 consecutive months in Oct 2026, up from 1 in Sep 2026.",
+        "This series has carried much longer runs before \u2014 11 periods ending with the Oct 2025 reset to 0, and 6 periods ending with the Aug 2026 reset to 0.",
+        "At 2 months, the current streak is still short relative to those longer runs already seen in this series."
+      ]
+    },
+    "basis": {
+      "facts": [
+        "dc_pos_withdrawal_vol.mom_pct: -2.97",
+        "dc_pos_withdrawal_vol.streak_months: 2.0",
+        "Source: web/public/data/atm_pos_consolidated.csv"
+      ],
+      "inferences": [
+        "The decline streak reached 2 consecutive months in Oct 2026, up from 1 in Sep 2026.",
+        "This series has carried much longer runs before \u2014 11 periods ending with the Oct 2025 reset to 0, and 6 periods ending with the Aug 2026 reset to 0.",
+        "At 2 months, the current streak is still short relative to those longer runs already seen in this series."
+      ]
+    },
+    "sourceSignals": [
+      "groups.dc.total.metrics.dc_pos_withdrawal_vol.mom_pct",
+      "groups.dc.total.metrics.dc_pos_withdrawal_vol.streak_months"
+    ],
+    "effect": {
+      "highlight": [
+        "Total"
+      ],
+      "tab": "trend",
+      "trendMode": "mom",
+      "focusCard": "dc_pos_wd",
+      "cut": {
+        "shape": "level",
+        "metrics": [
+          "dc_pos_withdrawal_vol"
+        ]
+      }
+    },
+    "exploreAction": null,
+    "representation": "llm",
+    "eval_signal": "dc-pos-withdrawal-vol-streak",
+    "prompt_version": "1.12"
+  },
+  {
+    "id": "dc-ecom-share",
+    "group": "dc",
+    "cut": "total",
+    "period": "Oct 2026",
+    "type": "insight",
+    "title": "DC ecommerce volume share rises to 5.51%, at top of range",
+    "body": "Ecommerce transactions held 5.51% of total debit card transaction volume in Oct 2026. Share rose from 5.26% in Sep 2026 to 5.51%, a 0.25 point increase, now at the 75th percentile of this 34-month series.",
+    "implication": "Volume share's rise to 5.51% keeps it within this signal's typical band, right at the 75th percentile, a more modest move than the rebound in value share for the same month.",
+    "reasoning": {
+      "signals": [
+        {
+          "key": "groups.dc.total.cross.dc_ecom_txn_vol.share_pct",
+          "value": 5.51
+        },
+        {
+          "key": "groups.dc.total.cross.dc_ecom_txn_vol.share_delta_pp",
+          "value": 0.25
+        },
+        {
+          "key": "groups.dc.total.cross.dc_atm_withdrawal_vol.share_pct",
+          "value": 80.01
+        }
+      ],
+      "chain": [
+        "Volume share reached 5.51% in Oct 2026, up from 5.26% in Sep 2026.",
+        "That puts it right at the 75th percentile of 5.5% across this 34-month series, the upper edge of its typical range.",
+        "The move is smaller in points than the rebound seen in ecommerce's value share over the same month."
+      ]
+    },
+    "basis": {
+      "facts": [
+        "dc_ecom_txn_vol.share_pct: 5.51",
+        "dc_ecom_txn_vol.share_delta_pp: 0.25",
+        "dc_atm_withdrawal_vol.share_pct: 80.01",
+        "Source: web/public/data/atm_pos_consolidated.csv"
+      ],
+      "inferences": [
+        "Volume share reached 5.51% in Oct 2026, up from 5.26% in Sep 2026.",
+        "That puts it right at the 75th percentile of 5.5% across this 34-month series, the upper edge of its typical range.",
+        "The move is smaller in points than the rebound seen in ecommerce's value share over the same month."
       ]
     },
     "sourceSignals": [
@@ -564,43 +702,43 @@
     "id": "dc-cards-streak",
     "group": "dc",
     "cut": "total",
-    "period": "Sep 2026",
+    "period": "Oct 2026",
     "type": "insight",
-    "title": "Debit cards outstanding grow for a 5th straight month",
-    "body": "Debit cards outstanding have grown for 5 consecutive months, up from 4 in the prior reading. The growth streak extended from 4 to 5 periods, continuing the rebuild since the Apr 2026 reset to 0 that ended a 14-period run recorded in Mar 2026.",
-    "implication": "Five straight months of growth since the April reset keeps building, but at a streak length still only near the historical median rather than approaching the 14-period run it followed.",
+    "title": "Debit card growth streak extends to 6 straight months",
+    "body": "Debit cards outstanding have now grown for 6 consecutive months, up from 5 in September. The growth streak extended from 5 to 6 periods, continuing the rebuild since the April 2026 reset that ended the 14-period run recorded in March 2026.",
+    "implication": "Six straight months of growth keeps the current streak building, but at a length still only near the historical median rather than closing in on the 14-period run it followed.",
     "reasoning": {
       "signals": [
         {
           "key": "groups.dc.total.metrics.debit_cards.latest",
-          "value": 1039700822.0
+          "value": 1041006534.0
         },
         {
           "key": "groups.dc.total.metrics.debit_cards.streak_months",
-          "value": 5.0
+          "value": 6.0
         },
         {
           "key": "groups.dc.total.metrics.debit_cards.qoq_pct",
-          "value": 0.76
+          "value": 0.13
         }
       ],
       "chain": [
-        "The current growth streak stands at 5 consecutive periods, up from 4 last period.",
-        "This rebuild follows the Apr 2026 reset to 0, which ended a 14-period streak recorded in Mar 2026.",
-        "At 5 periods, the streak sits near the median of its 32-period historical range."
+        "The debit card growth streak reached 6 consecutive months in October, up from 5 in September.",
+        "That rebuild follows the reset to 0 in April 2026, which ended a 14-period run that had built up to March 2026.",
+        "At 6 periods, the streak sits near the median of the last 33 readings \u2014 well short of the 14-period peak it is rebuilding from."
       ]
     },
     "basis": {
       "facts": [
-        "debit_cards.latest: 1039700822.0",
-        "debit_cards.streak_months: 5.0",
-        "debit_cards.qoq_pct: 0.76",
+        "debit_cards.latest: 1041006534.0",
+        "debit_cards.streak_months: 6.0",
+        "debit_cards.qoq_pct: 0.13",
         "Source: web/public/data/atm_pos_consolidated.csv"
       ],
       "inferences": [
-        "The current growth streak stands at 5 consecutive periods, up from 4 last period.",
-        "This rebuild follows the Apr 2026 reset to 0, which ended a 14-period streak recorded in Mar 2026.",
-        "At 5 periods, the streak sits near the median of its 32-period historical range."
+        "The debit card growth streak reached 6 consecutive months in October, up from 5 in September.",
+        "That rebuild follows the reset to 0 in April 2026, which ended a 14-period run that had built up to March 2026.",
+        "At 6 periods, the streak sits near the median of the last 33 readings \u2014 well short of the 14-period peak it is rebuilding from."
       ]
     },
     "sourceSignals": [
@@ -633,46 +771,46 @@
     "id": "dc-psb-dominance",
     "group": "dc",
     "cut": "by_type",
-    "period": "Sep 2026",
+    "period": "Oct 2026",
     "type": "insight",
-    "title": "PSB banks hold 63.5% of debit cards \u2014 Payments gaining share in Sep 2026",
-    "body": "Public sector banks account for 63.5% of total debit cards outstanding in Sep 2026 (-0.1pp vs prior month). Private banks hold 25.8%. Payments banks are the fastest-growing category (+0.1pp share gain).",
-    "implication": "PSBs (government-owned banks like SBI, PNB, Bank of Baroda) hold 63.5% of debit cards, largely because of Jan Dhan \u2014 the government scheme that opened basic bank accounts for millions of low-income households. Many of these accounts have little activity. If you're using debit transaction data for credit assessment, PSB debit data needs to be treated very differently from, say, HDFC or Kotak debit customers.",
+    "title": "PSB banks hold 63.4% of debit cards \u2014 Payments gaining share in Oct 2026",
+    "body": "Public sector banks account for 63.4% of total debit cards outstanding in Oct 2026 (-0.1pp vs prior month). Private banks hold 25.7%. Payments banks are the fastest-growing category (+0.1pp share gain).",
+    "implication": "PSBs (government-owned banks like SBI, PNB, Bank of Baroda) hold 63.4% of debit cards, largely because of Jan Dhan \u2014 the government scheme that opened basic bank accounts for millions of low-income households. Many of these accounts have little activity. If you're using debit transaction data for credit assessment, PSB debit data needs to be treated very differently from, say, HDFC or Kotak debit customers.",
     "reasoning": {
       "signals": [
         {
           "key": "groups.dc.by_type.categories.PSB.share_pct",
-          "value": 63.46
+          "value": 63.39
         },
         {
           "key": "groups.dc.by_type.categories.PSB.share_delta_pp",
-          "value": -0.1
+          "value": -0.07
         },
         {
           "key": "groups.dc.by_type.categories.Private.share_pct",
-          "value": 25.83
+          "value": 25.74
         },
         {
           "key": "groups.dc.by_type.categories.Payments.share_delta_pp",
-          "value": 0.12
+          "value": 0.11
         }
       ],
       "chain": [
-        "PSBs hold 63.5% of debit cards \u2014 primarily through Jan Dhan scheme linkage, not active acquisition",
+        "PSBs hold 63.4% of debit cards \u2014 primarily through Jan Dhan scheme linkage, not active acquisition",
         "Jan Dhan portfolios skew toward low-income, low-activity accounts with thin or no transaction histories",
         "PSB and private bank debit data require separate calibration for transaction-based credit underwriting"
       ]
     },
     "basis": {
       "facts": [
-        "PSB.share_pct: 63.46",
-        "PSB.share_delta_pp: -0.1",
-        "Private.share_pct: 25.83",
-        "Payments.share_delta_pp: 0.12",
+        "PSB.share_pct: 63.39",
+        "PSB.share_delta_pp: -0.07",
+        "Private.share_pct: 25.74",
+        "Payments.share_delta_pp: 0.11",
         "Source: web/public/data/atm_pos_consolidated.csv"
       ],
       "inferences": [
-        "PSBs hold 63.5% of debit cards \u2014 primarily through Jan Dhan scheme linkage, not active acquisition",
+        "PSBs hold 63.4% of debit cards \u2014 primarily through Jan Dhan scheme linkage, not active acquisition",
         "Jan Dhan portfolios skew toward low-income, low-activity accounts with thin or no transaction histories",
         "PSB and private bank debit data require separate calibration for transaction-based credit underwriting"
       ]
@@ -706,20 +844,20 @@
     "id": "dc-top-bank-leader",
     "group": "dc",
     "cut": "top_n",
-    "period": "Sep 2026",
+    "period": "Oct 2026",
     "type": "insight",
     "title": "STATE BANK OF INDIA leads DC cards at 24.9%",
-    "body": "STATE BANK OF INDIA holds 24.9% of total debit cards in Sep 2026 (-0.2% MoM). Top 5 banks account for 50.2% (-0.2pp vs prior month).",
-    "implication": "Top 5 banks hold 50.2% of debit cards. If you're using debit transaction data for credit underwriting (assessing someone's spending behaviour before giving them a loan), the quality of that data depends heavily on whether these top banks are sharing data with you. Without coverage from at least 2-3 of them, you're missing nearly half the market.",
+    "body": "STATE BANK OF INDIA holds 24.9% of total debit cards in Oct 2026 (+0.1% MoM). Top 5 banks account for 50.1% (-0.1pp vs prior month).",
+    "implication": "Top 5 banks hold 50.1% of debit cards. If you're using debit transaction data for credit underwriting (assessing someone's spending behaviour before giving them a loan), the quality of that data depends heavily on whether these top banks are sharing data with you. Without coverage from at least 2-3 of them, you're missing nearly half the market.",
     "reasoning": {
       "signals": [
         {
           "key": "groups.dc.top_n.top5_share_pct",
-          "value": 50.2
+          "value": 50.1
         },
         {
           "key": "groups.dc.top_n.top5_share_delta_pp",
-          "value": -0.25
+          "value": -0.1
         },
         {
           "key": "groups.dc.top_n.banks.0.share_pct",
@@ -727,25 +865,25 @@
         },
         {
           "key": "groups.dc.top_n.banks.0.mom_pct",
-          "value": -0.23
+          "value": 0.14
         }
       ],
       "chain": [
-        "Top 5 banks hold 50.2% of debit cards \u2014 STATE BANK OF INDIA alone accounts for 24.9%",
+        "Top 5 banks hold 50.1% of debit cards \u2014 STATE BANK OF INDIA alone accounts for 24.9%",
         "Debit transaction data coverage for underwriting depends on data-sharing with these top institutions",
         "Without data from 2-3 of these banks, nearly half the debit market is invisible for credit decisions"
       ]
     },
     "basis": {
       "facts": [
-        "top_n.top5_share_pct: 50.2",
-        "top_n.top5_share_delta_pp: -0.25",
+        "top_n.top5_share_pct: 50.1",
+        "top_n.top5_share_delta_pp: -0.1",
         "0.share_pct: 24.86",
-        "0.mom_pct: -0.23",
+        "0.mom_pct: 0.14",
         "Source: web/public/data/atm_pos_consolidated.csv"
       ],
       "inferences": [
-        "Top 5 banks hold 50.2% of debit cards \u2014 STATE BANK OF INDIA alone accounts for 24.9%",
+        "Top 5 banks hold 50.1% of debit cards \u2014 STATE BANK OF INDIA alone accounts for 24.9%",
         "Debit transaction data coverage for underwriting depends on data-sharing with these top institutions",
         "Without data from 2-3 of these banks, nearly half the debit market is invisible for credit decisions"
       ]
@@ -778,41 +916,41 @@
     "id": "gap-dc-cash-dominance",
     "group": "dc",
     "cut": "total",
-    "period": "Sep 2026",
+    "period": "Oct 2026",
     "type": "gap",
-    "title": "Gap: DC ATM cash at 80.4% of DC volume \u2014 digital transition is incomplete",
-    "body": "Despite growth in digital payments, ATM cash withdrawals still account for 80.4% of total debit card transaction volume in Sep 2026 (+0.6pp vs prior month). DC ecommerce is only 5.3% of DC volume. India's debit card base remains overwhelmingly cash-dependent.",
-    "implication": "80.4% of debit card spending is ATM cash. Cash leaves no digital record \u2014 you can't tell where it was spent or on what. For lenders trying to assess a debit card holder's financial behaviour, the transaction history is mostly blank. Bureau scores (CIBIL, Experian) remain the primary tool for this segment \u2014 debit transaction data alone isn't enough yet.",
+    "title": "Gap: DC ATM cash at 80.0% of DC volume \u2014 digital transition is incomplete",
+    "body": "Despite growth in digital payments, ATM cash withdrawals still account for 80.0% of total debit card transaction volume in Oct 2026 (-0.4pp vs prior month). DC ecommerce is only 5.5% of DC volume. India's debit card base remains overwhelmingly cash-dependent.",
+    "implication": "80.0% of debit card spending is ATM cash. Cash leaves no digital record \u2014 you can't tell where it was spent or on what. For lenders trying to assess a debit card holder's financial behaviour, the transaction history is mostly blank. Bureau scores (CIBIL, Experian) remain the primary tool for this segment \u2014 debit transaction data alone isn't enough yet.",
     "reasoning": {
       "signals": [
         {
           "key": "groups.dc.total.cross.dc_atm_withdrawal_vol.share_pct",
-          "value": 80.44
+          "value": 80.01
         },
         {
           "key": "groups.dc.total.cross.dc_atm_withdrawal_vol.share_delta_pp",
-          "value": 0.57
+          "value": -0.43
         },
         {
           "key": "groups.dc.total.cross.dc_ecom_txn_vol.share_pct",
-          "value": 5.26
+          "value": 5.51
         }
       ],
       "chain": [
-        "80.4% of DC volume is ATM cash \u2014 transactions that leave no digital record",
+        "80.0% of DC volume is ATM cash \u2014 transactions that leave no digital record",
         "Cash-dominant customers' financial behaviour is opaque \u2014 spending categories, frequency, merchants all unknown",
         "Bureau scores (CIBIL, Experian) remain essential for this segment; debit transaction data alone is insufficient"
       ]
     },
     "basis": {
       "facts": [
-        "dc_atm_withdrawal_vol.share_pct: 80.44",
-        "dc_atm_withdrawal_vol.share_delta_pp: 0.57",
-        "dc_ecom_txn_vol.share_pct: 5.26",
+        "dc_atm_withdrawal_vol.share_pct: 80.01",
+        "dc_atm_withdrawal_vol.share_delta_pp: -0.43",
+        "dc_ecom_txn_vol.share_pct: 5.51",
         "Source: web/public/data/atm_pos_consolidated.csv"
       ],
       "inferences": [
-        "80.4% of DC volume is ATM cash \u2014 transactions that leave no digital record",
+        "80.0% of DC volume is ATM cash \u2014 transactions that leave no digital record",
         "Cash-dominant customers' financial behaviour is opaque \u2014 spending categories, frequency, merchants all unknown",
         "Bureau scores (CIBIL, Experian) remain essential for this segment; debit transaction data alone is insufficient"
       ]
@@ -844,36 +982,36 @@
     "id": "gap-dc-ecom-low",
     "group": "dc",
     "cut": "total",
-    "period": "Sep 2026",
+    "period": "Oct 2026",
     "type": "gap",
-    "title": "Gap: DC ecommerce at 5.3% of DC volume \u2014 debit cards leave thin digital footprints",
-    "body": "Debit card ecommerce transactions account for only 5.3% of total DC transaction volume in Sep 2026. ATM cash dominates at 80.4%. The vast majority of debit card holders transact primarily via ATM cash withdrawal, with minimal digital payment activity.",
-    "implication": "Only 5.3% of debit card volume is online spending \u2014 the rest is mostly ATM cash. For the typical debit card holder, their transaction history is largely cash withdrawals, which tells you very little about their financial behaviour. To lend to this segment, bureau scores (CIBIL, Experian) and income proxies (salary credits, GST filings) will be far more reliable than transaction data models.",
+    "title": "Gap: DC ecommerce at 5.5% of DC volume \u2014 debit cards leave thin digital footprints",
+    "body": "Debit card ecommerce transactions account for only 5.5% of total DC transaction volume in Oct 2026. ATM cash dominates at 80.0%. The vast majority of debit card holders transact primarily via ATM cash withdrawal, with minimal digital payment activity.",
+    "implication": "Only 5.5% of debit card volume is online spending \u2014 the rest is mostly ATM cash. For the typical debit card holder, their transaction history is largely cash withdrawals, which tells you very little about their financial behaviour. To lend to this segment, bureau scores (CIBIL, Experian) and income proxies (salary credits, GST filings) will be far more reliable than transaction data models.",
     "reasoning": {
       "signals": [
         {
           "key": "groups.dc.total.cross.dc_ecom_txn_vol.share_pct",
-          "value": 5.26
+          "value": 5.51
         },
         {
           "key": "groups.dc.total.cross.dc_atm_withdrawal_vol.share_pct",
-          "value": 80.44
+          "value": 80.01
         }
       ],
       "chain": [
-        "DC ecommerce at only 5.3% of DC volume \u2014 debit history is predominantly ATM cash withdrawals",
+        "DC ecommerce at only 5.5% of DC volume \u2014 debit history is predominantly ATM cash withdrawals",
         "Cash withdrawal records reveal nothing about spending behaviour \u2014 categories, merchants, frequency unknown",
         "Income proxies (salary credits, GST filings) and bureau scores are more reliable than transaction models for this segment"
       ]
     },
     "basis": {
       "facts": [
-        "dc_ecom_txn_vol.share_pct: 5.26",
-        "dc_atm_withdrawal_vol.share_pct: 80.44",
+        "dc_ecom_txn_vol.share_pct: 5.51",
+        "dc_atm_withdrawal_vol.share_pct: 80.01",
         "Source: web/public/data/atm_pos_consolidated.csv"
       ],
       "inferences": [
-        "DC ecommerce at only 5.3% of DC volume \u2014 debit history is predominantly ATM cash withdrawals",
+        "DC ecommerce at only 5.5% of DC volume \u2014 debit history is predominantly ATM cash withdrawals",
         "Cash withdrawal records reveal nothing about spending behaviour \u2014 categories, merchants, frequency unknown",
         "Income proxies (salary credits, GST filings) and bureau scores are more reliable than transaction models for this segment"
       ]
@@ -904,36 +1042,36 @@
     "id": "infra-qr-per-pos",
     "group": "infra",
     "cut": "total",
-    "period": "Sep 2026",
+    "period": "Oct 2026",
     "type": "insight",
-    "title": "India now has 85 UPI QR codes per POS terminal \u2014 the jump is ICICI Bank's count, not a real shift",
+    "title": "India now has 94 UPI QR codes per POS terminal \u2014 the jump is ICICI Bank's count, not a real shift",
     "body": "This ratio is inflated by its denominator: ICICI Bank's reported count fell sharply in a single month. Across every other bank the denominator held steady, so that part of the ratio's rise is a reporting artifact, not the market pulling apart.",
     "implication": "Discount the record \u2014 the ratio moved because ICICI Bank's reported count changed, not because the two sides really diverged.",
     "reasoning": {
       "signals": [
         {
           "key": "groups.infra.total.metrics.upi_qr.latest",
-          "value": 885504973.0
+          "value": 1008694443.0
         },
         {
           "key": "groups.infra.total.metrics.pos_terminals.latest",
-          "value": 10419206.0
+          "value": 10712100.0
         },
         {
           "key": "groups.infra.total.metrics.upi_qr.prior",
-          "value": 813030623.0
+          "value": 885504973.0
         },
         {
           "key": "groups.infra.total.metrics.pos_terminals.prior",
-          "value": 10207640.0
+          "value": 10419206.0
         },
         {
           "key": "groups.infra.total.metrics.upi_qr.mom_pct",
-          "value": 8.91
+          "value": 13.91
         },
         {
           "key": "groups.infra.total.metrics.pos_terminals.mom_pct",
-          "value": 2.07
+          "value": 2.81
         }
       ],
       "chain": [
@@ -943,23 +1081,23 @@
     },
     "basis": {
       "facts": [
-        "upi_qr.latest: 885504973.0",
-        "pos_terminals.latest: 10419206.0",
-        "upi_qr.prior: 813030623.0",
-        "pos_terminals.prior: 10207640.0",
-        "upi_qr.mom_pct: 8.91",
-        "pos_terminals.mom_pct: 2.07",
+        "upi_qr.latest: 1008694443.0",
+        "pos_terminals.latest: 10712100.0",
+        "upi_qr.prior: 885504973.0",
+        "pos_terminals.prior: 10419206.0",
+        "upi_qr.mom_pct: 13.91",
+        "pos_terminals.mom_pct: 2.81",
         "Source: web/public/data/atm_pos_consolidated.csv",
         {
           "metric": "upi-qr-per-pos",
           "scan_metric": "pos-bank-scan",
           "dominant": true,
           "top_entity": "ICICI BANK LTD",
-          "top_move_share": 1.2095,
-          "mom_pct": 2.07,
-          "ex_top_yoy_pct": 3.6,
-          "agg_value": 84.99,
-          "period": "2026-09-30",
+          "top_move_share": 1.294,
+          "mom_pct": 2.81,
+          "ex_top_yoy_pct": 4.67,
+          "agg_value": 94.16,
+          "period": "2026-10-31",
           "via_denominator": true,
           "window": "yoy"
         }
@@ -1017,43 +1155,43 @@
     "id": "infra-pos-streak",
     "group": "infra",
     "cut": "total",
-    "period": "Sep 2026",
+    "period": "Oct 2026",
     "type": "insight",
-    "title": "POS terminals extend growth streak to 3 straight months",
-    "body": "POS terminal numbers have now risen for 3 consecutive months as of Sep 2026, up from a 2-month streak in Aug. Streak extended 2 \u2192 3 periods of monthly growth.",
-    "implication": "At 3 consecutive months, the current run is extending for a second straight period, but it remains well short of the 17-period streak that peaked in Oct 2025 and even short of this year's 4-period run in Mar 2026 \u2014 growth has reset to 0 twice since then rather than building a sustained run.",
+    "title": "POS terminals grow for a 4th straight month in Oct",
+    "body": "POS terminal numbers have now risen for 4 consecutive months as of Oct 2026, up from a 3-month streak in Sep. Streak extended 3 \u2192 4 periods of monthly growth.",
+    "implication": "At 4 months, the current streak has only just matched the Mar 2026 run that reset immediately afterward \u2014 the network has not yet shown it can sustain growth past this point since last year's 17-month run ended.",
     "reasoning": {
       "signals": [
         {
           "key": "groups.infra.total.metrics.pos_terminals.latest",
-          "value": 10419206.0
+          "value": 10712100.0
         },
         {
           "key": "groups.infra.total.metrics.pos_terminals.streak_months",
-          "value": 3.0
+          "value": 4.0
         },
         {
           "key": "groups.infra.total.metrics.pos_terminals.qoq_pct",
-          "value": 5.01
+          "value": 2.81
         }
       ],
       "chain": [
-        "POS terminals have grown for 3 straight months now, up from a streak of 2 last period.",
-        "That's still far below the 17-period streak that peaked in Oct 2025, which itself followed a reset to 0 in Nov 2025.",
-        "Since then, streaks have repeatedly reset to 0 (Apr 2026, Jun 2026) before climbing again, reaching 4 periods in Mar 2026 and now 3 in Sep 2026."
+        "The current growth streak reached 4 consecutive months in Oct 2026, up from 3 in Sep.",
+        "This matches the 4-period run seen in Mar 2026, which reset to 0 the very next month.",
+        "The longest run in this series was 17 consecutive months, peaking in Oct 2025 before resetting to 0."
       ]
     },
     "basis": {
       "facts": [
-        "pos_terminals.latest: 10419206.0",
-        "pos_terminals.streak_months: 3.0",
-        "pos_terminals.qoq_pct: 5.01",
+        "pos_terminals.latest: 10712100.0",
+        "pos_terminals.streak_months: 4.0",
+        "pos_terminals.qoq_pct: 2.81",
         "Source: web/public/data/atm_pos_consolidated.csv"
       ],
       "inferences": [
-        "POS terminals have grown for 3 straight months now, up from a streak of 2 last period.",
-        "That's still far below the 17-period streak that peaked in Oct 2025, which itself followed a reset to 0 in Nov 2025.",
-        "Since then, streaks have repeatedly reset to 0 (Apr 2026, Jun 2026) before climbing again, reaching 4 periods in Mar 2026 and now 3 in Sep 2026."
+        "The current growth streak reached 4 consecutive months in Oct 2026, up from 3 in Sep.",
+        "This matches the 4-period run seen in Mar 2026, which reset to 0 the very next month.",
+        "The longest run in this series was 17 consecutive months, peaking in Oct 2025 before resetting to 0."
       ]
     },
     "sourceSignals": [
@@ -1086,58 +1224,58 @@
     "id": "infra-pos-yoy",
     "group": "infra",
     "cut": "total",
-    "period": "Sep 2026",
+    "period": "Oct 2026",
     "type": "insight",
-    "title": "POS terminal growth -14.0% YoY \u2014 but it's ICICI Bank, not the market",
-    "body": "The headline -14.0% year-on-year move is largely ICICI Bank: its reported count fell sharply in a single month and accounts for most of the change, while across every other bank the total edged up over the year. This looks like a base or reporting change at ICICI Bank, not a market-wide shift. (The specific reason is not yet sourced; the concentration is straight from the bank-level data.)",
+    "title": "POS terminal growth -13.0% YoY \u2014 but it's ICICI Bank, not the market",
+    "body": "The headline -13.0% year-on-year move is largely ICICI Bank: its reported count fell sharply in a single month and accounts for most of the change, while across every other bank the total edged up over the year. This looks like a base or reporting change at ICICI Bank, not a market-wide shift. (The specific reason is not yet sourced; the concentration is straight from the bank-level data.)",
     "implication": "Read the market signal off the other banks, whose total edged up over the year, not the headline, which includes ICICI Bank's reporting change.",
     "reasoning": {
       "signals": [
         {
           "key": "groups.infra.total.metrics.pos_terminals.yoy_pct",
-          "value": -14.01
+          "value": -12.97
         },
         {
           "key": "groups.infra.total.metrics.pos_terminals.yoy_prior_pct",
-          "value": -14.68
+          "value": -14.01
         },
         {
           "key": "groups.infra.total.metrics.pos_terminals.yoy_accel_pp",
-          "value": 0.67
+          "value": 1.04
         },
         {
           "key": "groups.infra.total.metrics.pos_terminals.latest",
-          "value": 10419206.0
+          "value": 10712100.0
         }
       ],
       "chain": [
-        "The headline -14.0% year-on-year move is largely ICICI Bank: its reported count fell sharply in a single month and accounts for most of the change, while across every other bank the total edged up over the year. This looks like a base or reporting change at ICICI Bank, not a market-wide shift. (The specific reason is not yet sourced; the concentration is straight from the bank-level data.)",
+        "The headline -13.0% year-on-year move is largely ICICI Bank: its reported count fell sharply in a single month and accounts for most of the change, while across every other bank the total edged up over the year. This looks like a base or reporting change at ICICI Bank, not a market-wide shift. (The specific reason is not yet sourced; the concentration is straight from the bank-level data.)",
         "Read the market signal off the other banks, whose total edged up over the year, not the headline, which includes ICICI Bank's reporting change."
       ]
     },
     "basis": {
       "facts": [
-        "pos_terminals.yoy_pct: -14.01",
-        "pos_terminals.yoy_prior_pct: -14.68",
-        "pos_terminals.yoy_accel_pp: 0.67",
-        "pos_terminals.latest: 10419206.0",
+        "pos_terminals.yoy_pct: -12.97",
+        "pos_terminals.yoy_prior_pct: -14.01",
+        "pos_terminals.yoy_accel_pp: 1.04",
+        "pos_terminals.latest: 10712100.0",
         "Source: web/public/data/atm_pos_consolidated.csv",
         {
           "metric": "pos-terminals-yoy",
           "scan_metric": "pos-bank-scan",
           "dominant": true,
           "top_entity": "ICICI BANK LTD",
-          "top_move_share": 1.2095,
-          "mom_pct": 2.07,
-          "ex_top_yoy_pct": 3.6,
-          "agg_value": -14.01,
-          "period": "2026-09-30",
+          "top_move_share": 1.294,
+          "mom_pct": 2.81,
+          "ex_top_yoy_pct": 4.67,
+          "agg_value": -12.97,
+          "period": "2026-10-31",
           "via_denominator": false,
           "window": "yoy"
         }
       ],
       "inferences": [
-        "The headline -14.0% year-on-year move is largely ICICI Bank: its reported count fell sharply in a single month and accounts for most of the change, while across every other bank the total edged up over the year. This looks like a base or reporting change at ICICI Bank, not a market-wide shift. (The specific reason is not yet sourced; the concentration is straight from the bank-level data.)",
+        "The headline -13.0% year-on-year move is largely ICICI Bank: its reported count fell sharply in a single month and accounts for most of the change, while across every other bank the total edged up over the year. This looks like a base or reporting change at ICICI Bank, not a market-wide shift. (The specific reason is not yet sourced; the concentration is straight from the bank-level data.)",
         "Read the market signal off the other banks, whose total edged up over the year, not the headline, which includes ICICI Bank's reporting change."
       ]
     },
@@ -1172,58 +1310,58 @@
     "id": "infra-upi-yoy",
     "group": "infra",
     "cut": "total",
-    "period": "Sep 2026",
+    "period": "Oct 2026",
     "type": "insight",
-    "title": "UPI QR acceptance +24.9% YoY \u2014 but it's Axis Bank, not the market",
-    "body": "The headline +24.9% year-on-year move is largely Axis Bank: its reported count jumped in a single month and accounts for most of the change, while across every other bank the total kept growing over the year. This looks like a base or reporting change at Axis Bank, not a market-wide shift. (The specific reason is not yet sourced; the concentration is straight from the bank-level data.)",
+    "title": "UPI QR acceptance +40.6% YoY \u2014 but it's Axis Bank, not the market",
+    "body": "The headline +40.6% year-on-year move is largely Axis Bank: its reported count jumped in a single month and accounts for most of the change, while across every other bank the total kept growing over the year. This looks like a base or reporting change at Axis Bank, not a market-wide shift. (The specific reason is not yet sourced; the concentration is straight from the bank-level data.)",
     "implication": "Read the market signal off the other banks, whose total kept growing over the year, not the headline, which includes Axis Bank's reporting change.",
     "reasoning": {
       "signals": [
         {
           "key": "groups.infra.total.metrics.upi_qr.yoy_pct",
-          "value": 24.9
+          "value": 40.6
         },
         {
           "key": "groups.infra.total.metrics.upi_qr.yoy_prior_pct",
-          "value": 16.52
+          "value": 24.9
         },
         {
           "key": "groups.infra.total.metrics.upi_qr.yoy_accel_pp",
-          "value": 8.38
+          "value": 15.7
         },
         {
           "key": "groups.infra.total.metrics.upi_qr.latest",
-          "value": 885504973.0
+          "value": 1008694443.0
         }
       ],
       "chain": [
-        "The headline +24.9% year-on-year move is largely Axis Bank: its reported count jumped in a single month and accounts for most of the change, while across every other bank the total kept growing over the year. This looks like a base or reporting change at Axis Bank, not a market-wide shift. (The specific reason is not yet sourced; the concentration is straight from the bank-level data.)",
+        "The headline +40.6% year-on-year move is largely Axis Bank: its reported count jumped in a single month and accounts for most of the change, while across every other bank the total kept growing over the year. This looks like a base or reporting change at Axis Bank, not a market-wide shift. (The specific reason is not yet sourced; the concentration is straight from the bank-level data.)",
         "Read the market signal off the other banks, whose total kept growing over the year, not the headline, which includes Axis Bank's reporting change."
       ]
     },
     "basis": {
       "facts": [
-        "upi_qr.yoy_pct: 24.9",
-        "upi_qr.yoy_prior_pct: 16.52",
-        "upi_qr.yoy_accel_pp: 8.38",
-        "upi_qr.latest: 885504973.0",
+        "upi_qr.yoy_pct: 40.6",
+        "upi_qr.yoy_prior_pct: 24.9",
+        "upi_qr.yoy_accel_pp: 15.7",
+        "upi_qr.latest: 1008694443.0",
         "Source: web/public/data/atm_pos_consolidated.csv",
         {
           "metric": "upi-qr-yoy",
           "scan_metric": "upi-qr-bank-scan",
           "dominant": true,
           "top_entity": "AXIS BANK LTD",
-          "top_move_share": 0.8724,
-          "mom_pct": 8.91,
-          "ex_top_yoy_pct": 16.01,
-          "agg_value": 24.9,
-          "period": "2026-09-30",
+          "top_move_share": 0.9327,
+          "mom_pct": 13.91,
+          "ex_top_yoy_pct": 16.14,
+          "agg_value": 40.6,
+          "period": "2026-10-31",
           "via_denominator": false,
           "window": "mom"
         }
       ],
       "inferences": [
-        "The headline +24.9% year-on-year move is largely Axis Bank: its reported count jumped in a single month and accounts for most of the change, while across every other bank the total kept growing over the year. This looks like a base or reporting change at Axis Bank, not a market-wide shift. (The specific reason is not yet sourced; the concentration is straight from the bank-level data.)",
+        "The headline +40.6% year-on-year move is largely Axis Bank: its reported count jumped in a single month and accounts for most of the change, while across every other bank the total kept growing over the year. This looks like a base or reporting change at Axis Bank, not a market-wide shift. (The specific reason is not yet sourced; the concentration is straight from the bank-level data.)",
         "Read the market signal off the other banks, whose total kept growing over the year, not the headline, which includes Axis Bank's reporting change."
       ]
     },
@@ -1258,48 +1396,48 @@
     "id": "infra-upi-vs-bharat-qr",
     "group": "infra",
     "cut": "total",
-    "period": "Sep 2026",
+    "period": "Oct 2026",
     "type": "insight",
-    "title": "UPI-to-Bharat QR ratio surges to a record 165.8x in Sep",
-    "body": "There were 165.8 UPI QR codes for every Bharat QR code in Sep 2026. Ratio rose 152.5x \u2192 165.8x, a 13.28-point jump to a fresh high.",
-    "implication": "The 13.28-point jump is the sharpest widening in this ratio's 33-period history, breaking the much slower pace of gain (just 0.14 points in Aug) seen through most of 2026 \u2014 UPI QR acceptance is pulling further ahead of Bharat QR.",
+    "title": "UPI QR ratio hits record 188.1x, widens by 22.31 points",
+    "body": "There were 188.1 UPI QR codes for every Bharat QR code in Oct 2026. Ratio rose 165.8x \u2192 188.1x, a 22.31-point jump to a fresh high.",
+    "implication": "Two record-breaking jumps in a row \u2014 13.28 points in Sep, 22.31 points in Oct \u2014 show UPI QR acceptance pulling further ahead of Bharat QR at an accelerating pace, not a one-off spike.",
     "reasoning": {
       "signals": [
         {
           "key": "groups.infra.total.metrics.upi_qr.latest",
-          "value": 885504973.0
+          "value": 1008694443.0
         },
         {
           "key": "groups.infra.total.metrics.bharat_qr.latest",
-          "value": 5340323.0
+          "value": 5361728.0
         },
         {
           "key": "groups.infra.total.metrics.upi_qr.mom_pct",
-          "value": 8.91
+          "value": 13.91
         },
         {
           "key": "groups.infra.total.metrics.bharat_qr.mom_pct",
-          "value": 0.19
+          "value": 0.4
         }
       ],
       "chain": [
-        "The UPI-to-Bharat QR ratio reached 165.8x in Sep 2026, up 13.28 points from 152.5x in Aug.",
-        "That's a far bigger jump than Aug's 0.14-point rise from Jul's 152.4x.",
-        "This is the highest reading across the 33-period series, widening a gap that was already at its widest on record."
+        "The UPI-to-Bharat QR ratio climbed to 188.1x in Oct 2026, up 22.31 points from 165.8x in Sep.",
+        "This is a bigger one-month jump than Sep's 13.28-point rise from 152.5x, which was itself a record at the time.",
+        "The ratio has moved from 53.5x in Jan 2024 to 188.1x in Oct 2026, more than tripling in under three years."
       ]
     },
     "basis": {
       "facts": [
-        "upi_qr.latest: 885504973.0",
-        "bharat_qr.latest: 5340323.0",
-        "upi_qr.mom_pct: 8.91",
-        "bharat_qr.mom_pct: 0.19",
+        "upi_qr.latest: 1008694443.0",
+        "bharat_qr.latest: 5361728.0",
+        "upi_qr.mom_pct: 13.91",
+        "bharat_qr.mom_pct: 0.4",
         "Source: web/public/data/atm_pos_consolidated.csv"
       ],
       "inferences": [
-        "The UPI-to-Bharat QR ratio reached 165.8x in Sep 2026, up 13.28 points from 152.5x in Aug.",
-        "That's a far bigger jump than Aug's 0.14-point rise from Jul's 152.4x.",
-        "This is the highest reading across the 33-period series, widening a gap that was already at its widest on record."
+        "The UPI-to-Bharat QR ratio climbed to 188.1x in Oct 2026, up 22.31 points from 165.8x in Sep.",
+        "This is a bigger one-month jump than Sep's 13.28-point rise from 152.5x, which was itself a record at the time.",
+        "The ratio has moved from 53.5x in Jan 2024 to 188.1x in Oct 2026, more than tripling in under three years."
       ]
     },
     "sourceSignals": [
@@ -1343,44 +1481,104 @@
     "prompt_version": "1.12"
   },
   {
+    "id": "infra-category-pos-share",
+    "group": "infra",
+    "cut": "by_type",
+    "period": "Oct 2026",
+    "type": "insight",
+    "title": "Private banks fastest-growing in POS terminal deployment in Oct 2026 (+0.4pp share)",
+    "body": "Private banks hold 80.0% of total POS terminals in Oct 2026, gaining +0.4pp vs prior month. PSB banks lost the most share.",
+    "implication": "Private banks gaining POS share means they're building more merchant relationships in that segment. Banks that own the POS network also own the merchant's transaction data \u2014 daily sales, busy periods, average ticket size. That data is the foundation for merchant lending (small business loans based on sales history). Watch which bank type is expanding POS \u2014 they're positioning for merchant credit.",
+    "reasoning": {
+      "signals": [
+        {
+          "key": "groups.infra.by_type.categories.Private.share_pct",
+          "value": 79.97
+        },
+        {
+          "key": "groups.infra.by_type.categories.Private.share_delta_pp",
+          "value": 0.37
+        }
+      ],
+      "chain": [
+        "Private banks gained 0.4pp POS share \u2014 building more merchant acquiring relationships",
+        "Banks owning the POS network own the merchant's transaction data (daily sales, ticket size, frequency)",
+        "POS share expansion is a leading indicator of positioning for merchant credit (working capital, cash advances)"
+      ]
+    },
+    "basis": {
+      "facts": [
+        "Private.share_pct: 79.97",
+        "Private.share_delta_pp: 0.37",
+        "Source: web/public/data/atm_pos_consolidated.csv"
+      ],
+      "inferences": [
+        "Private banks gained 0.4pp POS share \u2014 building more merchant acquiring relationships",
+        "Banks owning the POS network own the merchant's transaction data (daily sales, ticket size, frequency)",
+        "POS share expansion is a leading indicator of positioning for merchant credit (working capital, cash advances)"
+      ]
+    },
+    "sourceSignals": [
+      "groups.infra.by_type.categories.Private.share_pct",
+      "groups.infra.by_type.categories.Private.share_delta_pp"
+    ],
+    "effect": {
+      "highlight": [
+        "Private",
+        "Total"
+      ],
+      "tab": "distribution",
+      "distMode": "pct",
+      "focusCard": "pos_terminals",
+      "cut": {
+        "shape": "level",
+        "metrics": []
+      }
+    },
+    "exploreAction": {
+      "mode": "by_type"
+    },
+    "representation": "deterministic"
+  },
+  {
     "id": "infra-top-bank-pos",
     "group": "infra",
     "cut": "top_n",
-    "period": "Sep 2026",
+    "period": "Oct 2026",
     "type": "insight",
-    "title": "RBL BANK LTD leads POS terminal deployment at 26.8% market share",
-    "body": "RBL BANK LTD has deployed 27.9 lakh POS terminals in Sep 2026, accounting for 26.8% of total (+1.1% MoM). Top 5 banks hold 91.4% of all POS terminals.",
-    "implication": "5 banks own 91.4% of all POS machines in India. That also means merchant transaction data \u2014 what each shop turns over, how often \u2014 sits largely with those same 5 banks. Merchant credit underwritten on sales history therefore rests on a data relationship with one of them, or on an alternate source such as GST returns or UPI transaction feeds.",
+    "title": "RBL BANK LTD leads POS terminal deployment at 26.6% market share",
+    "body": "RBL BANK LTD has deployed 28.4 lakh POS terminals in Oct 2026, accounting for 26.6% of total (+1.8% MoM). Top 5 banks hold 91.5% of all POS terminals (+0.1pp vs prior month).",
+    "implication": "5 banks own 91.5% of all POS machines in India. That also means merchant transaction data \u2014 what each shop turns over, how often \u2014 sits largely with those same 5 banks. Merchant credit underwritten on sales history therefore rests on a data relationship with one of them, or on an alternate source such as GST returns or UPI transaction feeds.",
     "reasoning": {
       "signals": [
         {
           "key": "groups.infra.top_n.top5_share_pct",
-          "value": 91.41
+          "value": 91.55
         },
         {
           "key": "groups.infra.top_n.banks.0.share_pct",
-          "value": 26.81
+          "value": 26.55
         },
         {
           "key": "groups.infra.top_n.banks.0.mom_pct",
-          "value": 1.13
+          "value": 1.81
         }
       ],
       "chain": [
-        "Top 5 banks own 91.4% of POS terminals \u2014 merchant acquiring infrastructure is highly concentrated",
+        "Top 5 banks own 91.5% of POS terminals \u2014 merchant acquiring infrastructure is highly concentrated",
         "Merchant transaction data (sales history for credit underwriting) sits with the same institutions",
         "Merchant credit without data partnerships with these banks requires alternate sources \u2014 GST returns, UPI transaction feeds"
       ]
     },
     "basis": {
       "facts": [
-        "top_n.top5_share_pct: 91.41",
-        "0.share_pct: 26.81",
-        "0.mom_pct: 1.13",
+        "top_n.top5_share_pct: 91.55",
+        "0.share_pct: 26.55",
+        "0.mom_pct: 1.81",
         "Source: web/public/data/atm_pos_consolidated.csv"
       ],
       "inferences": [
-        "Top 5 banks own 91.4% of POS terminals \u2014 merchant acquiring infrastructure is highly concentrated",
+        "Top 5 banks own 91.5% of POS terminals \u2014 merchant acquiring infrastructure is highly concentrated",
         "Merchant transaction data (sales history for credit underwriting) sits with the same institutions",
         "Merchant credit without data partnerships with these banks requires alternate sources \u2014 GST returns, UPI transaction feeds"
       ]
@@ -1412,41 +1610,41 @@
     "id": "gap-atm-offsite-decline",
     "group": "infra",
     "cut": "total",
-    "period": "Sep 2026",
+    "period": "Oct 2026",
     "type": "gap",
-    "title": "Gap: Offsite ATMs declining -0.3% MoM \u2014 rural cash access contracting",
-    "body": "Offsite ATMs fell 0.3% MoM in Sep 2026 (now 73,092). Offsite ATMs serve rural and semi-urban populations where branch presence is limited \u2014 their decline reduces physical cash access for underserved geographies.",
+    "title": "Gap: Offsite ATMs declining -0.4% MoM \u2014 rural cash access contracting",
+    "body": "Offsite ATMs fell 0.4% MoM in Oct 2026 (now 72,819), while onsite ATMs grew +0.2% MoM. Offsite ATMs serve rural and semi-urban populations where branch presence is limited \u2014 their decline reduces physical cash access for underserved geographies.",
     "implication": "Offsite ATMs are standalone machines in villages, petrol pumps, small towns \u2014 placed away from bank branches specifically to serve rural areas. When these decline and digital payments haven't reached those areas yet, rural borrowers lose their easiest way to access cash for repayment. If you have loans in rural geographies, check whether ATM coverage in those areas is shrinking \u2014 it can make EMI collection harder.",
     "reasoning": {
       "signals": [
         {
           "key": "groups.infra.total.metrics.atm_offsite.mom_pct",
-          "value": -0.28
+          "value": -0.37
         },
         {
           "key": "groups.infra.total.metrics.atm_offsite.latest",
-          "value": 73092.0
+          "value": 72819.0
         },
         {
           "key": "groups.infra.total.metrics.atm_onsite.mom_pct",
-          "value": -0.02
+          "value": 0.16
         }
       ],
       "chain": [
-        "Offsite ATMs (standalone machines in rural/semi-urban areas away from branches) fell 0.3% MoM",
+        "Offsite ATMs (standalone machines in rural/semi-urban areas away from branches) fell 0.4% MoM",
         "Rural borrowers without digital payment access rely on offsite ATMs as primary cash access point for loan repayment",
         "Declining offsite ATM coverage can impair EMI collection in areas where digital payment penetration is still low"
       ]
     },
     "basis": {
       "facts": [
-        "atm_offsite.mom_pct: -0.28",
-        "atm_offsite.latest: 73092.0",
-        "atm_onsite.mom_pct: -0.02",
+        "atm_offsite.mom_pct: -0.37",
+        "atm_offsite.latest: 72819.0",
+        "atm_onsite.mom_pct: 0.16",
         "Source: web/public/data/atm_pos_consolidated.csv"
       ],
       "inferences": [
-        "Offsite ATMs (standalone machines in rural/semi-urban areas away from branches) fell 0.3% MoM",
+        "Offsite ATMs (standalone machines in rural/semi-urban areas away from branches) fell 0.4% MoM",
         "Rural borrowers without digital payment access rely on offsite ATMs as primary cash access point for loan repayment",
         "Declining offsite ATM coverage can impair EMI collection in areas where digital payment penetration is still low"
       ]
@@ -1478,36 +1676,36 @@
     "id": "gap-pos-concentration",
     "group": "infra",
     "cut": "top_n",
-    "period": "Sep 2026",
+    "period": "Oct 2026",
     "type": "gap",
-    "title": "Gap: Top 5 banks hold 91.4% of POS terminals \u2014 acquiring market is highly concentrated",
-    "body": "In Sep 2026, the top 5 banks account for 91.4% of all deployed POS terminals in India. RBL BANK LTD leads at 26.8% market share. All remaining banks combined share less than 8.6% of merchant acquiring infrastructure.",
-    "implication": "91.4% of all POS machines in India are owned by just 5 banks \u2014 and so is most of the merchant transaction data that comes with them. If you're building merchant credit products (loans to shopkeepers or small businesses) and don't have data partnerships with these top banks, you're working with an incomplete picture. Alternate sources \u2014 GST filings, UPI transaction data \u2014 can partially fill this gap.",
+    "title": "Gap: Top 5 banks hold 91.5% of POS terminals \u2014 acquiring market is highly concentrated",
+    "body": "In Oct 2026, the top 5 banks account for 91.5% of all deployed POS terminals in India. RBL BANK LTD leads at 26.6% market share. All remaining banks combined share less than 8.5% of merchant acquiring infrastructure.",
+    "implication": "91.5% of all POS machines in India are owned by just 5 banks \u2014 and so is most of the merchant transaction data that comes with them. If you're building merchant credit products (loans to shopkeepers or small businesses) and don't have data partnerships with these top banks, you're working with an incomplete picture. Alternate sources \u2014 GST filings, UPI transaction data \u2014 can partially fill this gap.",
     "reasoning": {
       "signals": [
         {
           "key": "groups.infra.top_n.top5_share_pct",
-          "value": 91.41
+          "value": 91.55
         },
         {
           "key": "groups.infra.top_n.banks.0.share_pct",
-          "value": 26.81
+          "value": 26.55
         }
       ],
       "chain": [
-        "Top 5 banks own 91.4% of POS terminals \u2014 merchant acquiring infrastructure highly concentrated",
+        "Top 5 banks own 91.5% of POS terminals \u2014 merchant acquiring infrastructure highly concentrated",
         "Merchant transaction data (sales history needed for credit underwriting) controlled by the same 5 institutions",
         "Merchant credit underwriting without data partnerships with these banks requires alternates \u2014 GST filings, UPI feeds"
       ]
     },
     "basis": {
       "facts": [
-        "top_n.top5_share_pct: 91.41",
-        "0.share_pct: 26.81",
+        "top_n.top5_share_pct: 91.55",
+        "0.share_pct: 26.55",
         "Source: web/public/data/atm_pos_consolidated.csv"
       ],
       "inferences": [
-        "Top 5 banks own 91.4% of POS terminals \u2014 merchant acquiring infrastructure highly concentrated",
+        "Top 5 banks own 91.5% of POS terminals \u2014 merchant acquiring infrastructure highly concentrated",
         "Merchant transaction data (sales history needed for credit underwriting) controlled by the same 5 institutions",
         "Merchant credit underwriting without data partnerships with these banks requires alternates \u2014 GST filings, UPI feeds"
       ]
@@ -1538,54 +1736,54 @@
     "id": "cc-category-rotation",
     "group": "cc",
     "cut": "by_type",
-    "period": "Sep 2026",
+    "period": "Oct 2026",
     "type": "insight",
-    "title": "Credit cards mix rotating toward Small Finance Banks (+1.06 pp share in a year)",
-    "body": "Compared with the same month a year ago, the biggest share gains in credit cards came from Small Finance Banks +1.06 pp; Public Sector Banks +0.12 pp. The ground came from Foreign Banks -0.66 pp; Private Sector Banks -0.52 pp. In all, 1.18 pp of the mix changed hands.",
+    "title": "Credit cards mix rotating toward Small Finance Banks (+1.14 pp share in a year)",
+    "body": "Compared with the same month a year ago, the biggest share gains in credit cards came from Small Finance Banks +1.14 pp; Public Sector Banks +0.28 pp. The ground came from Private Sector Banks -0.74 pp; Foreign Banks -0.68 pp. In all, 1.42 pp of the mix changed hands.",
     "implication": "This is a composition read: it says where the mix is shifting, not why and not what happens next. Watch whether Small Finance Banks holds its gains next month before reading the shift as a trend.",
     "reasoning": {
       "signals": [
         {
           "key": "cc-category-rotation:Small Finance Banks",
-          "value": 1.0578
+          "value": 1.1402
         },
         {
           "key": "cc-category-rotation:Public Sector Banks",
-          "value": 0.122
+          "value": 0.2822
         },
         {
           "key": "cc-category-rotation:Payment Banks",
           "value": 0.0
         },
         {
-          "key": "cc-category-rotation:Private Sector Banks",
-          "value": -0.5243
+          "key": "cc-category-rotation:Foreign Banks",
+          "value": -0.6787
         },
         {
-          "key": "cc-category-rotation:Foreign Banks",
-          "value": -0.6555
+          "key": "cc-category-rotation:Private Sector Banks",
+          "value": -0.7437
         }
       ],
       "chain": [
         "Each segment's share of credit cards is compared with the same month a year earlier \u2014 the change is in percentage points of the mix.",
-        "Top gainer: Small Finance Banks at +1.06 pp. Biggest cession: Foreign Banks at -0.66 pp.",
-        "Rotation mass \u2014 the share that changed hands \u2014 is 1.18 pp."
+        "Top gainer: Small Finance Banks at +1.14 pp. Biggest cession: Private Sector Banks at -0.74 pp.",
+        "Rotation mass \u2014 the share that changed hands \u2014 is 1.42 pp."
       ]
     },
     "basis": {
       "facts": [
-        "Small Finance Banks: +1.06 pp share vs a year ago",
-        "Public Sector Banks: +0.12 pp share vs a year ago",
+        "Small Finance Banks: +1.14 pp share vs a year ago",
+        "Public Sector Banks: +0.28 pp share vs a year ago",
         "Payment Banks: +0.00 pp share vs a year ago",
-        "Private Sector Banks: -0.52 pp share vs a year ago",
-        "Foreign Banks: -0.66 pp share vs a year ago",
-        "Rotation mass: 1.18 pp",
+        "Foreign Banks: -0.68 pp share vs a year ago",
+        "Private Sector Banks: -0.74 pp share vs a year ago",
+        "Rotation mass: 1.42 pp",
         "Source: signals.db (cc-category-rotation)"
       ],
       "inferences": [
         "Each segment's share of credit cards is compared with the same month a year earlier \u2014 the change is in percentage points of the mix.",
-        "Top gainer: Small Finance Banks at +1.06 pp. Biggest cession: Foreign Banks at -0.66 pp.",
-        "Rotation mass \u2014 the share that changed hands \u2014 is 1.18 pp."
+        "Top gainer: Small Finance Banks at +1.14 pp. Biggest cession: Private Sector Banks at -0.74 pp.",
+        "Rotation mass \u2014 the share that changed hands \u2014 is 1.42 pp."
       ]
     },
     "sourceSignals": [
@@ -1614,10 +1812,10 @@
     "id": "dc-category-rotation",
     "group": "dc",
     "cut": "by_type",
-    "period": "Sep 2026",
+    "period": "Oct 2026",
     "type": "insight",
     "title": "Debit cards mix rotating toward Small Finance Banks (+0.65 pp share in a year)",
-    "body": "Compared with the same month a year ago, the biggest share gains in debit cards came from Small Finance Banks +0.65 pp; Private Sector Banks +0.61 pp; Public Sector Banks +0.17 pp. The ground came from Payment Banks -1.44 pp. In all, 1.44 pp of the mix changed hands.",
+    "body": "Compared with the same month a year ago, the biggest share gains in debit cards came from Small Finance Banks +0.65 pp; Private Sector Banks +0.58 pp; Public Sector Banks +0.18 pp. The ground came from Payment Banks -1.41 pp. In all, 1.41 pp of the mix changed hands.",
     "implication": "This is a composition read: it says where the mix is shifting, not why and not what happens next. Watch whether Small Finance Banks holds its gains next month before reading the shift as a trend.",
     "reasoning": {
       "signals": [
@@ -1627,41 +1825,41 @@
         },
         {
           "key": "dc-category-rotation:Private Sector Banks",
-          "value": 0.6132
+          "value": 0.5772
         },
         {
           "key": "dc-category-rotation:Public Sector Banks",
-          "value": 0.1727
+          "value": 0.183
         },
         {
           "key": "dc-category-rotation:Foreign Banks",
-          "value": -0.0029
+          "value": -0.0033
         },
         {
           "key": "dc-category-rotation:Payment Banks",
-          "value": -1.4364
+          "value": -1.4106
         }
       ],
       "chain": [
         "Each segment's share of debit cards is compared with the same month a year earlier \u2014 the change is in percentage points of the mix.",
-        "Top gainer: Small Finance Banks at +0.65 pp. Biggest cession: Payment Banks at -1.44 pp.",
-        "Rotation mass \u2014 the share that changed hands \u2014 is 1.44 pp."
+        "Top gainer: Small Finance Banks at +0.65 pp. Biggest cession: Payment Banks at -1.41 pp.",
+        "Rotation mass \u2014 the share that changed hands \u2014 is 1.41 pp."
       ]
     },
     "basis": {
       "facts": [
         "Small Finance Banks: +0.65 pp share vs a year ago",
-        "Private Sector Banks: +0.61 pp share vs a year ago",
-        "Public Sector Banks: +0.17 pp share vs a year ago",
+        "Private Sector Banks: +0.58 pp share vs a year ago",
+        "Public Sector Banks: +0.18 pp share vs a year ago",
         "Foreign Banks: -0.00 pp share vs a year ago",
-        "Payment Banks: -1.44 pp share vs a year ago",
-        "Rotation mass: 1.44 pp",
+        "Payment Banks: -1.41 pp share vs a year ago",
+        "Rotation mass: 1.41 pp",
         "Source: signals.db (dc-category-rotation)"
       ],
       "inferences": [
         "Each segment's share of debit cards is compared with the same month a year earlier \u2014 the change is in percentage points of the mix.",
-        "Top gainer: Small Finance Banks at +0.65 pp. Biggest cession: Payment Banks at -1.44 pp.",
-        "Rotation mass \u2014 the share that changed hands \u2014 is 1.44 pp."
+        "Top gainer: Small Finance Banks at +0.65 pp. Biggest cession: Payment Banks at -1.41 pp.",
+        "Rotation mass \u2014 the share that changed hands \u2014 is 1.41 pp."
       ]
     },
     "sourceSignals": [
@@ -1690,54 +1888,54 @@
     "id": "pos-category-rotation",
     "group": "infra",
     "cut": "by_type",
-    "period": "Sep 2026",
+    "period": "Oct 2026",
     "type": "insight",
-    "title": "POS terminals mix rotating toward Public Sector Banks (+4.42 pp share in a year)",
-    "body": "Compared with the same month a year ago, the biggest share gains in POS terminals came from Public Sector Banks +4.42 pp. The ground came from Private Sector Banks -4.41 pp; Foreign Banks -0.01 pp. In all, 4.43 pp of the mix changed hands.",
+    "title": "POS terminals mix rotating toward Public Sector Banks (+3.92 pp share in a year)",
+    "body": "Compared with the same month a year ago, the biggest share gains in POS terminals came from Public Sector Banks +3.92 pp; Foreign Banks +0.01 pp. The ground came from Private Sector Banks -3.94 pp. In all, 3.94 pp of the mix changed hands.",
     "implication": "This is a composition read: it says where the mix is shifting, not why and not what happens next. Watch whether Public Sector Banks holds its gains next month before reading the shift as a trend.",
     "reasoning": {
       "signals": [
         {
           "key": "pos-category-rotation:Public Sector Banks",
-          "value": 4.4215
+          "value": 3.9231
+        },
+        {
+          "key": "pos-category-rotation:Foreign Banks",
+          "value": 0.0102
         },
         {
           "key": "pos-category-rotation:Small Finance Banks",
-          "value": 0.0064
+          "value": 0.0061
         },
         {
           "key": "pos-category-rotation:Payment Banks",
           "value": 0.0
         },
         {
-          "key": "pos-category-rotation:Foreign Banks",
-          "value": -0.0145
-        },
-        {
           "key": "pos-category-rotation:Private Sector Banks",
-          "value": -4.4134
+          "value": -3.9394
         }
       ],
       "chain": [
         "Each segment's share of POS terminals is compared with the same month a year earlier \u2014 the change is in percentage points of the mix.",
-        "Top gainer: Public Sector Banks at +4.42 pp. Biggest cession: Private Sector Banks at -4.41 pp.",
-        "Rotation mass \u2014 the share that changed hands \u2014 is 4.43 pp."
+        "Top gainer: Public Sector Banks at +3.92 pp. Biggest cession: Private Sector Banks at -3.94 pp.",
+        "Rotation mass \u2014 the share that changed hands \u2014 is 3.94 pp."
       ]
     },
     "basis": {
       "facts": [
-        "Public Sector Banks: +4.42 pp share vs a year ago",
+        "Public Sector Banks: +3.92 pp share vs a year ago",
+        "Foreign Banks: +0.01 pp share vs a year ago",
         "Small Finance Banks: +0.01 pp share vs a year ago",
         "Payment Banks: +0.00 pp share vs a year ago",
-        "Foreign Banks: -0.01 pp share vs a year ago",
-        "Private Sector Banks: -4.41 pp share vs a year ago",
-        "Rotation mass: 4.43 pp",
+        "Private Sector Banks: -3.94 pp share vs a year ago",
+        "Rotation mass: 3.94 pp",
         "Source: signals.db (pos-category-rotation)"
       ],
       "inferences": [
         "Each segment's share of POS terminals is compared with the same month a year earlier \u2014 the change is in percentage points of the mix.",
-        "Top gainer: Public Sector Banks at +4.42 pp. Biggest cession: Private Sector Banks at -4.41 pp.",
-        "Rotation mass \u2014 the share that changed hands \u2014 is 4.43 pp."
+        "Top gainer: Public Sector Banks at +3.92 pp. Biggest cession: Private Sector Banks at -3.94 pp.",
+        "Rotation mass \u2014 the share that changed hands \u2014 is 3.94 pp."
       ]
     },
     "sourceSignals": [
@@ -1766,57 +1964,57 @@
     "id": "cc-bank-divergence",
     "group": "cc",
     "cut": "by_bank",
-    "period": "Sep 2026",
+    "period": "Oct 2026",
     "type": "insight",
-    "title": "Banks moving against the pack on credit cards \u2014 widest gap TAMILNAD MERCANTILE BANK LTD at -26.52 pp",
-    "body": "While credit cards overall moves one way, these banks are moving the other. Growing against a declining trend: CITI BANK +20.16 pp; HSBC LTD +13.04 pp versus its category's pace. Declining against a growing trend: TAMILNAD MERCANTILE BANK LTD -26.52 pp; SOUTH INDIAN BANK -19.53 pp; DHANALAXMI BANK LTD -17.65 pp. 6 banks are flagged in all.",
+    "title": "Banks moving against the pack on credit cards \u2014 widest gap CITI BANK at +20.25 pp",
+    "body": "While credit cards overall moves one way, these banks are moving the other. Growing against a declining trend: CITI BANK +20.25 pp; HSBC LTD +16.82 pp versus its category's pace. Declining against a growing trend: SOUTH INDIAN BANK -19.99 pp; DHANALAXMI BANK LTD -16.80 pp; INDUSIND BANK LTD -15.81 pp. 6 banks are flagged in all.",
     "implication": "A bank moving against its family is an early divergence read, not a verdict: check whether it is a base effect, a reclassification, or a genuine shift before acting on it. The gap closing or widening next month is the signal to watch.",
     "reasoning": {
       "signals": [
         {
           "key": "cc-bank-divergence:CITI BANK",
-          "value": 20.1593
+          "value": 20.2457
         },
         {
           "key": "cc-bank-divergence:HSBC LTD",
-          "value": 13.0376
+          "value": 16.8179
+        },
+        {
+          "key": "cc-bank-divergence:INDIAN BANK",
+          "value": -14.5323
         },
         {
           "key": "cc-bank-divergence:INDUSIND BANK LTD",
-          "value": -16.0612
+          "value": -15.8117
         },
         {
           "key": "cc-bank-divergence:DHANALAXMI BANK LTD",
-          "value": -17.6505
+          "value": -16.8021
         },
         {
           "key": "cc-bank-divergence:SOUTH INDIAN BANK",
-          "value": -19.5295
-        },
-        {
-          "key": "cc-bank-divergence:TAMILNAD MERCANTILE BANK LTD",
-          "value": -26.5243
+          "value": -19.9855
         }
       ],
       "chain": [
         "Each bank's year-on-year growth is compared with its category's; a flag needs opposite directions and a material gap.",
-        "Widest gap: TAMILNAD MERCANTILE BANK LTD at -26.52 pp versus its category.",
+        "Widest gap: CITI BANK at +20.25 pp versus its category.",
         "6 banks currently contradict their trend (2 above, 4 below)."
       ]
     },
     "basis": {
       "facts": [
-        "CITI BANK: +20.16 pp vs its category's YoY pace",
-        "HSBC LTD: +13.04 pp vs its category's YoY pace",
-        "INDUSIND BANK LTD: -16.06 pp vs its category's YoY pace",
-        "DHANALAXMI BANK LTD: -17.65 pp vs its category's YoY pace",
-        "SOUTH INDIAN BANK: -19.53 pp vs its category's YoY pace",
-        "TAMILNAD MERCANTILE BANK LTD: -26.52 pp vs its category's YoY pace",
+        "CITI BANK: +20.25 pp vs its category's YoY pace",
+        "HSBC LTD: +16.82 pp vs its category's YoY pace",
+        "INDIAN BANK: -14.53 pp vs its category's YoY pace",
+        "INDUSIND BANK LTD: -15.81 pp vs its category's YoY pace",
+        "DHANALAXMI BANK LTD: -16.80 pp vs its category's YoY pace",
+        "SOUTH INDIAN BANK: -19.99 pp vs its category's YoY pace",
         "Source: signals.db (cc-bank-divergence)"
       ],
       "inferences": [
         "Each bank's year-on-year growth is compared with its category's; a flag needs opposite directions and a material gap.",
-        "Widest gap: TAMILNAD MERCANTILE BANK LTD at -26.52 pp versus its category.",
+        "Widest gap: CITI BANK at +20.25 pp versus its category.",
         "6 banks currently contradict their trend (2 above, 4 below)."
       ]
     },
@@ -1825,7 +2023,7 @@
     ],
     "effect": {
       "highlight": [
-        "TAMILNAD MERCANTILE BANK LTD",
+        "CITI BANK",
         "Total"
       ],
       "tab": "trend",
@@ -1846,118 +2044,113 @@
     "id": "dc-bank-divergence",
     "group": "dc",
     "cut": "by_bank",
-    "period": "Sep 2026",
+    "period": "Oct 2026",
     "type": "insight",
-    "title": "Banks moving against the pack on debit cards \u2014 widest gap NSDL PAYMENTS BANK at +107.54 pp",
-    "body": "While debit cards overall moves one way, these banks are moving the other. Growing against a declining trend: NSDL PAYMENTS BANK +107.54 pp; AIRTEL PAYMENTS BANK +83.44 pp; INDIA POST PAYMENTS BANK +43.65 pp versus its category's pace. Declining against a growing trend: NAINITAL BANK LTD -50.65 pp; UTKARSH SMALL FINANCE BANK LTD -48.04 pp; EQUITAS SMALL FINANCE BANK LTD -40.45 pp. 18 banks are flagged in all.",
+    "title": "Banks moving against the pack on debit cards \u2014 widest gap NSDL PAYMENTS BANK at +98.91 pp",
+    "body": "While debit cards overall moves one way, these banks are moving the other. Growing against a declining trend: NSDL PAYMENTS BANK +98.91 pp; AIRTEL PAYMENTS BANK +80.46 pp; INDIA POST PAYMENTS BANK +42.91 pp versus its category's pace. Declining against a growing trend: NAINITAL BANK LTD -61.71 pp; UTKARSH SMALL FINANCE BANK LTD -49.76 pp; EQUITAS SMALL FINANCE BANK LTD -39.81 pp. 17 banks are flagged in all.",
     "implication": "A bank moving against its family is an early divergence read, not a verdict: check whether it is a base effect, a reclassification, or a genuine shift before acting on it. The gap closing or widening next month is the signal to watch.",
     "reasoning": {
       "signals": [
         {
           "key": "dc-bank-divergence:NSDL PAYMENTS BANK",
-          "value": 107.5424
+          "value": 98.9082
         },
         {
           "key": "dc-bank-divergence:AIRTEL PAYMENTS BANK",
-          "value": 83.4365
+          "value": 80.4575
         },
         {
           "key": "dc-bank-divergence:INDIA POST PAYMENTS BANK",
-          "value": 43.6458
+          "value": 42.9055
         },
         {
           "key": "dc-bank-divergence:JIO PAYMENTS BANK",
-          "value": 43.3123
+          "value": 32.0874
         },
         {
           "key": "dc-bank-divergence:FINO PAYMENTS BANK",
-          "value": 28.8923
+          "value": 31.1835
         },
         {
           "key": "dc-bank-divergence:KARNATAKA BANK LTD",
-          "value": -6.2865
-        },
-        {
-          "key": "dc-bank-divergence:RBL BANK LTD",
-          "value": -6.3161
-        },
-        {
-          "key": "dc-bank-divergence:CSB BANK LTD.",
-          "value": -8.2572
+          "value": -6.3713
         },
         {
           "key": "dc-bank-divergence:IDBI BANK LTD",
-          "value": -8.3756
+          "value": -7.0548
         },
         {
-          "key": "dc-bank-divergence:FEDERAL BANK LTD",
-          "value": -11.4404
-        },
-        {
-          "key": "dc-bank-divergence:BANK OF BARODA",
-          "value": -12.5688
+          "key": "dc-bank-divergence:CSB BANK LTD.",
+          "value": -7.7232
         },
         {
           "key": "dc-bank-divergence:KARUR VYSYA BANK LTD",
-          "value": -13.1337
+          "value": -12.1541
+        },
+        {
+          "key": "dc-bank-divergence:BANK OF BARODA",
+          "value": -13.9915
         },
         {
           "key": "dc-bank-divergence:STANDARD CHARTERED BANK LTD",
-          "value": -14.248
+          "value": -17.1819
         },
         {
-          "key": "dc-bank-divergence:ESAF SMALL FINANCE BANK LTD",
-          "value": -27.3305
+          "key": "dc-bank-divergence:FEDERAL BANK LTD",
+          "value": -20.6326
         },
         {
           "key": "dc-bank-divergence:BANK OF MAHARASHTRA",
-          "value": -28.0372
+          "value": -28.292
+        },
+        {
+          "key": "dc-bank-divergence:ESAF SMALL FINANCE BANK LTD",
+          "value": -30.5495
         },
         {
           "key": "dc-bank-divergence:EQUITAS SMALL FINANCE BANK LTD",
-          "value": -40.4454
+          "value": -39.8058
         },
         {
           "key": "dc-bank-divergence:UTKARSH SMALL FINANCE BANK LTD",
-          "value": -48.0423
+          "value": -49.7626
         },
         {
           "key": "dc-bank-divergence:NAINITAL BANK LTD",
-          "value": -50.6519
+          "value": -61.7146
         }
       ],
       "chain": [
         "Each bank's year-on-year growth is compared with its category's; a flag needs opposite directions and a material gap.",
-        "Widest gap: NSDL PAYMENTS BANK at +107.54 pp versus its category.",
-        "18 banks currently contradict their trend (5 above, 13 below)."
+        "Widest gap: NSDL PAYMENTS BANK at +98.91 pp versus its category.",
+        "17 banks currently contradict their trend (5 above, 12 below)."
       ]
     },
     "basis": {
       "facts": [
-        "NSDL PAYMENTS BANK: +107.54 pp vs its category's YoY pace",
-        "AIRTEL PAYMENTS BANK: +83.44 pp vs its category's YoY pace",
-        "INDIA POST PAYMENTS BANK: +43.65 pp vs its category's YoY pace",
-        "JIO PAYMENTS BANK: +43.31 pp vs its category's YoY pace",
-        "FINO PAYMENTS BANK: +28.89 pp vs its category's YoY pace",
-        "KARNATAKA BANK LTD: -6.29 pp vs its category's YoY pace",
-        "RBL BANK LTD: -6.32 pp vs its category's YoY pace",
-        "CSB BANK LTD.: -8.26 pp vs its category's YoY pace",
-        "IDBI BANK LTD: -8.38 pp vs its category's YoY pace",
-        "FEDERAL BANK LTD: -11.44 pp vs its category's YoY pace",
-        "BANK OF BARODA: -12.57 pp vs its category's YoY pace",
-        "KARUR VYSYA BANK LTD: -13.13 pp vs its category's YoY pace",
-        "STANDARD CHARTERED BANK LTD: -14.25 pp vs its category's YoY pace",
-        "ESAF SMALL FINANCE BANK LTD: -27.33 pp vs its category's YoY pace",
-        "BANK OF MAHARASHTRA: -28.04 pp vs its category's YoY pace",
-        "EQUITAS SMALL FINANCE BANK LTD: -40.45 pp vs its category's YoY pace",
-        "UTKARSH SMALL FINANCE BANK LTD: -48.04 pp vs its category's YoY pace",
-        "NAINITAL BANK LTD: -50.65 pp vs its category's YoY pace",
+        "NSDL PAYMENTS BANK: +98.91 pp vs its category's YoY pace",
+        "AIRTEL PAYMENTS BANK: +80.46 pp vs its category's YoY pace",
+        "INDIA POST PAYMENTS BANK: +42.91 pp vs its category's YoY pace",
+        "JIO PAYMENTS BANK: +32.09 pp vs its category's YoY pace",
+        "FINO PAYMENTS BANK: +31.18 pp vs its category's YoY pace",
+        "KARNATAKA BANK LTD: -6.37 pp vs its category's YoY pace",
+        "IDBI BANK LTD: -7.05 pp vs its category's YoY pace",
+        "CSB BANK LTD.: -7.72 pp vs its category's YoY pace",
+        "KARUR VYSYA BANK LTD: -12.15 pp vs its category's YoY pace",
+        "BANK OF BARODA: -13.99 pp vs its category's YoY pace",
+        "STANDARD CHARTERED BANK LTD: -17.18 pp vs its category's YoY pace",
+        "FEDERAL BANK LTD: -20.63 pp vs its category's YoY pace",
+        "BANK OF MAHARASHTRA: -28.29 pp vs its category's YoY pace",
+        "ESAF SMALL FINANCE BANK LTD: -30.55 pp vs its category's YoY pace",
+        "EQUITAS SMALL FINANCE BANK LTD: -39.81 pp vs its category's YoY pace",
+        "UTKARSH SMALL FINANCE BANK LTD: -49.76 pp vs its category's YoY pace",
+        "NAINITAL BANK LTD: -61.71 pp vs its category's YoY pace",
         "Source: signals.db (dc-bank-divergence)"
       ],
       "inferences": [
         "Each bank's year-on-year growth is compared with its category's; a flag needs opposite directions and a material gap.",
-        "Widest gap: NSDL PAYMENTS BANK at +107.54 pp versus its category.",
-        "18 banks currently contradict their trend (5 above, 13 below)."
+        "Widest gap: NSDL PAYMENTS BANK at +98.91 pp versus its category.",
+        "17 banks currently contradict their trend (5 above, 12 below)."
       ]
     },
     "sourceSignals": [
@@ -1986,78 +2179,73 @@
     "id": "pos-bank-divergence",
     "group": "infra",
     "cut": "by_bank",
-    "period": "Sep 2026",
+    "period": "Oct 2026",
     "type": "insight",
-    "title": "Banks moving against the pack on POS terminals \u2014 widest gap YES BANK LTD at +134.51 pp",
-    "body": "While POS terminals overall moves one way, these banks are moving the other. Growing against a declining trend: YES BANK LTD +134.51 pp; FEDERAL BANK LTD +41.07 pp; HDFC BANK LTD +34.80 pp versus its category's pace. Declining against a growing trend: UCO BANK -69.01 pp; UNION BANK OF INDIA -34.04 pp; CENTRAL BANK OF INDIA -18.25 pp. 10 banks are flagged in all.",
+    "title": "Banks moving against the pack on POS terminals \u2014 widest gap YES BANK LTD at +146.97 pp",
+    "body": "While POS terminals overall moves one way, these banks are moving the other. Growing against a declining trend: YES BANK LTD +146.97 pp; FEDERAL BANK LTD +36.20 pp; AXIS BANK LTD +36.11 pp versus its category's pace. Declining against a growing trend: UCO BANK -62.33 pp; UNION BANK OF INDIA -32.07 pp. 9 banks are flagged in all.",
     "implication": "A bank moving against its family is an early divergence read, not a verdict: check whether it is a base effect, a reclassification, or a genuine shift before acting on it. The gap closing or widening next month is the signal to watch.",
     "reasoning": {
       "signals": [
         {
           "key": "pos-bank-divergence:YES BANK LTD",
-          "value": 134.507
+          "value": 146.9677
         },
         {
           "key": "pos-bank-divergence:FEDERAL BANK LTD",
-          "value": 41.073
-        },
-        {
-          "key": "pos-bank-divergence:HDFC BANK LTD",
-          "value": 34.8008
+          "value": 36.1952
         },
         {
           "key": "pos-bank-divergence:AXIS BANK LTD",
-          "value": 32.2848
+          "value": 36.1088
+        },
+        {
+          "key": "pos-bank-divergence:HDFC BANK LTD",
+          "value": 35.5341
         },
         {
           "key": "pos-bank-divergence:BANDHAN BANK LTD",
-          "value": 25.678
-        },
-        {
-          "key": "pos-bank-divergence:SOUTH INDIAN BANK",
-          "value": 25.4457
+          "value": 24.131
         },
         {
           "key": "pos-bank-divergence:KARNATAKA BANK LTD",
-          "value": 25.1397
+          "value": 23.9535
         },
         {
-          "key": "pos-bank-divergence:CENTRAL BANK OF INDIA",
-          "value": -18.2496
+          "key": "pos-bank-divergence:SOUTH INDIAN BANK",
+          "value": 22.6359
         },
         {
           "key": "pos-bank-divergence:UNION BANK OF INDIA",
-          "value": -34.0383
+          "value": -32.0736
         },
         {
           "key": "pos-bank-divergence:UCO BANK",
-          "value": -69.0068
+          "value": -62.3285
         }
       ],
       "chain": [
         "Each bank's year-on-year growth is compared with its category's; a flag needs opposite directions and a material gap.",
-        "Widest gap: YES BANK LTD at +134.51 pp versus its category.",
-        "10 banks currently contradict their trend (7 above, 3 below)."
+        "Widest gap: YES BANK LTD at +146.97 pp versus its category.",
+        "9 banks currently contradict their trend (7 above, 2 below)."
       ]
     },
     "basis": {
       "facts": [
-        "YES BANK LTD: +134.51 pp vs its category's YoY pace",
-        "FEDERAL BANK LTD: +41.07 pp vs its category's YoY pace",
-        "HDFC BANK LTD: +34.80 pp vs its category's YoY pace",
-        "AXIS BANK LTD: +32.28 pp vs its category's YoY pace",
-        "BANDHAN BANK LTD: +25.68 pp vs its category's YoY pace",
-        "SOUTH INDIAN BANK: +25.45 pp vs its category's YoY pace",
-        "KARNATAKA BANK LTD: +25.14 pp vs its category's YoY pace",
-        "CENTRAL BANK OF INDIA: -18.25 pp vs its category's YoY pace",
-        "UNION BANK OF INDIA: -34.04 pp vs its category's YoY pace",
-        "UCO BANK: -69.01 pp vs its category's YoY pace",
+        "YES BANK LTD: +146.97 pp vs its category's YoY pace",
+        "FEDERAL BANK LTD: +36.20 pp vs its category's YoY pace",
+        "AXIS BANK LTD: +36.11 pp vs its category's YoY pace",
+        "HDFC BANK LTD: +35.53 pp vs its category's YoY pace",
+        "BANDHAN BANK LTD: +24.13 pp vs its category's YoY pace",
+        "KARNATAKA BANK LTD: +23.95 pp vs its category's YoY pace",
+        "SOUTH INDIAN BANK: +22.64 pp vs its category's YoY pace",
+        "UNION BANK OF INDIA: -32.07 pp vs its category's YoY pace",
+        "UCO BANK: -62.33 pp vs its category's YoY pace",
         "Source: signals.db (pos-bank-divergence)"
       ],
       "inferences": [
         "Each bank's year-on-year growth is compared with its category's; a flag needs opposite directions and a material gap.",
-        "Widest gap: YES BANK LTD at +134.51 pp versus its category.",
-        "10 banks currently contradict their trend (7 above, 3 below)."
+        "Widest gap: YES BANK LTD at +146.97 pp versus its category.",
+        "9 banks currently contradict their trend (7 above, 2 below)."
       ]
     },
     "sourceSignals": [
@@ -2086,24 +2274,24 @@
     "id": "cc-category-allocation",
     "group": "cc",
     "cut": "by_type",
-    "period": "Sep 2026",
+    "period": "Oct 2026",
     "type": "insight",
-    "title": "Private Sector Banks took 65.4% of all new credit cards in the past year",
-    "body": "Of the credit cards added over the past twelve months, Private Sector Banks took 65.4% \u2014 the largest share of the new money \u2014 growing 9.6% a year and slowing (-0.12 pp). The rest went to Public Sector Banks 25.3%; Small Finance Banks 12.3%; Foreign Banks -3.0%. Foreign Banks took -3.0% while growing -7.8% a year and slowing (-1.81 pp) \u2014 a smaller slice of a faster-growing total, not a retreat.",
+    "title": "Private Sector Banks took 63.5% of all new credit cards in the past year",
+    "body": "Of the credit cards added over the past twelve months, Private Sector Banks took 63.5% \u2014 the largest share of the new money \u2014 growing 9.9% a year and accelerating (+0.28 pp). The rest went to Public Sector Banks 26.8%; Small Finance Banks 12.6%; Foreign Banks -2.9%. Foreign Banks took -2.9% while growing -8.2% a year and slowing (-0.36 pp) \u2014 a smaller slice of a faster-growing total, not a retreat.",
     "implication": "Shares of new lending move far faster than shares of the book, so this is the earlier read of the two. It says where the money went, not why \u2014 and a falling share alongside rising growth means the others grew faster, not that this one shrank.",
     "reasoning": {
       "signals": [
         {
           "key": "cc-category-momentum:Private Sector Banks",
-          "value": 7720744.0
+          "value": 7995266.0
         },
         {
           "key": "cc-category-momentum:Public Sector Banks",
-          "value": 2985247.0
+          "value": 3366390.0
         },
         {
           "key": "cc-category-momentum:Small Finance Banks",
-          "value": 1454520.0
+          "value": 1587285.0
         },
         {
           "key": "cc-category-momentum:Payment Banks",
@@ -2111,27 +2299,27 @@
         },
         {
           "key": "cc-category-momentum:Foreign Banks",
-          "value": -352370.0
+          "value": -366311.0
         }
       ],
       "chain": [
         "Every sector's credit cards is compared with the same month a year earlier, and each one's share of the total increase is taken.",
-        "Private Sector Banks accounts for 65.4% of the increase.",
+        "Private Sector Banks accounts for 63.5% of the increase.",
         "All sectors moved the same way this window, so the shares of the net increase are bounded and sum to a hundred."
       ]
     },
     "basis": {
       "facts": [
-        "Private: +7,720,744 added, +61.7% of the total movement",
-        "PSB: +2,985,247 added, +23.9% of the total movement",
-        "SFB: +1,454,520 added, +11.6% of the total movement",
+        "Private: +7,995,266 added, +60.0% of the total movement",
+        "PSB: +3,366,390 added, +25.3% of the total movement",
+        "SFB: +1,587,285 added, +11.9% of the total movement",
         "Payments: +0 added, +0.0% of the total movement",
-        "Foreign: -352,370 added, -2.8% of the total movement",
+        "Foreign: -366,311 added, -2.8% of the total movement",
         "Source: signals.db (cc-category-allocation, cc-category-momentum, cc-category-acceleration, cc-category-yoy-scan)"
       ],
       "inferences": [
         "Every sector's credit cards is compared with the same month a year earlier, and each one's share of the total increase is taken.",
-        "Private Sector Banks accounts for 65.4% of the increase.",
+        "Private Sector Banks accounts for 63.5% of the increase.",
         "All sectors moved the same way this window, so the shares of the net increase are bounded and sum to a hundred."
       ]
     },
@@ -2164,32 +2352,32 @@
     "id": "dc-category-allocation",
     "group": "dc",
     "cut": "by_type",
-    "period": "Sep 2026",
+    "period": "Oct 2026",
     "type": "insight",
     "title": "Payment Banks shed ground to Public Sector Banks \u2014 the net barely moved",
-    "body": "Debit cards shows almost no net change over the year, but a great deal happened underneath it: Public Sector Banks expanded while Payment Banks contracted by a similar amount. Public Sector Banks accounts for 26.5% of the total movement and Payment Banks for -32.4%. Almost none of that movement survives into the net figure \u2014 this period is a transfer between members, not a change in size.",
+    "body": "Debit cards shows almost no net change over the year, but a great deal happened underneath it: Public Sector Banks expanded while Payment Banks contracted by a similar amount. Public Sector Banks accounts for 26.0% of the total movement and Payment Banks for -33.1%. Almost none of that movement survives into the net figure \u2014 this period is a transfer between members, not a change in size.",
     "implication": "The headline number is the least informative part of this period. The reallocation between members is the finding.",
     "reasoning": {
       "signals": [
         {
           "key": "dc-category-momentum:Public Sector Banks",
-          "value": 11220171.0
+          "value": 10663664.0
         },
         {
           "key": "dc-category-momentum:Private Sector Banks",
-          "value": 10130557.0
+          "value": 9495486.0
         },
         {
           "key": "dc-category-momentum:Small Finance Banks",
-          "value": 7253454.0
+          "value": 7237636.0
         },
         {
           "key": "dc-category-momentum:Foreign Banks",
-          "value": 32259.0
+          "value": 24243.0
         },
         {
           "key": "dc-category-momentum:Payment Banks",
-          "value": -13744409.0
+          "value": -13564720.0
         }
       ],
       "chain": [
@@ -2200,11 +2388,11 @@
     },
     "basis": {
       "facts": [
-        "PSB: +11,220,171 added, +26.5% of the total movement",
-        "Private: +10,130,557 added, +23.9% of the total movement",
-        "SFB: +7,253,454 added, +17.1% of the total movement",
-        "Foreign: +32,259 added, +0.1% of the total movement",
-        "Payments: -13,744,409 added, -32.4% of the total movement",
+        "PSB: +10,663,664 added, +26.0% of the total movement",
+        "Private: +9,495,486 added, +23.2% of the total movement",
+        "SFB: +7,237,636 added, +17.7% of the total movement",
+        "Foreign: +24,243 added, +0.1% of the total movement",
+        "Payments: -13,564,720 added, -33.1% of the total movement",
         "Source: signals.db (dc-category-allocation, dc-category-momentum, dc-category-acceleration, dc-category-yoy-scan)"
       ],
       "inferences": [
@@ -2242,20 +2430,20 @@
     "id": "pos-category-allocation",
     "group": "infra",
     "cut": "by_type",
-    "period": "Sep 2026",
+    "period": "Oct 2026",
     "type": "insight",
     "title": "POS terminals shrank, but Public Sector Banks and Small Finance Banks moved against it",
-    "body": "POS terminals fell over the past year, but not everywhere: Public Sector Banks and Small Finance Banks expanded while the rest contracted. Private Sector Banks accounts for 90.6% of all the movement in the period. Because parts moved in opposite directions, much of the movement cancels out and the net figure understates how much actually shifted.",
+    "body": "POS terminals fell over the past year, but not everywhere: Public Sector Banks and Small Finance Banks expanded while the rest contracted. Private Sector Banks accounts for 91.4% of all the movement in the period. Because parts moved in opposite directions, much of the movement cancels out and the net figure understates how much actually shifted.",
     "implication": "A shrinking total with members moving the other way is a different claim from broad decline. Read the members, not the headline.",
     "reasoning": {
       "signals": [
         {
           "key": "pos-category-momentum:Public Sector Banks",
-          "value": 191912.0
+          "value": 165243.0
         },
         {
           "key": "pos-category-momentum:Small Finance Banks",
-          "value": 307.0
+          "value": 312.0
         },
         {
           "key": "pos-category-momentum:Payment Banks",
@@ -2263,11 +2451,11 @@
         },
         {
           "key": "pos-category-momentum:Foreign Banks",
-          "value": -3661.0
+          "value": -455.0
         },
         {
           "key": "pos-category-momentum:Private Sector Banks",
-          "value": -1885454.0
+          "value": -1761241.0
         }
       ],
       "chain": [
@@ -2278,11 +2466,11 @@
     },
     "basis": {
       "facts": [
-        "PSB: +191,912 added, +9.2% of the total movement",
-        "SFB: +307 added, +0.0% of the total movement",
+        "PSB: +165,243 added, +8.6% of the total movement",
+        "SFB: +312 added, +0.0% of the total movement",
         "Payments: +0 added, +0.0% of the total movement",
-        "Foreign: -3,661 added, -0.2% of the total movement",
-        "Private: -1,885,454 added, -90.6% of the total movement",
+        "Foreign: -455 added, -0.0% of the total movement",
+        "Private: -1,761,241 added, -91.4% of the total movement",
         "Source: signals.db (pos-category-allocation, pos-category-momentum, pos-category-acceleration, pos-category-yoy-scan)"
       ],
       "inferences": [
@@ -2320,65 +2508,50 @@
     "id": "cc-issuance-vs-spend-gap",
     "group": "cc",
     "cut": "total",
-    "period": "Sep 2026",
+    "period": "Oct 2026",
     "type": "insight",
-    "title": "Credit cards in force grew while credit card spend fell (+16.33 pp apart over a year)",
-    "body": "Credit cards in force and credit card spend normally move together \u2014 they are two readings of the same activity. Over the past year they have come apart. Credit cards in force grew over the year; credit card spend fell. Measured as credit cards in force minus credit card spend, the two year-on-year rates are +16.33 pp apart. At the bank level the gap is concentrated, not general: 4 banks are flagged \u2014 ICICI BANK LTD +34.38 pp; STATE BANK OF INDIA +21.84 pp; AXIS BANK LTD +18.43 pp.",
+    "title": "Credit card spend grew faster than credit cards in force (-3.31 pp apart over a year)",
+    "body": "Credit cards in force and credit card spend normally move together \u2014 they are two readings of the same activity. Over the past year they have come apart. Both grew over the year, credit card spend the faster of the two. Measured as credit cards in force minus credit card spend, the two year-on-year rates are -3.31 pp apart. At the bank level the gap is concentrated, not general: 1 bank is flagged \u2014 CSB BANK LTD. +11.39 pp.",
     "implication": "A gap between credit cards in force and credit card spend is a question, not a conclusion: the two sides can part company because behaviour changed, because one side has a base effect, or because reporting shifted. Watch whether the gap closes next month \u2014 a pair that stays apart for several months is telling you the relationship itself has changed.",
     "reasoning": {
       "signals": [
         {
           "key": "cc-issuance-vs-spend-gap:total",
-          "value": 16.3274
+          "value": -3.3061
         },
         {
           "key": "cc-issuance-vs-spend-gap:a",
-          "value": 10.403
+          "value": 11.0245
         },
         {
           "key": "cc-issuance-vs-spend-gap:b",
-          "value": -5.9244
-        },
-        {
-          "key": "cc-issuance-vs-spend-bank-gap:ICICI BANK LTD",
-          "value": 34.3765
-        },
-        {
-          "key": "cc-issuance-vs-spend-bank-gap:STATE BANK OF INDIA",
-          "value": 21.8355
-        },
-        {
-          "key": "cc-issuance-vs-spend-bank-gap:AXIS BANK LTD",
-          "value": 18.4348
+          "value": 14.3306
         },
         {
           "key": "cc-issuance-vs-spend-bank-gap:CSB BANK LTD.",
-          "value": 15.2331
+          "value": 11.3906
         }
       ],
       "chain": [
         "Credit cards in force and credit card spend are a declared pair: each side's growth is measured against the same month a year earlier.",
-        "Credit cards in force grew over the year; credit card spend fell.",
-        "The gap between the two rates \u2014 credit cards in force minus credit card spend \u2014 is +16.33 pp, wide enough to count as a divergence rather than ordinary drift.",
-        "4 banks show the same split on their own books, the widest at +34.38 pp."
+        "Both grew over the year, credit card spend the faster of the two.",
+        "The gap between the two rates \u2014 credit cards in force minus credit card spend \u2014 is -3.31 pp, wide enough to count as a divergence rather than ordinary drift.",
+        "1 bank show the same split on their own books, the widest at +11.39 pp."
       ]
     },
     "basis": {
       "facts": [
-        "credit cards in force vs credit card spend: +16.33 pp apart year on year",
-        "credit cards in force: +10.40% YoY",
-        "credit card spend: -5.92% YoY",
-        "ICICI BANK LTD: +34.38 pp \u2014 issuance ahead of spend on its own book",
-        "STATE BANK OF INDIA: +21.84 pp \u2014 issuance ahead of spend on its own book",
-        "AXIS BANK LTD: +18.43 pp \u2014 issuance ahead of spend on its own book",
-        "CSB BANK LTD.: +15.23 pp \u2014 issuance ahead of spend on its own book",
+        "credit cards in force vs credit card spend: -3.31 pp apart year on year",
+        "credit cards in force: +11.02% YoY",
+        "credit card spend: +14.33% YoY",
+        "CSB BANK LTD.: +11.39 pp \u2014 issuance ahead of spend on its own book",
         "Source: signals.db (cc-issuance-vs-spend-gap, cc-issuance-vs-spend-bank-gap)"
       ],
       "inferences": [
         "Credit cards in force and credit card spend are a declared pair: each side's growth is measured against the same month a year earlier.",
-        "Credit cards in force grew over the year; credit card spend fell.",
-        "The gap between the two rates \u2014 credit cards in force minus credit card spend \u2014 is +16.33 pp, wide enough to count as a divergence rather than ordinary drift.",
-        "4 banks show the same split on their own books, the widest at +34.38 pp."
+        "Both grew over the year, credit card spend the faster of the two.",
+        "The gap between the two rates \u2014 credit cards in force minus credit card spend \u2014 is -3.31 pp, wide enough to count as a divergence rather than ordinary drift.",
+        "1 bank show the same split on their own books, the widest at +11.39 pp."
       ]
     },
     "sourceSignals": [
@@ -2424,43 +2597,43 @@
     "id": "dc-issuance-vs-spend-gap",
     "group": "dc",
     "cut": "total",
-    "period": "Sep 2026",
+    "period": "Oct 2026",
     "type": "insight",
-    "title": "Debit cards in force grew while debit card spend fell (+9.09 pp apart over a year)",
-    "body": "Debit cards in force and debit card spend normally move together \u2014 they are two readings of the same activity. Over the past year they have come apart. Debit cards in force grew over the year; debit card spend fell. Measured as debit cards in force minus debit card spend, the two year-on-year rates are +9.09 pp apart.",
+    "title": "Debit cards in force grew while debit card spend fell (+5.52 pp apart over a year)",
+    "body": "Debit cards in force and debit card spend normally move together \u2014 they are two readings of the same activity. Over the past year they have come apart. Debit cards in force grew over the year; debit card spend fell. Measured as debit cards in force minus debit card spend, the two year-on-year rates are +5.52 pp apart.",
     "implication": "A gap between debit cards in force and debit card spend is a question, not a conclusion: the two sides can part company because behaviour changed, because one side has a base effect, or because reporting shifted. Watch whether the gap closes next month \u2014 a pair that stays apart for several months is telling you the relationship itself has changed.",
     "reasoning": {
       "signals": [
         {
           "key": "dc-issuance-vs-spend-gap:total",
-          "value": 9.0905
+          "value": 5.519
         },
         {
           "key": "dc-issuance-vs-spend-gap:a",
-          "value": 1.4532
+          "value": 1.349
         },
         {
           "key": "dc-issuance-vs-spend-gap:b",
-          "value": -7.6373
+          "value": -4.17
         }
       ],
       "chain": [
         "Debit cards in force and debit card spend are a declared pair: each side's growth is measured against the same month a year earlier.",
         "Debit cards in force grew over the year; debit card spend fell.",
-        "The gap between the two rates \u2014 debit cards in force minus debit card spend \u2014 is +9.09 pp, wide enough to count as a divergence rather than ordinary drift."
+        "The gap between the two rates \u2014 debit cards in force minus debit card spend \u2014 is +5.52 pp, wide enough to count as a divergence rather than ordinary drift."
       ]
     },
     "basis": {
       "facts": [
-        "debit cards in force vs debit card spend: +9.09 pp apart year on year",
-        "debit cards in force: +1.45% YoY",
-        "debit card spend: -7.64% YoY",
+        "debit cards in force vs debit card spend: +5.52 pp apart year on year",
+        "debit cards in force: +1.35% YoY",
+        "debit card spend: -4.17% YoY",
         "Source: signals.db (dc-issuance-vs-spend-gap)"
       ],
       "inferences": [
         "Debit cards in force and debit card spend are a declared pair: each side's growth is measured against the same month a year earlier.",
         "Debit cards in force grew over the year; debit card spend fell.",
-        "The gap between the two rates \u2014 debit cards in force minus debit card spend \u2014 is +9.09 pp, wide enough to count as a divergence rather than ordinary drift."
+        "The gap between the two rates \u2014 debit cards in force minus debit card spend \u2014 is +5.52 pp, wide enough to count as a divergence rather than ordinary drift."
       ]
     },
     "sourceSignals": [
@@ -2505,43 +2678,43 @@
     "id": "pos-fleet-vs-spend-gap",
     "group": "infra",
     "cut": "total",
-    "period": "Sep 2026",
+    "period": "Oct 2026",
     "type": "insight",
-    "title": "Value transacted at POS grew while POS terminals deployed fell (-17.30 pp apart over a year)",
-    "body": "POS terminals deployed and value transacted at POS normally move together \u2014 they are two readings of the same activity. Over the past year they have come apart. Value transacted at POS grew over the year; POS terminals deployed fell. Measured as POS terminals deployed minus value transacted at POS, the two year-on-year rates are -17.30 pp apart.",
+    "title": "POS terminals deployed shrank faster than value transacted at POS (-11.31 pp apart over a year)",
+    "body": "POS terminals deployed and value transacted at POS normally move together \u2014 they are two readings of the same activity. Over the past year they have come apart. Both shrank over the year, POS terminals deployed the faster of the two. Measured as POS terminals deployed minus value transacted at POS, the two year-on-year rates are -11.31 pp apart.",
     "implication": "A gap between POS terminals deployed and value transacted at POS is a question, not a conclusion: the two sides can part company because behaviour changed, because one side has a base effect, or because reporting shifted. Watch whether the gap closes next month \u2014 a pair that stays apart for several months is telling you the relationship itself has changed.",
     "reasoning": {
       "signals": [
         {
           "key": "pos-fleet-vs-spend-gap:total",
-          "value": -17.2983
+          "value": -11.315
         },
         {
           "key": "pos-fleet-vs-spend-gap:a",
-          "value": -14.0053
+          "value": -12.9681
         },
         {
           "key": "pos-fleet-vs-spend-gap:b",
-          "value": 3.293
+          "value": -1.6531
         }
       ],
       "chain": [
         "POS terminals deployed and value transacted at POS are a declared pair: each side's growth is measured against the same month a year earlier.",
-        "Value transacted at POS grew over the year; POS terminals deployed fell.",
-        "The gap between the two rates \u2014 POS terminals deployed minus value transacted at POS \u2014 is -17.30 pp, wide enough to count as a divergence rather than ordinary drift."
+        "Both shrank over the year, POS terminals deployed the faster of the two.",
+        "The gap between the two rates \u2014 POS terminals deployed minus value transacted at POS \u2014 is -11.31 pp, wide enough to count as a divergence rather than ordinary drift."
       ]
     },
     "basis": {
       "facts": [
-        "POS terminals deployed vs value transacted at POS: -17.30 pp apart year on year",
-        "POS terminals deployed: -14.01% YoY",
-        "value transacted at POS: +3.29% YoY",
+        "POS terminals deployed vs value transacted at POS: -11.31 pp apart year on year",
+        "POS terminals deployed: -12.97% YoY",
+        "value transacted at POS: -1.65% YoY",
         "Source: signals.db (pos-fleet-vs-spend-gap)"
       ],
       "inferences": [
         "POS terminals deployed and value transacted at POS are a declared pair: each side's growth is measured against the same month a year earlier.",
-        "Value transacted at POS grew over the year; POS terminals deployed fell.",
-        "The gap between the two rates \u2014 POS terminals deployed minus value transacted at POS \u2014 is -17.30 pp, wide enough to count as a divergence rather than ordinary drift."
+        "Both shrank over the year, POS terminals deployed the faster of the two.",
+        "The gap between the two rates \u2014 POS terminals deployed minus value transacted at POS \u2014 is -11.31 pp, wide enough to count as a divergence rather than ordinary drift."
       ]
     },
     "sourceSignals": [
@@ -2586,43 +2759,43 @@
     "id": "atm-fleet-vs-withdrawal-gap",
     "group": "infra",
     "cut": "total",
-    "period": "Sep 2026",
+    "period": "Oct 2026",
     "type": "insight",
-    "title": "ATMs deployed grew while cash withdrawn at ATMs fell (+6.07 pp apart over a year)",
-    "body": "ATMs deployed and cash withdrawn at ATMs normally move together \u2014 they are two readings of the same activity. Over the past year they have come apart. ATMs deployed grew over the year; cash withdrawn at ATMs fell. Measured as ATMs deployed minus cash withdrawn at ATMs, the two year-on-year rates are +6.07 pp apart.",
+    "title": "ATMs deployed grew while cash withdrawn at ATMs fell (+8.07 pp apart over a year)",
+    "body": "ATMs deployed and cash withdrawn at ATMs normally move together \u2014 they are two readings of the same activity. Over the past year they have come apart. ATMs deployed grew over the year; cash withdrawn at ATMs fell. Measured as ATMs deployed minus cash withdrawn at ATMs, the two year-on-year rates are +8.07 pp apart.",
     "implication": "A gap between ATMs deployed and cash withdrawn at ATMs is a question, not a conclusion: the two sides can part company because behaviour changed, because one side has a base effect, or because reporting shifted. Watch whether the gap closes next month \u2014 a pair that stays apart for several months is telling you the relationship itself has changed.",
     "reasoning": {
       "signals": [
         {
           "key": "atm-fleet-vs-withdrawal-gap:total",
-          "value": 6.0687
+          "value": 8.0716
         },
         {
           "key": "atm-fleet-vs-withdrawal-gap:a",
-          "value": 1.4755
+          "value": 1.1245
         },
         {
           "key": "atm-fleet-vs-withdrawal-gap:b",
-          "value": -4.5932
+          "value": -6.947
         }
       ],
       "chain": [
         "ATMs deployed and cash withdrawn at ATMs are a declared pair: each side's growth is measured against the same month a year earlier.",
         "ATMs deployed grew over the year; cash withdrawn at ATMs fell.",
-        "The gap between the two rates \u2014 ATMs deployed minus cash withdrawn at ATMs \u2014 is +6.07 pp, wide enough to count as a divergence rather than ordinary drift."
+        "The gap between the two rates \u2014 ATMs deployed minus cash withdrawn at ATMs \u2014 is +8.07 pp, wide enough to count as a divergence rather than ordinary drift."
       ]
     },
     "basis": {
       "facts": [
-        "ATMs deployed vs cash withdrawn at ATMs: +6.07 pp apart year on year",
-        "ATMs deployed: +1.48% YoY",
-        "cash withdrawn at ATMs: -4.59% YoY",
+        "ATMs deployed vs cash withdrawn at ATMs: +8.07 pp apart year on year",
+        "ATMs deployed: +1.12% YoY",
+        "cash withdrawn at ATMs: -6.95% YoY",
         "Source: signals.db (atm-fleet-vs-withdrawal-gap)"
       ],
       "inferences": [
         "ATMs deployed and cash withdrawn at ATMs are a declared pair: each side's growth is measured against the same month a year earlier.",
         "ATMs deployed grew over the year; cash withdrawn at ATMs fell.",
-        "The gap between the two rates \u2014 ATMs deployed minus cash withdrawn at ATMs \u2014 is +6.07 pp, wide enough to count as a divergence rather than ordinary drift."
+        "The gap between the two rates \u2014 ATMs deployed minus cash withdrawn at ATMs \u2014 is +8.07 pp, wide enough to count as a divergence rather than ordinary drift."
       ]
     },
     "sourceSignals": [

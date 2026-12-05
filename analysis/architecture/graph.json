@@ -772,7 +772,6 @@
       "invokes": [],
       "path": "analysis/pipelines/atm_pos/detect_atm_pos_format.py",
       "reads": {
-        "analysis/rbi_atm_pos/canonical_banks.json": "low",
         "canonical_banks.json": "low"
       },
       "writes": {

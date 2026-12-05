@@ -8,7 +8,7 @@ test that passes).
 """
 import csv
 import sys
-from datetime import date
+from datetime import date, timedelta
 from pathlib import Path
 
 import pytest
@@ -382,11 +382,18 @@ def test_a_measure_with_no_series_fails_the_csv_check():
 
 
 def test_a_series_that_stops_early_fails_even_if_its_code_is_current():
+    # Drop the series' LATEST quarter, read from the data (a literal 2026-06-30 became a hole,
+    # not an early stop, once Q2 landed), and judge on a day that quarter was already due.
     man, lab = manifest.load("mospi"), C.labels()
-    rows = [r for r in _csv_rows() if not (r["code"] == "nas:gva" and r["measure"] == "constant_price"
-                                           and r["period"] == "2026-06-30")]
-    errs, _ = V.check(rows, man, lab, date(2026, 9, 10))
+    gva = lambda r: r["code"] == "nas:gva" and r["measure"] == "constant_price"
+    all_rows = _csv_rows()
+    latest = max(r["period"] for r in all_rows if gva(r))
+    rows = [r for r in all_rows if not (gva(r) and r["period"] == latest)]
+    due = date.fromisoformat(latest) + timedelta(days=72)   # 2026-06-30 → 2026-09-10, as first written
+    errs, _ = V.check(rows, man, lab, due)
     assert any("nas:gva/constant_price ends" in e for e in errs)
+    errs_whole, _ = V.check(all_rows, man, lab, due)            # control: the full series does not
+    assert not any("nas:gva/constant_price ends" in e for e in errs_whole)
 
 
 def test_a_missing_level_is_not_a_first_year_absence():

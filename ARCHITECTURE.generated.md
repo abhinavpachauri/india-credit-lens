@@ -85,7 +85,6 @@ Scripts each orchestrator launches as a subprocess, in execution order.
 | `analysis/ontology/domains.json` | external/authored | — | `cross/validate_composition` |
 | `analysis/pipelines/rbi_bankwise/sheets.json` | derived | `pipelines/rbi_bankwise/reader` | — |
 | `analysis/pipelines/rbi_rates/labels.json` | external/authored | — | `pipelines/rbi_rates/fetch` |
-| `analysis/rbi_atm_pos/canonical_banks.json` | external/authored | — | `pipelines/atm_pos/detect_atm_pos_format` |
 | `analysis/rbi_atm_pos/insights.json` | derived | `pipelines/atm_pos/generate_atm_pos_insights` | `pipelines/atm_pos/validate_atm_pos_claims`, `pipelines/atm_pos/validate_atm_pos_insights` |
 | `analysis/rbi_atm_pos/merged/system_model.json` | external/authored | — | `core/relational_insights`, `guards/audit_force_sources` |
 | `analysis/rbi_atm_pos/signals.json` | derived | `pipelines/atm_pos/compute_atm_pos_signals` | `pipelines/atm_pos/generate_atm_pos_insights`, `pipelines/atm_pos/validate_atm_pos_claims`, `pipelines/atm_pos/validate_atm_pos_insights` |

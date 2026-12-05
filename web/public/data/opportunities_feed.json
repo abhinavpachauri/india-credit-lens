@@ -4,9 +4,9 @@
     "generated_by": "analysis/cross/generate_opportunities_feed.py",
     "periods": {
       "rbi_bankwise": "2026-06-30",
-      "sibc": "2026-10-30",
-      "atm_pos": "2026-09-30",
-      "nbfc": "2026-09-30"
+      "sibc": "2026-11-30",
+      "atm_pos": "2026-10-31",
+      "nbfc": "2026-10-31"
     }
   },
   "cross_system": [
@@ -19,7 +19,7 @@
       "body": "Unsecured retail credit appetite is expanding. It is not one series — it is credit and payments data read together. Right now its measurements are moving the same way. The computed basis below shows exactly which inputs drive the read.",
       "implication": "Treat this as the combined read across credit and payments — check the basis to see which side is doing the work before acting on it.",
       "chain": [
-        "Measured inputs: Credit Card Outstanding +7.2% YoY, Other Personal Loans +15.6% YoY, Consumer Durables +4.6% YoY, Credit card spend rising, Credit cards outstanding +10.4% YoY.",
+        "Measured inputs: Credit Card Outstanding +4.8% YoY, Other Personal Loans +13.7% YoY, Consumer Durables +0.5% YoY, Credit card spend rising, Credit cards outstanding +11.0% YoY.",
         "Member directions combine — measures and proxies count as-is, contra-indicators flipped — giving an expanding read on 5 of 5 measurements.",
         "The willingness of households to carry — and lenders to extend — unsecured retail credit. No pipeline measures it directly: SIBC measures the unsecured stock (credit-card outstanding, other personal loans, consumer durables), payments measures the flow (credit-card spend) and reach (cards in force). Together they bound the construct: when stock, flow and reach move together the appetite read is unambiguous; when they diverge, the divergence itself is the signal."
       ],
@@ -246,7 +246,7 @@
       ],
       "basis": {
         "headline": "Unsecured retail credit appetite → expanding",
-        "coverage": "5/5 measurements observed · all pulling the same way · Payments @ 2026-09-30 · Credit @ 2026-10-30",
+        "coverage": "5/5 measurements observed · all pulling the same way · Payments @ 2026-10-31 · Credit @ 2026-11-30",
         "members": [
           {
             "role": "measures",
@@ -255,7 +255,7 @@
             "signals": [
               "sibc-pl-cc-yoy"
             ],
-            "value": "+7.2% YoY"
+            "value": "+4.8% YoY"
           },
           {
             "role": "measures",
@@ -264,7 +264,7 @@
             "signals": [
               "sibc-pl-other-yoy"
             ],
-            "value": "+15.6% YoY"
+            "value": "+13.7% YoY"
           },
           {
             "role": "measures",
@@ -273,7 +273,7 @@
             "signals": [
               "sibc-pl-consumer-durables-yoy"
             ],
-            "value": "+4.6% YoY"
+            "value": "+0.5% YoY"
           },
           {
             "role": "measures",
@@ -289,11 +289,11 @@
             "signals": [
               "cc-outstanding-yoy"
             ],
-            "value": "+10.4% YoY"
+            "value": "+11.0% YoY"
           }
         ],
         "chain": [
-          "Measured inputs: Credit Card Outstanding +7.2% YoY, Other Personal Loans +15.6% YoY, Consumer Durables +4.6% YoY, Credit card spend rising, Credit cards outstanding +10.4% YoY.",
+          "Measured inputs: Credit Card Outstanding +4.8% YoY, Other Personal Loans +13.7% YoY, Consumer Durables +0.5% YoY, Credit card spend rising, Credit cards outstanding +11.0% YoY.",
           "Member directions combine — measures and proxies count as-is, contra-indicators flipped — giving an expanding read on 5 of 5 measurements.",
           "Those members are pulling the same way.",
           "The willingness of households to carry — and lenders to extend — unsecured retail credit. No pipeline measures it directly: SIBC measures the unsecured stock (credit-card outstanding, other personal loans, consumer durables), payments measures the flow (credit-card spend) and reach (cards in force). Together they bound the construct: when stock, flow and reach move together the appetite read is unambiguous; when they diverge, the divergence itself is the signal.",
@@ -302,25 +302,25 @@
         "facts": [
           {
             "id": "sibc-pl-cc-yoy",
-            "value": 7.2167,
+            "value": 4.8417,
             "unit": "pct",
-            "status": "strengthening"
+            "status": "active"
           },
           {
             "id": "sibc-pl-other-yoy",
-            "value": 15.5867,
+            "value": 13.6984,
             "unit": "pct",
-            "status": "strengthening"
+            "status": "active"
           },
           {
             "id": "sibc-pl-consumer-durables-yoy",
-            "value": 4.5545,
+            "value": 0.4956,
             "unit": "pct",
-            "status": "strengthening"
+            "status": "active"
           },
           {
             "id": "cc-outstanding-yoy",
-            "value": 10.403,
+            "value": 11.0245,
             "unit": "pct",
             "status": "active"
           }
@@ -336,7 +336,7 @@
       "body": "Card-based consumption activity is expanding. It is not one series — it is credit and payments data read together. Right now its measurements do NOT all move the same way — the direction is a majority read, not a consensus, so check which inputs dissent before leaning on it. The computed basis below shows exactly which inputs drive the read.",
       "implication": "Treat this as the combined read across credit and payments — check the basis to see which side is doing the work before acting on it.",
       "chain": [
-        "Measured inputs: Credit card spend rising, Debit card spend falling, POS terminals -14.0% YoY, Consumer Durables +4.6% YoY, Vehicle Loans +15.5% YoY.",
+        "Measured inputs: Credit card spend rising, Debit card spend falling, POS terminals -13.0% YoY, Consumer Durables +0.5% YoY, Vehicle Loans +12.3% YoY.",
         "Member directions combine — measures and proxies count as-is, contra-indicators flipped — giving an expanding read on 5 of 5 measurements.",
         "Household consumption as expressed through card rails. Payments measures the transaction flows (credit + debit card spend) directly; acceptance infrastructure (POS terminals) proxies the merchant side of the same activity; SIBC's consumer-durable and vehicle loan stocks proxy the credit-financed share of it."
       ],
@@ -715,7 +715,7 @@
       ],
       "basis": {
         "headline": "Card-based consumption activity → expanding",
-        "coverage": "5/5 measurements observed · but some members move against it · Payments @ 2026-09-30 · Credit @ 2026-10-30",
+        "coverage": "5/5 measurements observed · but some members move against it · Payments @ 2026-10-31 · Credit @ 2026-11-30",
         "members": [
           {
             "role": "measures",
@@ -738,7 +738,7 @@
             "signals": [
               "pos-terminals-yoy"
             ],
-            "value": "-14.0% YoY"
+            "value": "-13.0% YoY"
           },
           {
             "role": "proxies",
@@ -747,7 +747,7 @@
             "signals": [
               "sibc-pl-consumer-durables-yoy"
             ],
-            "value": "+4.6% YoY"
+            "value": "+0.5% YoY"
           },
           {
             "role": "proxies",
@@ -756,11 +756,11 @@
             "signals": [
               "sibc-pl-vehicle-yoy"
             ],
-            "value": "+15.5% YoY"
+            "value": "+12.3% YoY"
           }
         ],
         "chain": [
-          "Measured inputs: Credit card spend rising, Debit card spend falling, POS terminals -14.0% YoY, Consumer Durables +4.6% YoY, Vehicle Loans +15.5% YoY.",
+          "Measured inputs: Credit card spend rising, Debit card spend falling, POS terminals -13.0% YoY, Consumer Durables +0.5% YoY, Vehicle Loans +12.3% YoY.",
           "Member directions combine — measures and proxies count as-is, contra-indicators flipped — giving an expanding read on 5 of 5 measurements.",
           "Those members are NOT all pulling the same way — some move against the direction, so part of the movement cancels and the read rests on a majority rather than a consensus.",
           "Household consumption as expressed through card rails. Payments measures the transaction flows (credit + debit card spend) directly; acceptance infrastructure (POS terminals) proxies the merchant side of the same activity; SIBC's consumer-durable and vehicle loan stocks proxy the credit-financed share of it.",
@@ -769,19 +769,19 @@
         "facts": [
           {
             "id": "pos-terminals-yoy",
-            "value": -14.0053,
+            "value": -12.9681,
             "unit": "pct",
             "status": "declining"
           },
           {
             "id": "sibc-pl-consumer-durables-yoy",
-            "value": 4.5545,
+            "value": 0.4956,
             "unit": "pct",
-            "status": "strengthening"
+            "status": "active"
           },
           {
             "id": "sibc-pl-vehicle-yoy",
-            "value": 15.4988,
+            "value": 12.3199,
             "unit": "pct",
             "status": "active"
           }
@@ -897,7 +897,7 @@
       ],
       "basis": {
         "headline": "Unsecured spend–stock cycle → partial",
-        "coverage": "2/3 segments live · rbi_bankwise @ 2026-06-30 · Credit @ 2026-10-30 · Payments @ 2026-09-30 · nbfc @ 2026-09-30",
+        "coverage": "2/3 segments live · rbi_bankwise @ 2026-06-30 · Credit @ 2026-11-30 · Payments @ 2026-10-31 · nbfc @ 2026-10-31",
         "members": [
           {
             "role": "segment",
@@ -1662,7 +1662,6 @@
           "dc-bank-scan",
           "dc-bank-share-scan",
           "dc-bank-yoy-scan",
-          "dc-category-acceleration",
           "dc-category-allocation",
           "dc-category-momentum",
           "dc-category-rotation",
@@ -1715,7 +1714,7 @@
         "pipeline": "atm_pos",
         "scope": "pipeline",
         "tier": "risk",
-        "status": "watch",
+        "status": "unassessable",
         "authored_status": "active",
         "section": {
           "id": "infra",

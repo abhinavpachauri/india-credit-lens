@@ -64,9 +64,17 @@ TOLERANCE = 0.001  # 0.1%
 
 
 def load_canonical_names(report_date=None):
+    """The banks RBI reports for `report_date` (ISO), by the roster's own dates.
+
+    The one place the roster is read: format detect counts this set, the validator
+    compares names against it. A bank reports from `opened_from` (first month RBI
+    printed it) until `closed_from`, under `former_name` before `renamed_from`.
+    """
     data = json.loads(CANONICAL.read_text())
     names = set()
     for b in data["banks"]:
+        if report_date and report_date < b.get("opened_from", "0000-00-00"):
+            continue  # not yet reporting in this period
         status = b.get("status", "active")
         if status == "active":
             # Use former_name for periods before the rename took effect

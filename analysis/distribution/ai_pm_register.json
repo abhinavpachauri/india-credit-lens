@@ -691,6 +691,13 @@
           "date": "2026-11-17",
           "how_measured": "enumerated every key line of every shipped table; one injection per number and one per example row",
           "source": "analysis/guards/validate_cut_table.py"
+        },
+        {
+          "metric": "catch rate + false-rejection rate — check 2e/B6b ('of which' allocation must not sum to 100)",
+          "value": "catch 129/129 (was at most 5/129); false rejections 0/139 (was 1, blocking the NBFC Oct 2026 gate)",
+          "date": "2026-12-03",
+          "how_measured": "Enumerated all 139 'of which' cuts (coverage row present) in signals.db. Known-good = live store; known-bad = a copy with every cut's alloc shares rescaled to sum to 100 (the reverted-denominator defect). Ran the real validator (HEAD vs fixed) on both. Old rule tested list(sums.items())[:5] — five cuts in SQLite row order, reshuffled by any append. New rule tests every cut and exempts the 10 whose parts are the parent (coverage within 0.5 pp of 100), where the defect yields identical numbers.",
+          "source": "analysis/guards/validate_signal_history.py (B6b)"
         }
       ],
       "observations": [

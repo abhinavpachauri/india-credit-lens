@@ -2,7 +2,7 @@
   "_meta": {
     "what": "Raw RBI publication date \u2192 the month-end it is counted as.",
     "why": "A remap decides which month a number belongs to. Approved by a human; update_web_data.py --check fails if the computed remapping ever differs.",
-    "approved_dates": 77
+    "approved_dates": 78
   },
   "remap": {
     "2021-10-22": "2021-10-31",
@@ -81,6 +81,7 @@
     "2026-06-30": "2026-06-30",
     "2026-07-31": "2026-07-31",
     "2026-08-31": "2026-08-31",
-    "2026-09-30": "2026-09-30"
+    "2026-09-30": "2026-09-30",
+    "2026-10-31": "2026-10-31"
   }
 }

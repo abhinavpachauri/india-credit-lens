@@ -2,7 +2,7 @@
   "_meta": {
     "schema_version": "1.0",
     "description": "Signal registry — permanent catalog of every tracked signal across all ingestion pipelines. Signal IDs are immutable once created. Add new signals; never rename or delete. layer: 1 = per-chart data signal (algorithmically computed), 2 = cross-chart synthesis (authored per period from data), 3 = lending ecosystem expert model (generated ~6-monthly, strict claim validation).",
-    "last_updated": "2026-11-20",
+    "last_updated": "2026-12-03",
     "cadence_vocabulary": [
       "fortnightly",
       "monthly",
@@ -332,7 +332,7 @@
       "domain": "infrastructure",
       "type": "data",
       "spec_version": "2.0",
-      "current_status": "weakening",
+      "current_status": "strengthening",
       "first_seen": "2024-01-31",
       "compute": {
         "method": "csv_category_scan_share",
@@ -474,7 +474,7 @@
         ]
       },
       "id": "atm-onsite-abs",
-      "current_status": "weakening",
+      "current_status": "strengthening",
       "first_seen": "2024-01-31"
     },
     "atm-onsite-bank-scan": {
@@ -584,7 +584,7 @@
       "domain": "infrastructure",
       "type": "data",
       "spec_version": "2.0",
-      "current_status": "weakening",
+      "current_status": "stable",
       "first_seen": "2024-01-31",
       "compute": {
         "method": "csv_category_acceleration",
@@ -665,7 +665,7 @@
       "domain": "infrastructure",
       "type": "data",
       "spec_version": "2.0",
-      "current_status": "weakening",
+      "current_status": "strengthening",
       "first_seen": "2024-01-31",
       "compute": {
         "method": "csv_category_scan_share",
@@ -1136,7 +1136,7 @@
       "sub_layer": "1a",
       "domain": "credit_card_txn",
       "spec_version": "1.0",
-      "current_status": "weakening",
+      "current_status": "strengthening",
       "first_seen": "2024-01-31",
       "compute": {
         "method": "csv_total_abs",
@@ -1236,7 +1236,7 @@
       "sub_layer": "1a",
       "domain": "credit_card_txn",
       "spec_version": "1.0",
-      "current_status": "weakening",
+      "current_status": "strengthening",
       "first_seen": "2024-01-31",
       "compute": {
         "method": "csv_total_abs",
@@ -1325,7 +1325,7 @@
         ]
       },
       "id": "cc-atm-vol-streak",
-      "current_status": "active",
+      "current_status": "strengthening",
       "first_seen": "2024-02-29"
     },
     "cc-atm-vol-yoy": {
@@ -1338,7 +1338,7 @@
       "sub_layer": "1a",
       "domain": "credit_card_txn",
       "spec_version": "1.0",
-      "current_status": "declining",
+      "current_status": "active",
       "first_seen": "2025-01-31",
       "compute": {
         "method": "csv_total_yoy",
@@ -1466,7 +1466,7 @@
       "domain": "credit_card_txn",
       "type": "data",
       "spec_version": "2.0",
-      "current_status": "weakening",
+      "current_status": "strengthening",
       "first_seen": "2025-01-31",
       "compute": {
         "method": "csv_category_acceleration",
@@ -1789,7 +1789,7 @@
       "domain": "credit_card_txn",
       "type": "data",
       "spec_version": "2.0",
-      "current_status": "declining",
+      "current_status": "active",
       "first_seen": "2025-01-31",
       "compute": {
         "method": "csv_category_momentum",
@@ -2048,7 +2048,7 @@
         ],
         "window": 12
       },
-      "current_status": "strengthening",
+      "current_status": "stable",
       "first_seen": "2024-01-31"
     },
     "cc-category-allocation": {
@@ -2254,7 +2254,7 @@
         ]
       },
       "id": "cc-ecom-txn-val-bank-scan",
-      "current_status": "active",
+      "current_status": "strengthening",
       "description": "Credit card ecommerce transactions value for every reporting bank. The level; the breakout's Size column.",
       "first_seen": "2024-01-31"
     },
@@ -2286,7 +2286,7 @@
         ]
       },
       "id": "cc-ecom-txn-val-bank-share-scan",
-      "current_status": "strengthening",
+      "current_status": "active",
       "description": "Each bank's share of all credit card eCommerce transactions value. Denominator is the published total, not the sum of the banks that reported.",
       "first_seen": "2024-01-31"
     },
@@ -2333,7 +2333,7 @@
       "domain": "credit_card_txn",
       "type": "data",
       "spec_version": "2.0",
-      "current_status": "weakening",
+      "current_status": "strengthening",
       "first_seen": "2025-01-31",
       "compute": {
         "method": "csv_category_acceleration",
@@ -2385,7 +2385,7 @@
       "domain": "credit_card_txn",
       "type": "data",
       "spec_version": "2.0",
-      "current_status": "declining",
+      "current_status": "active",
       "first_seen": "2025-01-31",
       "compute": {
         "method": "csv_category_momentum",
@@ -2604,7 +2604,7 @@
       "domain": "credit_card_txn",
       "type": "data",
       "spec_version": "2.0",
-      "current_status": "weakening",
+      "current_status": "strengthening",
       "first_seen": "2025-01-31",
       "compute": {
         "method": "csv_category_acceleration",
@@ -2685,7 +2685,7 @@
       "domain": "credit_card_txn",
       "type": "data",
       "spec_version": "2.0",
-      "current_status": "strengthening",
+      "current_status": "weakening",
       "first_seen": "2025-01-31",
       "compute": {
         "method": "csv_category_scan_share",
@@ -2865,7 +2865,7 @@
         ]
       },
       "id": "cc-ecom-val-yoy",
-      "current_status": "declining",
+      "current_status": "active",
       "first_seen": "2025-01-31"
     },
     "cc-ecom-vol-abs": {
@@ -2878,7 +2878,7 @@
       "sub_layer": "1a",
       "domain": "credit_card_txn",
       "spec_version": "1.0",
-      "current_status": "weakening",
+      "current_status": "strengthening",
       "first_seen": "2024-01-31",
       "compute": {
         "method": "csv_total_abs",
@@ -2910,7 +2910,7 @@
       "sub_layer": "1a",
       "domain": "credit_card_txn",
       "spec_version": "1.0",
-      "current_status": "active",
+      "current_status": "strengthening",
       "first_seen": "2024-01-31",
       "compute": {
         "method": "csv_ratio_sum",
@@ -3057,7 +3057,7 @@
           }
         ]
       },
-      "current_status": "strengthening",
+      "current_status": "weakening",
       "first_seen": "2024-01-31"
     },
     "cc-other-txn-val-bank-scan": {
@@ -3612,7 +3612,7 @@
       "sub_layer": "1a",
       "domain": "credit_card_txn",
       "spec_version": "1.0",
-      "current_status": "weakening",
+      "current_status": "strengthening",
       "first_seen": "2024-01-31",
       "compute": {
         "method": "csv_total_abs",
@@ -3712,7 +3712,7 @@
       "sub_layer": "1a",
       "domain": "credit_card_txn",
       "spec_version": "1.0",
-      "current_status": "weakening",
+      "current_status": "strengthening",
       "first_seen": "2024-01-31",
       "compute": {
         "method": "csv_total_abs",
@@ -3957,7 +3957,7 @@
         ]
       },
       "id": "cc-pos-txn-val-bank-share-scan",
-      "current_status": "strengthening",
+      "current_status": "active",
       "description": "Each bank's share of all credit card POS transactions value. Denominator is the published total, not the sum of the banks that reported.",
       "first_seen": "2024-01-31"
     },
@@ -4085,7 +4085,7 @@
       "domain": "credit_card_txn",
       "type": "data",
       "spec_version": "2.0",
-      "current_status": "weakening",
+      "current_status": "strengthening",
       "first_seen": "2025-01-31",
       "compute": {
         "method": "csv_category_scan_share",
@@ -4228,7 +4228,7 @@
         ]
       },
       "id": "cc-pos-txn-vol-bank-share-scan",
-      "current_status": "weakening",
+      "current_status": "active",
       "description": "Each bank's share of all credit card POS transactions volume. Denominator is the published total, not the sum of the banks that reported.",
       "first_seen": "2024-01-31"
     },
@@ -4275,7 +4275,7 @@
       "domain": "credit_card_txn",
       "type": "data",
       "spec_version": "2.0",
-      "current_status": "weakening",
+      "current_status": "strengthening",
       "first_seen": "2025-01-31",
       "compute": {
         "method": "csv_category_acceleration",
@@ -4449,7 +4449,7 @@
       "sub_layer": "1a",
       "domain": "credit_card_txn",
       "spec_version": "1.0",
-      "current_status": "weakening",
+      "current_status": "strengthening",
       "first_seen": "2024-01-31",
       "compute": {
         "method": "csv_total_abs",
@@ -4549,7 +4549,7 @@
       "sub_layer": "1a",
       "domain": "credit_card_txn",
       "spec_version": "1.0",
-      "current_status": "weakening",
+      "current_status": "strengthening",
       "first_seen": "2024-01-31",
       "compute": {
         "method": "csv_total_abs",
@@ -4581,7 +4581,7 @@
       "sub_layer": "1a",
       "domain": "credit_card_txn",
       "spec_version": "1.0",
-      "current_status": "active",
+      "current_status": "weakening",
       "first_seen": "2024-01-31",
       "compute": {
         "method": "csv_ratio_sum",
@@ -4808,7 +4808,7 @@
       "sub_layer": "1a",
       "domain": "debit_card_txn",
       "spec_version": "1.0",
-      "current_status": "weakening",
+      "current_status": "strengthening",
       "first_seen": "2024-01-31",
       "compute": {
         "method": "csv_total_abs",
@@ -4865,7 +4865,7 @@
         ]
       },
       "id": "dc-atm-val-share",
-      "current_status": "strengthening",
+      "current_status": "weakening",
       "first_seen": "2024-01-31"
     },
     "dc-atm-val-yoy": {
@@ -4909,7 +4909,7 @@
       "sub_layer": "1a",
       "domain": "debit_card_txn",
       "spec_version": "1.0",
-      "current_status": "weakening",
+      "current_status": "strengthening",
       "first_seen": "2024-01-31",
       "compute": {
         "method": "csv_total_abs",
@@ -4941,7 +4941,7 @@
       "sub_layer": "1a",
       "domain": "debit_card_txn",
       "spec_version": "1.0",
-      "current_status": "strengthening",
+      "current_status": "active",
       "first_seen": "2024-01-31",
       "compute": {
         "method": "csv_ratio_sum",
@@ -4999,7 +4999,7 @@
         ]
       },
       "id": "dc-atm-vol-streak",
-      "current_status": "active",
+      "current_status": "strengthening",
       "first_seen": "2024-02-29"
     },
     "dc-atm-vol-yoy": {
@@ -5140,7 +5140,7 @@
       "domain": "debit_card_txn",
       "type": "data",
       "spec_version": "2.0",
-      "current_status": "strengthening",
+      "current_status": "weakening",
       "first_seen": "2025-01-31",
       "compute": {
         "method": "csv_category_acceleration",
@@ -5221,7 +5221,7 @@
       "domain": "debit_card_txn",
       "type": "data",
       "spec_version": "2.0",
-      "current_status": "weakening",
+      "current_status": "strengthening",
       "first_seen": "2025-01-31",
       "compute": {
         "method": "csv_category_scan_share",
@@ -5411,7 +5411,7 @@
       "domain": "debit_card_txn",
       "type": "data",
       "spec_version": "2.0",
-      "current_status": "strengthening",
+      "current_status": "weakening",
       "first_seen": "2025-01-31",
       "compute": {
         "method": "csv_category_acceleration",
@@ -5492,7 +5492,7 @@
       "domain": "debit_card_txn",
       "type": "data",
       "spec_version": "2.0",
-      "current_status": "weakening",
+      "current_status": "strengthening",
       "first_seen": "2025-01-31",
       "compute": {
         "method": "csv_category_scan_share",
@@ -5722,7 +5722,7 @@
         ],
         "window": 12
       },
-      "current_status": "weakening",
+      "current_status": "stable",
       "first_seen": "2024-01-31"
     },
     "dc-category-allocation": {
@@ -5928,7 +5928,7 @@
         ]
       },
       "id": "dc-ecom-txn-val-bank-scan",
-      "current_status": "weakening",
+      "current_status": "strengthening",
       "description": "Debit card ecommerce transactions value for every reporting bank. The level; the breakout's Size column.",
       "first_seen": "2024-01-31"
     },
@@ -5960,7 +5960,7 @@
         ]
       },
       "id": "dc-ecom-txn-val-bank-share-scan",
-      "current_status": "strengthening",
+      "current_status": "weakening",
       "description": "Each bank's share of all debit card eCommerce transactions value. Denominator is the published total, not the sum of the banks that reported.",
       "first_seen": "2024-01-31"
     },
@@ -6007,7 +6007,7 @@
       "domain": "debit_card_txn",
       "type": "data",
       "spec_version": "2.0",
-      "current_status": "weakening",
+      "current_status": "strengthening",
       "first_seen": "2025-01-31",
       "compute": {
         "method": "csv_category_acceleration",
@@ -6059,7 +6059,7 @@
       "domain": "debit_card_txn",
       "type": "data",
       "spec_version": "2.0",
-      "current_status": "declining",
+      "current_status": "active",
       "first_seen": "2025-01-31",
       "compute": {
         "method": "csv_category_momentum",
@@ -6088,7 +6088,7 @@
       "domain": "debit_card_txn",
       "type": "data",
       "spec_version": "2.0",
-      "current_status": "strengthening",
+      "current_status": "weakening",
       "first_seen": "2025-01-31",
       "compute": {
         "method": "csv_category_scan_share",
@@ -6149,7 +6149,7 @@
       "domain": "debit_card_txn",
       "type": "data",
       "spec_version": "2.0",
-      "current_status": "declining",
+      "current_status": "active",
       "first_seen": "2025-01-31",
       "compute": {
         "method": "csv_category_scan_yoy",
@@ -6330,7 +6330,7 @@
       "domain": "debit_card_txn",
       "type": "data",
       "spec_version": "2.0",
-      "current_status": "declining",
+      "current_status": "active",
       "first_seen": "2025-01-31",
       "compute": {
         "method": "csv_category_momentum",
@@ -6359,7 +6359,7 @@
       "domain": "debit_card_txn",
       "type": "data",
       "spec_version": "2.0",
-      "current_status": "strengthening",
+      "current_status": "weakening",
       "first_seen": "2025-01-31",
       "compute": {
         "method": "csv_category_scan_share",
@@ -6452,7 +6452,7 @@
       "sub_layer": "1a",
       "domain": "debit_card_txn",
       "spec_version": "1.0",
-      "current_status": "weakening",
+      "current_status": "strengthening",
       "first_seen": "2024-01-31",
       "compute": {
         "method": "csv_total_abs",
@@ -6540,7 +6540,7 @@
         ]
       },
       "id": "dc-ecom-val-yoy",
-      "current_status": "declining",
+      "current_status": "active",
       "first_seen": "2025-01-31"
     },
     "dc-ecom-vol-abs": {
@@ -6553,7 +6553,7 @@
       "sub_layer": "1a",
       "domain": "debit_card_txn",
       "spec_version": "1.0",
-      "current_status": "weakening",
+      "current_status": "strengthening",
       "first_seen": "2024-01-31",
       "compute": {
         "method": "csv_total_abs",
@@ -6623,7 +6623,7 @@
       "sub_layer": "1a",
       "domain": "debit_card_txn",
       "spec_version": "1.0",
-      "current_status": "declining",
+      "current_status": "active",
       "first_seen": "2025-01-31",
       "compute": {
         "method": "csv_total_yoy",
@@ -6876,7 +6876,7 @@
       "domain": "debit_card_txn",
       "type": "data",
       "spec_version": "2.0",
-      "current_status": "weakening",
+      "current_status": "strengthening",
       "first_seen": "2024-01-31",
       "compute": {
         "method": "csv_category_scan_share",
@@ -7066,7 +7066,7 @@
       "domain": "debit_card_txn",
       "type": "data",
       "spec_version": "2.0",
-      "current_status": "strengthening",
+      "current_status": "weakening",
       "first_seen": "2025-01-31",
       "compute": {
         "method": "csv_category_acceleration",
@@ -7118,7 +7118,7 @@
       "domain": "debit_card_txn",
       "type": "data",
       "spec_version": "2.0",
-      "current_status": "declining",
+      "current_status": "active",
       "first_seen": "2025-01-31",
       "compute": {
         "method": "csv_category_momentum",
@@ -7147,7 +7147,7 @@
       "domain": "debit_card_txn",
       "type": "data",
       "spec_version": "2.0",
-      "current_status": "weakening",
+      "current_status": "strengthening",
       "first_seen": "2025-01-31",
       "compute": {
         "method": "csv_category_scan_share",
@@ -7208,7 +7208,7 @@
       "domain": "debit_card_txn",
       "type": "data",
       "spec_version": "2.0",
-      "current_status": "declining",
+      "current_status": "active",
       "first_seen": "2025-01-31",
       "compute": {
         "method": "csv_category_scan_yoy",
@@ -7411,7 +7411,7 @@
       "sub_layer": "1a",
       "domain": "debit_card_txn",
       "spec_version": "1.0",
-      "current_status": "declining",
+      "current_status": "active",
       "first_seen": "2025-01-31",
       "compute": {
         "method": "csv_total_yoy",
@@ -7715,7 +7715,7 @@
       "domain": "debit_card_txn",
       "type": "data",
       "spec_version": "2.0",
-      "current_status": "strengthening",
+      "current_status": "weakening",
       "first_seen": "2025-01-31",
       "compute": {
         "method": "csv_category_scan_share",
@@ -8079,7 +8079,7 @@
       "sub_layer": "1a",
       "domain": "debit_card_txn",
       "spec_version": "1.0",
-      "current_status": "weakening",
+      "current_status": "strengthening",
       "first_seen": "2024-01-31",
       "compute": {
         "method": "csv_total_abs",
@@ -8111,7 +8111,7 @@
       "sub_layer": "1a",
       "domain": "debit_card_txn",
       "spec_version": "1.0",
-      "current_status": "weakening",
+      "current_status": "strengthening",
       "first_seen": "2024-01-31",
       "compute": {
         "method": "csv_ratio_sum",
@@ -8180,7 +8180,7 @@
       "sub_layer": "1a",
       "domain": "debit_card_txn",
       "spec_version": "1.0",
-      "current_status": "weakening",
+      "current_status": "strengthening",
       "first_seen": "2024-01-31",
       "compute": {
         "method": "csv_total_abs",
@@ -8281,7 +8281,7 @@
       "sub_layer": "1a",
       "domain": "debit_card_txn",
       "spec_version": "1.0",
-      "current_status": "weakening",
+      "current_status": "strengthening",
       "first_seen": "2024-01-31",
       "compute": {
         "method": "csv_total_abs",
@@ -9307,7 +9307,7 @@
       "sub_layer": "1a",
       "domain": "infrastructure",
       "spec_version": "1.0",
-      "current_status": "strengthening",
+      "current_status": "weakening",
       "first_seen": "2024-01-31",
       "compute": {
         "method": "csv_total_abs",
@@ -9435,7 +9435,7 @@
       "domain": "infrastructure",
       "type": "data",
       "spec_version": "2.0",
-      "current_status": "strengthening",
+      "current_status": "weakening",
       "first_seen": "2025-01-31",
       "compute": {
         "method": "csv_category_acceleration",
@@ -9516,7 +9516,7 @@
       "domain": "infrastructure",
       "type": "data",
       "spec_version": "2.0",
-      "current_status": "weakening",
+      "current_status": "strengthening",
       "first_seen": "2025-01-31",
       "compute": {
         "method": "csv_category_scan_share",
@@ -9722,7 +9722,7 @@
       "domain": "credit_headline",
       "type": "data",
       "spec_version": "1.0",
-      "current_status": "active",
+      "current_status": "strengthening",
       "first_seen": "2025-05-31",
       "compute": {
         "method": "csv_sector_yoy",
@@ -9798,7 +9798,7 @@
       "domain": "industry",
       "type": "data",
       "spec_version": "1.0",
-      "current_status": "weakening",
+      "current_status": "stable",
       "first_seen": "2025-06-30",
       "compute": {
         "parent_code": "2",
@@ -9988,7 +9988,7 @@
       "domain": "industry",
       "type": "data",
       "spec_version": "1.0",
-      "current_status": "active",
+      "current_status": "strengthening",
       "first_seen": "2025-05-31",
       "compute": {
         "method": "csv_sector_yoy",
@@ -10019,7 +10019,7 @@
       "domain": "industry",
       "type": "data",
       "spec_version": "1.0",
-      "current_status": "active",
+      "current_status": "strengthening",
       "first_seen": "2025-05-31",
       "compute": {
         "parent_code": "2",
@@ -10052,7 +10052,7 @@
       "domain": "infrastructure",
       "type": "data",
       "spec_version": "1.0",
-      "current_status": "weakening",
+      "current_status": "stable",
       "first_seen": "2025-06-30",
       "compute": {
         "parent_code": "2.1",
@@ -10242,7 +10242,7 @@
       "domain": "infrastructure",
       "type": "data",
       "spec_version": "1.0",
-      "current_status": "active",
+      "current_status": "strengthening",
       "first_seen": "2025-05-31",
       "compute": {
         "method": "csv_sector_yoy",
@@ -10273,7 +10273,7 @@
       "domain": "infrastructure",
       "type": "data",
       "spec_version": "1.0",
-      "current_status": "active",
+      "current_status": "strengthening",
       "first_seen": "2025-05-31",
       "compute": {
         "parent_code": "2.1",
@@ -10461,7 +10461,7 @@
       "domain": "sector_mix",
       "type": "data",
       "spec_version": "1.0",
-      "current_status": "active",
+      "current_status": "strengthening",
       "first_seen": "2025-05-31",
       "compute": {
         "parent_code": "T",
@@ -10494,7 +10494,7 @@
       "domain": "retail",
       "type": "data",
       "spec_version": "1.0",
-      "current_status": "stable",
+      "current_status": "weakening",
       "first_seen": "2025-06-30",
       "compute": {
         "parent_code": "4",
@@ -10887,7 +10887,7 @@
       "domain": "sector_mix",
       "type": "data",
       "spec_version": "1.0",
-      "current_status": "active",
+      "current_status": "weakening",
       "first_seen": "2024-05-31",
       "compute": {
         "parent_code": "3",
@@ -11178,7 +11178,7 @@
         ],
         "window": 12
       },
-      "current_status": "weakening",
+      "current_status": "strengthening",
       "first_seen": "2024-01-31"
     },
     "pos-category-allocation": {
@@ -11718,7 +11718,7 @@
         ]
       },
       "id": "sibc-agriculture-yoy",
-      "current_status": "strengthening",
+      "current_status": "active",
       "first_seen": "2024-04-22",
       "type": "data",
       "chart_series": [
@@ -11878,7 +11878,7 @@
       "domain": "industry",
       "type": "data",
       "spec_version": "2.0",
-      "current_status": "stable",
+      "current_status": "weakening",
       "first_seen": "2025-02-28",
       "compute": {
         "method": "csv_sector_acceleration",
@@ -11965,7 +11965,7 @@
       "domain": "industry",
       "type": "data",
       "spec_version": "2.0",
-      "current_status": "strengthening",
+      "current_status": "active",
       "first_seen": "2025-02-28",
       "compute": {
         "method": "csv_sector_scan_share",
@@ -12036,7 +12036,7 @@
       "domain": "industry",
       "type": "data",
       "spec_version": "2.0",
-      "current_status": "strengthening",
+      "current_status": "active",
       "first_seen": "2025-02-28",
       "compute": {
         "method": "csv_sector_scan_yoy",
@@ -12073,7 +12073,7 @@
       "domain": "industry",
       "type": "data",
       "spec_version": "2.0",
-      "current_status": "strengthening",
+      "current_status": "weakening",
       "first_seen": "2025-02-28",
       "compute": {
         "method": "csv_sector_acceleration",
@@ -12231,7 +12231,7 @@
       "domain": "industry",
       "type": "data",
       "spec_version": "2.0",
-      "current_status": "strengthening",
+      "current_status": "active",
       "first_seen": "2025-02-28",
       "compute": {
         "method": "csv_sector_scan_yoy",
@@ -12269,7 +12269,7 @@
       "domain": "industry",
       "type": "data",
       "spec_version": "2.0",
-      "current_status": "strengthening",
+      "current_status": "weakening",
       "first_seen": "2025-02-28",
       "compute": {
         "method": "csv_sector_acceleration",
@@ -12356,7 +12356,7 @@
       "domain": "industry",
       "type": "data",
       "spec_version": "2.0",
-      "current_status": "strengthening",
+      "current_status": "active",
       "first_seen": "2025-02-28",
       "compute": {
         "method": "csv_sector_scan_share",
@@ -12464,7 +12464,7 @@
       "domain": "credit_headline",
       "type": "data",
       "spec_version": "2.0",
-      "current_status": "weakening",
+      "current_status": "strengthening",
       "first_seen": "2025-02-28",
       "compute": {
         "method": "csv_sector_abs",
@@ -12535,7 +12535,7 @@
       "domain": "industry",
       "type": "data",
       "spec_version": "2.0",
-      "current_status": "strengthening",
+      "current_status": "weakening",
       "first_seen": "2025-02-28",
       "compute": {
         "method": "csv_sector_acceleration",
@@ -12622,7 +12622,7 @@
       "domain": "industry",
       "type": "data",
       "spec_version": "2.0",
-      "current_status": "weakening",
+      "current_status": "active",
       "first_seen": "2025-02-28",
       "compute": {
         "method": "csv_sector_scan_share",
@@ -12752,7 +12752,7 @@
         ],
         "window": 12
       },
-      "current_status": "strengthening",
+      "current_status": "weakening",
       "first_seen": "2025-02-28"
     },
     "sibc-ind-size-allocation": {
@@ -12860,7 +12860,7 @@
       "domain": "industry",
       "type": "data",
       "spec_version": "2.0",
-      "current_status": "weakening",
+      "current_status": "strengthening",
       "first_seen": "2025-02-28",
       "compute": {
         "method": "csv_sector_scan_share",
@@ -12948,7 +12948,7 @@
           }
         ]
       },
-      "current_status": "strengthening",
+      "current_status": "active",
       "first_seen": "2025-02-28"
     },
     "sibc-industry-divergence": {
@@ -13117,7 +13117,7 @@
         ],
         "window": 12
       },
-      "current_status": "strengthening",
+      "current_status": "weakening",
       "first_seen": "2025-02-28"
     },
     "sibc-industry-type-allocation": {
@@ -13318,7 +13318,7 @@
         ]
       },
       "id": "sibc-industry-type-yoy-scan",
-      "current_status": "strengthening",
+      "current_status": "active",
       "first_seen": "2024-04-22",
       "type": "data",
       "chart_series": []
@@ -13351,7 +13351,7 @@
         ]
       },
       "id": "sibc-industry-yoy",
-      "current_status": "strengthening",
+      "current_status": "active",
       "first_seen": "2024-04-22",
       "type": "data",
       "chart_series": [
@@ -13390,7 +13390,7 @@
         ],
         "window": 12
       },
-      "current_status": "strengthening",
+      "current_status": "weakening",
       "first_seen": "2025-02-28"
     },
     "sibc-infra-sub-allocation": {
@@ -13607,7 +13607,7 @@
       "domain": "sector_mix",
       "type": "data",
       "spec_version": "2.0",
-      "current_status": "strengthening",
+      "current_status": "active",
       "first_seen": "2025-02-28",
       "compute": {
         "method": "csv_sector_yoy",
@@ -13696,7 +13696,7 @@
         ]
       },
       "id": "sibc-large-corporate-yoy",
-      "current_status": "strengthening",
+      "current_status": "active",
       "first_seen": "2024-04-22",
       "type": "data",
       "chart_series": [
@@ -13843,7 +13843,7 @@
       "domain": "sector_mix",
       "type": "data",
       "spec_version": "2.0",
-      "current_status": "strengthening",
+      "current_status": "weakening",
       "first_seen": "2025-02-28",
       "compute": {
         "method": "csv_sector_scan_share",
@@ -13931,7 +13931,7 @@
           }
         ]
       },
-      "current_status": "strengthening",
+      "current_status": "active",
       "first_seen": "2025-02-28"
     },
     "sibc-msme-medium-share": {
@@ -13998,7 +13998,7 @@
         ]
       },
       "id": "sibc-msme-medium-yoy",
-      "current_status": "strengthening",
+      "current_status": "active",
       "first_seen": "2024-04-22",
       "type": "data",
       "chart_series": [
@@ -14105,7 +14105,7 @@
         ]
       },
       "id": "sibc-msme-micro-small-yoy",
-      "current_status": "strengthening",
+      "current_status": "active",
       "first_seen": "2024-04-22",
       "type": "data",
       "chart_series": [
@@ -14141,7 +14141,7 @@
         ]
       },
       "id": "sibc-msme-size-yoy-spread",
-      "current_status": "strengthening",
+      "current_status": "weakening",
       "first_seen": "2024-04-22",
       "type": "data",
       "chart_series": [
@@ -14159,7 +14159,7 @@
       "domain": "sector_mix",
       "type": "data",
       "spec_version": "2.0",
-      "current_status": "strengthening",
+      "current_status": "weakening",
       "first_seen": "2025-02-28",
       "compute": {
         "method": "csv_sector_acceleration",
@@ -14246,7 +14246,7 @@
       "domain": "sector_mix",
       "type": "data",
       "spec_version": "2.0",
-      "current_status": "active",
+      "current_status": "weakening",
       "first_seen": "2025-02-28",
       "compute": {
         "method": "csv_sector_scan_share",
@@ -14515,7 +14515,7 @@
         ]
       },
       "id": "sibc-personal-loans-yoy",
-      "current_status": "strengthening",
+      "current_status": "active",
       "first_seen": "2024-04-22",
       "type": "data",
       "chart_series": [
@@ -14554,7 +14554,7 @@
         ],
         "window": 12
       },
-      "current_status": "stable",
+      "current_status": "weakening",
       "first_seen": "2025-02-28"
     },
     "sibc-pl-allocation": {
@@ -14715,7 +14715,7 @@
         ]
       },
       "id": "sibc-pl-cc-yoy",
-      "current_status": "strengthening",
+      "current_status": "active",
       "first_seen": "2024-04-22",
       "type": "data",
       "chart_series": [
@@ -14804,7 +14804,7 @@
       "domain": "retail",
       "type": "data",
       "spec_version": "2.0",
-      "current_status": "strengthening",
+      "current_status": "active",
       "first_seen": "2025-02-28",
       "compute": {
         "method": "csv_sector_yoy",
@@ -14969,7 +14969,7 @@
       "domain": "retail",
       "type": "data",
       "spec_version": "2.0",
-      "current_status": "strengthening",
+      "current_status": "active",
       "first_seen": "2025-02-28",
       "compute": {
         "method": "csv_sector_yoy",
@@ -15165,7 +15165,7 @@
         ]
       },
       "id": "sibc-pl-housing-yoy",
-      "current_status": "strengthening",
+      "current_status": "active",
       "first_seen": "2024-04-22",
       "type": "data",
       "chart_series": [
@@ -15254,7 +15254,7 @@
       "domain": "retail",
       "type": "data",
       "spec_version": "2.0",
-      "current_status": "strengthening",
+      "current_status": "active",
       "first_seen": "2025-02-28",
       "compute": {
         "method": "csv_sector_yoy",
@@ -15361,7 +15361,7 @@
       "domain": "retail",
       "type": "data",
       "spec_version": "2.0",
-      "current_status": "strengthening",
+      "current_status": "active",
       "first_seen": "2025-02-28",
       "compute": {
         "method": "csv_sector_yoy",
@@ -15592,7 +15592,7 @@
         ]
       },
       "id": "sibc-pl-yoy-scan",
-      "current_status": "strengthening",
+      "current_status": "active",
       "first_seen": "2024-04-22",
       "type": "data",
       "chart_series": []
@@ -15630,7 +15630,7 @@
         "parent_code": "PSL",
         "window": 12
       },
-      "current_status": "strengthening",
+      "current_status": "weakening",
       "first_seen": "2025-02-28"
     },
     "sibc-psl-agri-yoy": {
@@ -15662,7 +15662,7 @@
         ]
       },
       "id": "sibc-psl-agri-yoy",
-      "current_status": "strengthening",
+      "current_status": "active",
       "first_seen": "2024-04-22",
       "type": "data",
       "chart_series": [
@@ -15702,7 +15702,7 @@
       "domain": "psl",
       "type": "data",
       "spec_version": "2.0",
-      "current_status": "strengthening",
+      "current_status": "active",
       "first_seen": "2025-02-28",
       "compute": {
         "method": "csv_sector_yoy",
@@ -15738,7 +15738,7 @@
       "domain": "psl",
       "type": "data",
       "spec_version": "2.0",
-      "current_status": "declining",
+      "current_status": "strengthening",
       "first_seen": "2025-02-28",
       "compute": {
         "method": "csv_sector_yoy",
@@ -15810,7 +15810,7 @@
       "domain": "psl",
       "type": "data",
       "spec_version": "2.0",
-      "current_status": "strengthening",
+      "current_status": "active",
       "first_seen": "2025-02-28",
       "compute": {
         "method": "csv_sector_yoy",
@@ -15939,7 +15939,7 @@
         ]
       },
       "id": "sibc-psl-msme-yoy",
-      "current_status": "strengthening",
+      "current_status": "active",
       "first_seen": "2024-04-22",
       "type": "data",
       "chart_series": [
@@ -16048,7 +16048,7 @@
         ]
       },
       "id": "sibc-psl-renewable-yoy",
-      "current_status": "active",
+      "current_status": "strengthening",
       "first_seen": "2024-04-22",
       "type": "data",
       "chart_series": [
@@ -16065,7 +16065,7 @@
       "domain": "psl",
       "type": "data",
       "spec_version": "2.0",
-      "current_status": "strengthening",
+      "current_status": "weakening",
       "first_seen": "2025-02-28",
       "compute": {
         "method": "csv_sector_scan_share",
@@ -16136,7 +16136,7 @@
       "domain": "psl",
       "type": "data",
       "spec_version": "2.0",
-      "current_status": "strengthening",
+      "current_status": "active",
       "first_seen": "2025-02-28",
       "compute": {
         "method": "csv_sector_yoy",
@@ -16172,7 +16172,7 @@
       "domain": "psl",
       "type": "data",
       "spec_version": "2.0",
-      "current_status": "strengthening",
+      "current_status": "active",
       "first_seen": "2025-02-28",
       "compute": {
         "method": "csv_sector_yoy",
@@ -16208,7 +16208,7 @@
       "domain": "psl",
       "type": "data",
       "spec_version": "2.0",
-      "current_status": "strengthening",
+      "current_status": "active",
       "first_seen": "2025-02-28",
       "compute": {
         "method": "csv_sector_yoy",
@@ -16261,7 +16261,7 @@
         ]
       },
       "id": "sibc-psl-yoy-scan",
-      "current_status": "strengthening",
+      "current_status": "active",
       "first_seen": "2024-04-22",
       "type": "data",
       "chart_series": []
@@ -16345,7 +16345,7 @@
         ],
         "window": 12
       },
-      "current_status": "strengthening",
+      "current_status": "weakening",
       "first_seen": "2025-02-28"
     },
     "sibc-services-allocation": {
@@ -16670,7 +16670,7 @@
         ]
       },
       "id": "sibc-services-yoy",
-      "current_status": "strengthening",
+      "current_status": "active",
       "first_seen": "2024-04-22",
       "type": "data",
       "chart_series": [
@@ -16707,7 +16707,7 @@
         ]
       },
       "id": "sibc-services-yoy-scan",
-      "current_status": "strengthening",
+      "current_status": "active",
       "first_seen": "2024-04-22",
       "type": "data",
       "chart_series": []
@@ -16722,7 +16722,7 @@
       "domain": "industry",
       "type": "data",
       "spec_version": "2.0",
-      "current_status": "strengthening",
+      "current_status": "weakening",
       "first_seen": "2025-02-28",
       "compute": {
         "method": "csv_sector_acceleration",
@@ -16880,7 +16880,7 @@
       "domain": "industry",
       "type": "data",
       "spec_version": "2.0",
-      "current_status": "strengthening",
+      "current_status": "active",
       "first_seen": "2025-02-28",
       "compute": {
         "method": "csv_sector_scan_yoy",
@@ -16917,7 +16917,7 @@
       "domain": "sector_mix",
       "type": "data",
       "spec_version": "2.0",
-      "current_status": "strengthening",
+      "current_status": "weakening",
       "first_seen": "2025-02-28",
       "compute": {
         "method": "csv_sector_acceleration",
@@ -17004,7 +17004,7 @@
       "domain": "sector_mix",
       "type": "data",
       "spec_version": "2.0",
-      "current_status": "strengthening",
+      "current_status": "active",
       "first_seen": "2025-02-28",
       "compute": {
         "method": "csv_sector_scan_share",
@@ -17075,7 +17075,7 @@
       "domain": "sector_mix",
       "type": "data",
       "spec_version": "2.0",
-      "current_status": "strengthening",
+      "current_status": "active",
       "first_seen": "2025-02-28",
       "compute": {
         "method": "csv_sector_scan_yoy",
@@ -17329,7 +17329,7 @@
       "domain": "infrastructure",
       "type": "data",
       "spec_version": "2.0",
-      "current_status": "stable",
+      "current_status": "strengthening",
       "first_seen": "2025-01-31",
       "compute": {
         "method": "csv_category_acceleration",
@@ -17595,7 +17595,7 @@
       "domain": "sector_mix",
       "type": "data",
       "spec_version": "1.0",
-      "current_status": "absent",
+      "current_status": "active",
       "first_seen": "2024-01-31",
       "compute": {
         "method": "csv_sector_real_growth",
@@ -17628,7 +17628,7 @@
       "domain": "sector_mix",
       "type": "data",
       "spec_version": "1.0",
-      "current_status": "absent",
+      "current_status": "active",
       "first_seen": "2024-01-31",
       "compute": {
         "method": "csv_sector_output_growth",
@@ -17661,7 +17661,7 @@
       "domain": "industry",
       "type": "data",
       "spec_version": "1.0",
-      "current_status": "strengthening",
+      "current_status": "active",
       "first_seen": "2024-01-31",
       "compute": {
         "method": "csv_sector_real_growth",
@@ -17958,7 +17958,7 @@
       "domain": "industry",
       "type": "data",
       "spec_version": "1.0",
-      "current_status": "active",
+      "current_status": "strengthening",
       "first_seen": "2024-01-31",
       "compute": {
         "method": "csv_sector_output_growth",
@@ -17991,7 +17991,7 @@
       "domain": "industry",
       "type": "data",
       "spec_version": "1.0",
-      "current_status": "strengthening",
+      "current_status": "active",
       "first_seen": "2024-01-31",
       "compute": {
         "method": "csv_sector_real_growth",
@@ -18214,7 +18214,7 @@
         ]
       },
       "id": "cc-spend-val-yoy",
-      "current_status": "declining",
+      "current_status": "active",
       "first_seen": "2024-01-31"
     },
     "dc-spend-val-yoy": {
@@ -18292,7 +18292,7 @@
         ]
       },
       "id": "card-spend-val-yoy",
-      "current_status": "declining",
+      "current_status": "active",
       "first_seen": "2024-01-31"
     },
     "cc-spend-vol-yoy": {
@@ -18671,7 +18671,7 @@
       "domain": "cards_stock",
       "type": "data",
       "spec_version": "1.0",
-      "current_status": "weakening"
+      "current_status": "strengthening"
     },
     "cc-atm-withdrawal-vol-bank-allocation": {
       "id": "cc-atm-withdrawal-vol-bank-allocation",
@@ -18793,7 +18793,7 @@
       "domain": "cards_stock",
       "type": "data",
       "spec_version": "1.0",
-      "current_status": "weakening"
+      "current_status": "strengthening"
     },
     "cc-ecom-txn-val-bank-allocation": {
       "id": "cc-ecom-txn-val-bank-allocation",
@@ -19342,7 +19342,7 @@
       "domain": "cards_stock",
       "type": "data",
       "spec_version": "1.0",
-      "current_status": "weakening"
+      "current_status": "strengthening"
     },
     "dc-ecom-txn-val-bank-allocation": {
       "id": "dc-ecom-txn-val-bank-allocation",
@@ -19403,7 +19403,7 @@
       "domain": "cards_stock",
       "type": "data",
       "spec_version": "1.0",
-      "current_status": "weakening"
+      "current_status": "strengthening"
     },
     "dc-ecom-txn-vol-bank-allocation": {
       "id": "dc-ecom-txn-vol-bank-allocation",
@@ -19525,7 +19525,7 @@
       "domain": "cards_stock",
       "type": "data",
       "spec_version": "1.0",
-      "current_status": "weakening"
+      "current_status": "strengthening"
     },
     "dc-other-txn-vol-bank-allocation": {
       "id": "dc-other-txn-vol-bank-allocation",
@@ -19627,7 +19627,7 @@
       "domain": "cards_stock",
       "type": "data",
       "spec_version": "1.0",
-      "current_status": "weakening"
+      "current_status": "strengthening"
     },
     "dc-pos-txn-vol-bank-momentum": {
       "id": "dc-pos-txn-vol-bank-momentum",
@@ -19810,7 +19810,7 @@
       "domain": "cards_stock",
       "type": "data",
       "spec_version": "1.0",
-      "current_status": "strengthening"
+      "current_status": "weakening"
     },
     "micro-atms-bank-momentum": {
       "id": "micro-atms-bank-momentum",
@@ -24584,7 +24584,7 @@
         "metric": "cc_atm_withdrawal_vol"
       },
       "id": "cc-atm-withdrawal-vol-bank-acceleration",
-      "current_status": "weakening",
+      "current_status": "strengthening",
       "description": "The change in each bank's year-on-year growth in cc_atm_withdrawal_vol since the previous month, in points.",
       "first_seen": "2024-01-31"
     },
@@ -24602,7 +24602,7 @@
         "metric": "credit_cards"
       },
       "id": "cc-bank-acceleration",
-      "current_status": "weakening",
+      "current_status": "strengthening",
       "description": "The change in each bank's year-on-year growth in credit_cards since the previous month, in points.",
       "first_seen": "2024-01-31"
     },
@@ -24620,7 +24620,7 @@
         "metric": "cc_ecom_txn_val"
       },
       "id": "cc-ecom-txn-val-bank-acceleration",
-      "current_status": "weakening",
+      "current_status": "strengthening",
       "description": "The change in each bank's year-on-year growth in cc_ecom_txn_val since the previous month, in points.",
       "first_seen": "2024-01-31"
     },
@@ -24638,7 +24638,7 @@
         "metric": "cc_ecom_txn_vol"
       },
       "id": "cc-ecom-txn-vol-bank-acceleration",
-      "current_status": "weakening",
+      "current_status": "strengthening",
       "description": "The change in each bank's year-on-year growth in cc_ecom_txn_vol since the previous month, in points.",
       "first_seen": "2024-01-31"
     },
@@ -24728,7 +24728,7 @@
         "metric": "dc_atm_withdrawal_val"
       },
       "id": "dc-atm-withdrawal-val-bank-acceleration",
-      "current_status": "strengthening",
+      "current_status": "weakening",
       "description": "The change in each bank's year-on-year growth in dc_atm_withdrawal_val since the previous month, in points.",
       "first_seen": "2024-01-31"
     },
@@ -24746,7 +24746,7 @@
         "metric": "dc_atm_withdrawal_vol"
       },
       "id": "dc-atm-withdrawal-vol-bank-acceleration",
-      "current_status": "strengthening",
+      "current_status": "weakening",
       "description": "The change in each bank's year-on-year growth in dc_atm_withdrawal_vol since the previous month, in points.",
       "first_seen": "2024-01-31"
     },
@@ -24764,7 +24764,7 @@
         "metric": "debit_cards"
       },
       "id": "dc-bank-acceleration",
-      "current_status": "weakening",
+      "current_status": "stable",
       "description": "The change in each bank's year-on-year growth in debit_cards since the previous month, in points.",
       "first_seen": "2024-01-31"
     },
@@ -24782,7 +24782,7 @@
         "metric": "dc_ecom_txn_val"
       },
       "id": "dc-ecom-txn-val-bank-acceleration",
-      "current_status": "weakening",
+      "current_status": "strengthening",
       "description": "The change in each bank's year-on-year growth in dc_ecom_txn_val since the previous month, in points.",
       "first_seen": "2024-01-31"
     },
@@ -24926,7 +24926,7 @@
         "metric": "micro_atms"
       },
       "id": "micro-atms-bank-acceleration",
-      "current_status": "stable",
+      "current_status": "strengthening",
       "description": "The change in each bank's year-on-year growth in micro_atms since the previous month, in points.",
       "first_seen": "2024-01-31"
     },
@@ -24962,7 +24962,7 @@
         "metric": "upi_qr"
       },
       "id": "upi-qr-bank-acceleration",
-      "current_status": "strengthening",
+      "current_status": "weakening",
       "description": "The change in each bank's year-on-year growth in upi_qr since the previous month, in points.",
       "first_seen": "2024-01-31"
     }

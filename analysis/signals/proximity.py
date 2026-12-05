@@ -201,11 +201,14 @@ def _unit_of(conn, pipeline, sid):
 
     A pair-divergence signal stores its gap in pp at total level and each side's own rate
     in pct at `pair_side` level. Ask without the filter and the sides can win the race,
-    which prints a percentage-point gap as a percent.
+    which prints a percentage-point gap as a percent. The filter is `entity_id='total'`
+    exactly as in `series`: admitting every `aggregate` row let a momentum signal's
+    coherence row (`ratio`) win over its total (`transactions`), and Oct 2026 printed
+    1,435 card withdrawals as "1,435.0".
     """
     row = conn.execute(
         "select unit from signals where pipeline=? and metric_id=? and unit is not null "
-        "  and (entity_type in ('total','aggregate') or entity_id='total') "
+        "  and entity_id='total' "
         "order by period desc limit 1", (pipeline, sid)).fetchone()
     return row[0] if row else ""
 

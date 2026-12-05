@@ -579,7 +579,7 @@ def pair_divergence_insight(gap: float | None, status: str | None,
         names = "; ".join(f"{_short(e)} {_pp(v)}" for e, v, _ in flagged[:3])
         body_parts.append(
             f"At the bank level the gap is concentrated, not general: "
-            f"{len(flagged)} {'bank' if len(flagged) == 1 else 'banks'} are "
+            f"{len(flagged)} {'bank is' if len(flagged) == 1 else 'banks are'} "
             f"flagged — {names}.")
         chain.append(f"{len(flagged)} {'bank' if len(flagged) == 1 else 'banks'} "
                      f"show the same split on their own books, the widest at "

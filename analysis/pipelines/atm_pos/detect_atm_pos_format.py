@@ -9,7 +9,7 @@ Validates:
   2. Column count = 29
   3. Title cell contains "ATM"
   4. Column-number row (row 7) has sequential 1–26 in data columns
-  5. Bank count matches canonical_banks.json (64 expected)
+  5. Bank count matches canonical_banks.json for the file's month
 
 Writes format_report.json to the period directory.
 Auto-confirms if format matches exactly. Prompts if deviations detected.
@@ -54,11 +54,15 @@ MONTHS = {
 }
 
 EXPECTED_COLS    = 29
-# Read from the roster, never typed: a literal 64 here outlived the April 2026 roster change
-# (Paytm Payments Bank removed, 63 banks) and warned on every correct file until the Aug 2026
-# ingest asked why. The roster (canonical_banks.json) is the one place the count is decided.
-EXPECTED_BANKS   = json.loads((Path(__file__).resolve().parents[2] / "rbi_atm_pos" /
-                               "canonical_banks.json").read_text())["_meta"]["total"]
+# The expected bank count is read from the roster for the file's own month, never typed:
+# a literal 64 outlived the April 2026 roster change (Paytm removed), and a single
+# `_meta.total` could not hold both a closure and the Oct 2026 entrant (Shinhan Bank)
+# across history. `load_canonical_names` is the one reader of the roster's dates.
+from pipelines.atm_pos.validate_atm_pos import load_canonical_names
+
+
+def expected_banks(report_date):
+    return len(load_canonical_names(report_date=report_date))
 SHEET_PREFIX     = "For Website "  # newer RBI format
 FORMAT_ID        = "atm_pos_monthly"
 
@@ -210,9 +214,10 @@ def detect(xlsx_path):
         except (ValueError, TypeError):
             pass
 
-    if bank_count != EXPECTED_BANKS:
-        msg = f"Bank count: expected {EXPECTED_BANKS}, found {bank_count}."
-        if abs(bank_count - EXPECTED_BANKS) <= 2:
+    expected = expected_banks(report_date)
+    if bank_count != expected:
+        msg = f"Bank count: expected {expected}, found {bank_count}."
+        if abs(bank_count - expected) <= 2:
             warnings.append(msg + " May be a merger or new entrant — verify canonical_banks.json.")
         else:
             issues.append(msg + " Structural change — investigate before proceeding.")
@@ -225,6 +230,7 @@ def detect(xlsx_path):
         "report_month":      report_month,
         "column_count":      df.shape[1],
         "bank_count":        bank_count,
+        "expected_bank_count": expected,
         "supported":         len(issues) == 0,
         "confirmed_by_user": False,
         "detected_at":       datetime.now().isoformat(timespec="seconds"),
@@ -241,7 +247,7 @@ def print_report(issues, warnings, report):
     print(f"  Sheet    : {report.get('sheet_name', '?')}")
     print(f"  Date     : {report.get('report_date', '?')}")
     print(f"  Columns  : {report.get('column_count', '?')} (expected {EXPECTED_COLS})")
-    print(f"  Banks    : {report.get('bank_count', '?')} (expected {EXPECTED_BANKS})")
+    print(f"  Banks    : {report.get('bank_count', '?')} (expected {report.get('expected_bank_count', '?')})")
 
     if warnings:
         for w in warnings:

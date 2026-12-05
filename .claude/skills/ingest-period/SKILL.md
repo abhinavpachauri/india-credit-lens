@@ -24,6 +24,8 @@ git status --short                    # clean, or the user knows why not
 df -h .                               # the build + freshness recompute need scratch room
 python3 analysis/core/gate.py --pipeline {p} --skip-build   # green BEFORE touching anything
 ```
+ATM/POS needs `--period {latest report_date}` here: with neither `--xlsx` nor `--period` its
+format stage fails on a directory (`IsADirectoryError`), which is not a red gate.
 A red gate before ingesting means you cannot tell your breakage from the existing one.
 
 **SIBC depends on MoSPI** (`depends_on`, since 2026-10-03): its gate's stage D fails when a MoSPI
@@ -59,7 +61,10 @@ python3 analysis/core/gate.py --pipeline {p} --xlsx {xlsx} --skip-build
 - **NBFC:** stage 1c checks our computed YoY against RBI's own printed column. Also compare the
   press-release headline numbers (monthly NBFC press release) by eye before trusting the file.
 - ⚠ Check the bank count for ATM/POS (the roster is time-aware: closures and renames are in
-  `canonical_banks.json`). A changed count is a finding, not noise.
+  `canonical_banks.json`). A changed count is a finding, not noise. Diff the bank NAMES against
+  the previous `sections.json` to find who. An entrant gets `opened_from` (the first month RBI
+  printed it; Shinhan Bank, Oct 2026), a closure `closed_from`: `load_canonical_names` reads
+  both, and format detect counts from it, so every past month keeps its own count.
 - **ATM/POS format detect prompts `[y/N]` when it has warnings**, and inside the gate that prompt
   fails as `EOFError`. Run it by hand first (`echo n | python3 analysis/pipelines/atm_pos/detect_atm_pos_format.py {xlsx}`),
   explain every warning, and only then re-run the gate. The expected bank count is read from the

@@ -1,17 +1,17 @@
 {
   "_meta": {
-    "description": "Canonical 64-bank registry for ATM/POS pipeline. Update here when RBI adds, removes, or renames a bank — never change directly in sections.json.",
-    "last_updated": "2026-06-09",
-    "source_period": "April 2026",
+    "description": "Canonical registry for ATM/POS pipeline. Update here when RBI adds, removes, or renames a bank — never change directly in sections.json.",
+    "last_updated": "2026-12-03",
+    "source_period": "October 2026",
     "categories": {
       "Public Sector Banks": 12,
       "Private Sector Banks": 21,
-      "Foreign Banks": 14,
+      "Foreign Banks": 15,
       "Payment Banks": 5,
       "Small Finance Banks": 11
     },
-    "total": 63,
-    "note": "PAYTM PAYMENTS BANK removed from April 2026 onward — RBI licence cancelled March 2024"
+    "total": 64,
+    "note": "PAYTM PAYMENTS BANK removed from April 2026 onward — RBI licence cancelled March 2024; SHINHAN BANK added from October 2026 onward (opened_from) — first month RBI printed it"
   },
   "banks": [
     {
@@ -239,46 +239,53 @@
     },
     {
       "sr": 45,
+      "name": "SHINHAN BANK",
+      "category": "Foreign Banks",
+      "opened_from": "2026-10-31",
+      "note": "First printed by RBI in the October 2026 file (Foreign Banks); not in any earlier month"
+    },
+    {
+      "sr": 46,
       "name": "SBM BANK INDIA LTD",
       "category": "Foreign Banks"
     },
     {
-      "sr": 46,
+      "sr": 47,
       "name": "STANDARD CHARTERED BANK LTD",
       "category": "Foreign Banks"
     },
     {
-      "sr": 47,
+      "sr": 48,
       "name": "WOORI BANK",
       "category": "Foreign Banks"
     },
     {
-      "sr": 48,
+      "sr": 49,
       "name": "AIRTEL PAYMENTS BANK",
       "category": "Payment Banks"
     },
     {
-      "sr": 49,
+      "sr": 50,
       "name": "FINO PAYMENTS BANK",
       "category": "Payment Banks"
     },
     {
-      "sr": 50,
+      "sr": 51,
       "name": "INDIA POST PAYMENTS BANK",
       "category": "Payment Banks"
     },
     {
-      "sr": 51,
+      "sr": 52,
       "name": "JIO PAYMENTS BANK",
       "category": "Payment Banks"
     },
     {
-      "sr": 52,
+      "sr": 53,
       "name": "NSDL PAYMENTS BANK",
       "category": "Payment Banks"
     },
     {
-      "sr": 53,
+      "sr": 54,
       "name": "PAYTM PAYMENTS BANK",
       "category": "Payment Banks",
       "status": "closed",
@@ -286,64 +293,64 @@
       "note": "RBI cancelled licence March 2024; ceased operations; removed from RBI reporting from April 2026 onward"
     },
     {
-      "sr": 54,
+      "sr": 55,
       "name": "AU SMALL FINANCE BANK LTD",
       "category": "Small Finance Banks"
     },
     {
-      "sr": 55,
+      "sr": 56,
       "name": "CAPITAL SMALL FINANCE BANK LTD",
       "category": "Small Finance Banks"
     },
     {
-      "sr": 56,
+      "sr": 57,
       "name": "EQUITAS SMALL FINANCE BANK LTD",
       "category": "Small Finance Banks"
     },
     {
-      "sr": 57,
+      "sr": 58,
       "name": "ESAF SMALL FINANCE BANK LTD",
       "category": "Small Finance Banks"
     },
     {
-      "sr": 58,
+      "sr": 59,
       "name": "JANA SMALL FINANCE BANK LTD",
       "category": "Small Finance Banks"
     },
     {
-      "sr": 59,
+      "sr": 60,
       "name": "SLICE SMALL FINANCE BANK LTD",
       "category": "Small Finance Banks",
       "former_name": "NORTH EAST SMALL FINANCE BANK LTD",
       "renamed_from": "2025-05-31"
     },
     {
-      "sr": 60,
+      "sr": 61,
       "name": "SHIVALIK SMALL FINANCE BANK LTD",
       "category": "Small Finance Banks"
     },
     {
-      "sr": 61,
+      "sr": 62,
       "name": "SURYODAY SMALL FINANCE BANK LTD",
       "category": "Small Finance Banks"
     },
     {
-      "sr": 62,
+      "sr": 63,
       "name": "UJJIVAN SMALL FINANCE BANK LTD",
       "category": "Small Finance Banks"
     },
     {
-      "sr": 63,
+      "sr": 64,
       "name": "UNITY SMALL FINANCE BANK LTD",
       "category": "Small Finance Banks"
     },
     {
-      "sr": 64,
+      "sr": 65,
       "name": "UTKARSH SMALL FINANCE BANK LTD",
       "category": "Small Finance Banks"
     },
     {
-      "sr": 65,
+      "sr": 66,
       "name": "FINCARE SMALL FINANCE BANK LTD",
       "category": "Small Finance Banks",
       "status": "closed",

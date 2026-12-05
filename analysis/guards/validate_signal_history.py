@@ -360,6 +360,25 @@ def check_db(reg_signals: dict, known_pipelines: set[str]) -> sqlite3.Connection
     # B6b: an "of which" cut's shares must NOT account for all the new money. They are shares
     # of the PARENT's movement while the parts are only a fraction of it, so a tidy 100 means
     # the denominator silently reverted to the sum of the parts — the defect, not the fix.
+    #
+    # Population (fixed 2026-12-03): EVERY "of which" cut is tested, and only the report is
+    # truncated. It used to test `list(sums.items())[:5]` — the first five cuts in whatever
+    # order SQLite returned rows — so 132 of 137 cuts were never read, and an append to an
+    # unrelated pipeline reshuffled which five. That is how two bank-wise cuts surfaced.
+    #
+    # Exemption: a cut whose named parts ARE the parent (coverage within COVERAGE_WHOLE_PP of
+    # 100%) legitimately sums to 100 — the parts' move is the parent's move — and there the
+    # reverted denominator gives the same numbers, so it is neither detectable nor harmful.
+    # Live cases: bank-wise gross credit 2018-09 (coverage 100.17%), agriculture 2026-06
+    # (100.01%): every SCB is listed, so the banks are the whole.
+    COVERAGE_WHOLE_PP = 0.5
+    coverage_of = {
+        (pl, per, mid[: -len("-allocation")]): val
+        for pl, per, mid, val in conn.execute(
+            """SELECT pipeline, period, metric_id, value FROM signals
+               WHERE entity_type='coverage'"""
+        )
+    }
     sums: dict = {}
     for pl, mid, per, val in conn.execute(
         """SELECT pipeline, metric_id, period, value FROM signals
@@ -368,13 +387,19 @@ def check_db(reg_signals: dict, known_pipelines: set[str]) -> sqlite3.Connection
         key = (pl, per, mid[: -len("-allocation")])
         if key in of_which:
             sums[(pl, mid, per)] = sums.get((pl, mid, per), 0.0) + val
-    for (pl, mid, per), s in list(sums.items())[:5]:
-        if abs(s - 100.0) < 0.01:
-            fail(
-                f"'of which' allocation sums to 100 — {mid} {per} ({pl}): the parts are a "
-                f"SUBSET of this cut, so their shares of the new money cannot account for "
-                f"all of it. The denominator has reverted to the sum of the parts."
-            )
+    reverted = [
+        (pl, mid, per) for (pl, mid, per), s in sorted(sums.items())
+        if abs(s - 100.0) < 0.01
+        and abs((coverage_of.get((pl, per, mid[: -len("-allocation")])) or 0.0) - 100.0)
+            >= COVERAGE_WHOLE_PP
+    ]
+    for pl, mid, per in reverted[:5]:
+        fail(
+            f"'of which' allocation sums to 100 — {mid} {per} ({pl}): the parts are a "
+            f"SUBSET of this cut, so their shares of the new money cannot account for "
+            f"all of it. The denominator has reverted to the sum of the parts."
+            + (f" ({len(reverted)} cuts in all)" if len(reverted) > 5 else "")
+        )
 
     # Summary
     total_rows   = conn.execute("SELECT COUNT(*) FROM signals").fetchone()[0]
