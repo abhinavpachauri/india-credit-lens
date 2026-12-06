@@ -705,6 +705,13 @@
           "date": "2026-12-05",
           "how_measured": "audit_force_sources.py before and after its population moved from a hand-written pair to manifest.model_pipelines(); each new NOT ON PAGE read against the fetched page text.",
           "source": "analysis/guards/audit_force_sources.py"
+        },
+        {
+          "metric": "X reply check (replies.py check): catch and false-rejection rates, by enumeration",
+          "value": "false rejection 0/9,640 (0.00%); catch 36,697/36,697 (100%) scoped to the cited row; topic-wide scope would catch 94.1% (banks), 97.9% (measures), 98.2% (sectors), so check now refuses a cited row none of whose numbers are quoted",
+          "date": "2026-12-06",
+          "how_measured": "Population: all 2,962 rows any topic in x/search_queries.json can cite. Known-good: each single-number cell display quoted as shown (with the deflator's change for real credit). Known-bad: the same text with the number's last digit +1/-1, one decimal dropped, or unit swapped (% <-> pp, L Cr <-> Cr); 240 alterations equal to another quotable value of the row counted apart as collisions. Exact-match check, so the row-scoped rate is 100% by construction; the topic-scope rate is the honest one and drove the decorative-row rule.",
+          "source": "analysis/distribution/x/measure_reply_check.py"
         }
       ],
       "observations": [

@@ -201,6 +201,14 @@
       "core": "cut_table"
     },
     {
+      "id": "x_topics",
+      "label": "5.9e X reply search topics (DISTRIBUTION_SPEC §18.4)",
+      "core": "x_topics",
+      "derived": [
+        "analysis/distribution/x/search_queries.json"
+      ]
+    },
+    {
       "id": "opportunities",
       "label": "5d. opportunities (live)",
       "core": "derive_opportunities",

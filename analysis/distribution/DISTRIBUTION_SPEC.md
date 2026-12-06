@@ -1188,3 +1188,129 @@ Tables have no trend column (user: a line per bank was overdoing it).
 Every issue tags **all the banks in the set, equally**, on a line at the end of the post, never only the ones that moved.
 §16.2 forbids @mentions on X because a tag on a post about one bank's lag reads as a call-out; a story covering all
 of them does not. Hashtags as well. The user places the tags on LinkedIn when posting.
+
+---
+
+## 18. X revamp: the reply engine (v0.6, 2026-12-06; engine, capture and skill built)
+
+> Supersedes §9's "X needs its own design" and the retired reply desk. Builds what was agreed on
+> 2026-11-23 (`ENGAGEMENT_LEARNINGS.md`, "Channel roles"): one approved reply a day on a live
+> thread found by topic. `/x-replies` in PLAN.
+
+### 18.1 Why the last attempt failed, and the rule that follows
+
+Two failures, both measured. **The room is empty:** 1 follower, median ~15 views a post, 1 reply
+in 33 posts; a new account that never joins a conversation is shown to nobody. **The ritual never
+ran:** the reply desk (Jul 2026) asked the user to open X, pick threads and start a session every
+day; `reply_log.json` was never created.
+
+**Rule (user, 2026-12-06): a human starts it and a human approves it; Claude does the work in
+between.** The user types `/x-replies` whenever they choose; there are no tabs to open and no
+threads to pick. Finding, ranking, drafting and checking run in that one pass, and the user's part
+is reading three drafts and answering "post 1". The old desk asked for setup and choices every
+day and never ran; this one asks for one command and one answer.
+
+### 18.2 One run
+
+```
+ /x-replies  started by the user, any time (editor's Chrome, signed in to X)
+   │
+   ├─ 1 TOPICS   x/topics.json ← every row of every *_table.json (58 cuts, 4 pipelines)
+   │             entity → search terms (+ x/aliases.json: "gold loan", "credit card", bank names)
+   │             → the cells a reply may quote (display strings only)
+   ├─ 2 FIND     X live search on the APPROVED queries only (x/search_queries.json), last 24 h,
+   │             lang:en, min_faves:10   (Chrome, free)
+   │             + recent posts of x/accounts.md handles  → x/thread_capture.js → candidates JSON
+   ├─ 3 RANK     replies.py rank: fresh, engaged, Indian context, a cell the thread lacks,
+   │             not the same author within 7 days, leave-out list (IPO, tips, politics),
+   │             accounts.md tier raises rank                              → top 3
+   ├─ 4 DRAFT    in-session, no paid call: ≤ 280 chars, one stored number (+ the market), no link, no hashtag,
+   │             untested cause asked as a question, real credit names its deflator
+   ├─ 5 CHECK    replies.py check: every number verbatim in the matched cells
+   │             (core.traceability.DISTRIBUTION), lint_compliance (SEBI), length, no link/@
+   │             a failed draft is dropped with its reason, never shown
+   └─ 6 INBOX    output/x/replies/{date}.md, shown in the session
+   ⏸  the user: "post 1" / "post 2 with: <text>" / "none"
+   7  POST       Claude replies on X in Chrome, one at a time (the next when the user says so); re-check edited text
+   8  LOG        x/reply_log.json: thread, author, topic, cell, text, our reply URL, posted_at
+```
+
+What the user sees (the inbox):
+
+```
+X replies · Sat 6 Dec · 3 drafts (11 threads found, 8 ranked out)
+─────────────────────────────────────────────────────────────────
+1  @deepakshenoy · 4h · 212 likes · "Gold loans are the only retail
+   book still growing..."
+   DRAFT  RBI's numbers back you: bank gold loans were ₹x.xxL Cr in Oct,
+          up xx.x% on the year. Is it top-ups as gold rose, or new borrowers?
+   SOURCE sibc · Personal Loans ▸ Gold loans · Oct 2026 · GROWTH "xx.x%"
+   ✓ check  ·  topic gold_loans  ·  last reply to this author: never
+─────────────────────────────────────────────────────────────────
+2  ...
+─────────────────────────────────────────────────────────────────
+Reply: post 1 · post 2 with "…" · none
+```
+
+### 18.3 Scheduled posts change with it
+
+- **Three a week, not daily** (Mon, Wed, Fri, 09:00): the strongest stories of §16, since daily
+  posts into an empty room did not build one. Built and scheduled by `/x-posts` as now.
+- **Release days:** a quote-post of the day's most-read thread on the release (e.g. the headline
+  bank-credit number) adding what it lacks (the sector that moved), instead of a standalone post.
+- **Pin** one best-of post; refresh it each month.
+
+### 18.4 Guards (each measured before it is trusted, per DECISIONS)
+
+- `check` is a gate: known-good and known-bad controls through `measure_groundedness.py`, catch
+  and false-rejection rates logged in `ai_pm_register.json` before the first run.
+- **Search criteria are approved by the user.** `topics.py` proposes queries from the tables into
+  `x/search_queries.json` with status `proposed`; only `approved` queries are searched. A new table
+  adds proposals, never live searches; the user approves them in a review list. The leave-out list
+  (IPO, stock tips, politics) is in the same file and approved the same way.
+- `topics.json` is derived, so its population is the sidecars; a freshness check (fingerprint of
+  the sidecars) fails a stale index in every gate. A new table adds topics with no edit here.
+- An empty FIND is loud: "search read 0 posts" (failed read) is not "no thread worth a reply".
+- Volume cap: at most 3 replies a day, never two in the same thread, never to an author twice in
+  7 days. Every posted reply is in the log; the log is the only record of what the account said.
+
+### 18.5 Measure
+
+Weekly, from the profile and the replies tab (Chrome, `replies.py readings`), appended to
+`ENGAGEMENT_LEARNINGS.md`: followers, profile visits, views per reply vs per post, replies that
+got a response. **Test after 4 weeks:** median reply views above the post median (~15) and
+followers above 1 → continue and widen; otherwise rethink before adding volume.
+
+### 18.6 Build order
+
+1. **Engine, built 2026-12-06.** `x/topics.py` (propose · check · review) writes
+   `x/search_queries.json`: 205 topics from the four sidecars (72 sector, 39 measure, 94 bank via
+   the bank roster), all `proposed`; refreshed by gate stage 5.9e in every pipeline. `x/replies.py`
+   (queries · rank · check · inbox · log · readings), `x/reply_log.json` (empty), tests
+   `analysis/tests/test_x_replies.py`. Check rules as built: number and unit verbatim from a cited
+   row or its table's total; at most 3 numbers (the third only for a real-credit number's
+   deflator change, which is required); every cited row must supply a quoted number; ≤ 280 by X's
+   weighting (₹ counts 2); no link, tag or mention; SEBI lint. **Measured** (`x/measure_reply_check.py`,
+   2,962 rows): false rejection 0/9,640, catch 36,697/36,697 at row scope; a draft citing a whole
+   topic would have caught only 94.1% (banks), hence the cited-row rule.
+   Added while drafting terms (12-06): a **total** topic per credit table ("bank credit growth"
+   = the SIBC main total); a **bank** topic counts only beside a credit or payments word, and its
+   searches carry those words (a bare bank name draws complaints and share-price talk); where
+   names nest the longest wins ("State Bank of India" is not also "Bank of India"). 224 topics;
+   terms drafted with a recommendation in each `note`; approved as recommended (user, 12-06): 98 approved, 126 rejected, exclude list approved.
+2. **Search terms approved** (done above). New topics a later gate adds stay `proposed` until
+   reviewed (`topics.py review`). 3. **Built 12-06:** `x/thread_capture.js` and skill `/x-replies`. The capture writes
+   its JSON into the page and is read with `get_page_text`: Claude in Chrome's javascript tool
+   returns ~1,000 characters and withholds query strings (measured). Tried on a live search: 4
+   posts read with counts, all 4 ranked out with reasons. **Next:** the first full run with the
+   user (17 searches). 4. `/x-posts` to three a week.
+
+### 18.7 Decided (user, 2026-12-06)
+
+- **Claude presses Reply** after the user's "post N", given in chat after reading the final text.
+  The yes is per reply; edited text is re-checked before it is sent.
+- **The user starts every run** (`/x-replies`); no scheduled run for now. *Revisit:* after four
+  weeks of the log, if runs are being skipped.
+- **Searches use approved queries only** (§18.4).
+- **Three scheduled posts a week** (Mon, Wed, Fri, 09:00) plus a release-day quote-post.
+- Inbox layout of §18.2 approved (user, 2026-12-06).

@@ -2,7 +2,7 @@
 
 > Rewritten in place, never appended. Finished items are **deleted** (git keeps them). Hard cap
 > 120 lines, enforced by `reconcile.py`. Standing rules live in `DECISIONS.md`; how to run a
-> workflow lives in its skill (`.claude/skills/`). Last rewritten 2026-12-05.
+> workflow lives in its skill (`.claude/skills/`). Last rewritten 2026-12-06.
 
 ## Now: make the credit system explainable (user, 2026-10-11)
 
@@ -43,9 +43,9 @@ driver test, each line's delay found on earlier months and confirmed on later on
    (`/ingest-period`, `/model-pass`, `/s4-source`). MoSPI: CPI Nov ~12 Dec, WPI Nov by 19 Dec (CPI from the PDF in
    MoSPI's product feed; automating that fetch is a small next step). RBI ECB list for Oct ~mid Dec: re-check
    S4 #2 (petrochemicals; OPaL prepaid bank debt 20 Nov) and #6 (power) in `s4_proposals/2026-11-30.json`.
-3. **Distribution, next cycle (user, 11-23; read `analysis/distribution/ENGAGEMENT_LEARNINGS.md` first):**
-   X queue ran to 6 Dec (`/x-posts`); 18-21 Nov never went out. Build `/x-replies` (agreed, not built):
-   find live threads by topic each day, one approved reply a day. LinkedIn: weekly insight posts on your own profile.
+3. **X revamp (DISTRIBUTION_SPEC §18, user 12-06):** you start each run (`/x-replies`) and approve each reply.
+   Engine, capture and skill built, 98 search topics approved (12-06). **Next:** the first
+   `/x-replies` run together, then `/x-posts` to 3 a week. LinkedIn: weekly insight posts.
 4. **NBFC after its first FOUNDATION (12-05, GST-cut force):** gold rules (#17, RBI 12859) held, mixed
    direction; S4 widened to market sources for the residual. Force check stays off (its window check would read
    the GST force faded). Card concentration returns with a stored top-5 issuer share.

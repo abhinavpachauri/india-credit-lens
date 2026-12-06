@@ -176,6 +176,7 @@ the default (COMPOSITION_SPEC §8.1).
 | `/onboard-source` | a new source or pipeline: probe → manifest → fetch → gate → join → signals → dashboard | user |
 | `/dashboard-change` | any visible change to `web/`: ASCII with live numbers → approval → build → verify at 1440/375, light/dark, every page touched → SIBC gate | user or Claude |
 | `/x-posts` | X posts: drafts → approval → build cards → schedule on X via Chrome → queue check | user |
+| `/x-replies` | X replies: search approved topics → rank → draft + check → you approve each → post → log | user |
 | `/session-close` | end of session: rewrite `CLAUDE.local.md` + `PLAN.md`, log measurements | user |
 
 A skill runs engine commands only and is finished only when its named gate passes. Skills are
