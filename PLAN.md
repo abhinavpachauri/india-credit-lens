@@ -44,8 +44,8 @@ driver test, each line's delay found on earlier months and confirmed on later on
    MoSPI's product feed; automating that fetch is a small next step). RBI ECB list for Oct ~mid Dec: re-check
    S4 #2 (petrochemicals; OPaL prepaid bank debt 20 Nov) and #6 (power) in `s4_proposals/2026-11-30.json`.
 3. **X revamp (DISTRIBUTION_SPEC §18, user 12-06):** you start each run (`/x-replies`) and approve each reply.
-   Engine, capture and skill built, 98 search topics approved (12-06). **Next:** the first
-   `/x-replies` run together, then `/x-posts` to 3 a week. LinkedIn: weekly insight posts.
+   Engine and skill built, 98 topics approved. **Next:** the first `/x-replies` run, then `/x-posts` to 3 a week.
+   **LinkedIn (§19, 12-06):** weekly insight post, Tue 08:30; story pool built (`stories.py`); next the check, `/li-post`, `/li-engage`.
 4. **NBFC after its first FOUNDATION (12-05, GST-cut force):** gold rules (#17, RBI 12859) held, mixed
    direction; S4 widened to market sources for the residual. Force check stays off (its window check would read
    the GST force faded). Card concentration returns with a stored top-5 issuer share.

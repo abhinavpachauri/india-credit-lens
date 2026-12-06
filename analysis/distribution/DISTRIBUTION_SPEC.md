@@ -18,6 +18,8 @@
 > over the system model, never synthesised; bank "why" is tiered S4a sourcing (official / reputed
 > reports / named-press allowlist), WebFetch-verified, cost paid once and cached. Design agreed;
 > Part 1 (prose + diagram) then Part 2 (S4a sourcing) — builds ahead.
+> **§19 (2026-12-06):** LinkedIn moves to one weekly insight post (`/li-post`), user-started and
+> user-approved like X §18; the LinkedIn slots below retire once §19 is built.
 > Run it: `python3 analysis/distribution/generate_slot.py --slot 7th` (or `--all` to rehearse
 > a whole month). Every slot self-gates; see `validate_distribution.py`.
 > Related: `NEWSLETTER_CONTEXT.md` (long-form channel) · `analysis/legacy/replydesk/` (X, retired — see §9)
@@ -108,6 +110,8 @@ inherits the §5.1 rule that the design session invents nothing and derives noth
 | 14th | Newsletter (deep read) + LinkedIn | C6 + C7 | C4 |
 | 21st | LinkedIn | C10 (AI PM) | C9 |
 | 28th | LinkedIn | C8 | C9 |
+
+**LinkedIn rows retire with §19** (weekly insight post); the newsletter rows stay, paused.
 
 **X / Twitter** is not on the calendar and is **out of scope for this layer** — it is reactive by
 design and needs its own treatment, which it does not yet have (§9).
@@ -1314,3 +1318,122 @@ followers above 1 → continue and widen; otherwise rethink before adding volume
 - **Searches use approved queries only** (§18.4).
 - **Three scheduled posts a week** (Mon, Wed, Fri, 09:00) plus a release-day quote-post.
 - Inbox layout of §18.2 approved (user, 2026-12-06).
+
+---
+
+## 19. LinkedIn revamp: the weekly insight post (v0.2, 2026-12-06; pool built, rest ahead)
+
+> Replaces the LinkedIn rows of the §4 calendar (five monthly slots) and makes the §17 bank-card set
+> an occasional pick, not a fixed monthly one. Builds the tests agreed on 2026-11-23
+> (`ENGAGEMENT_LEARNINGS.md`) and DECISIONS "LinkedIn is insight mode". Same rule as X (§18):
+> **the user starts every run and approves every step; Claude does the work in between.** One
+> difference: LinkedIn is the user's own voice, so **the user rewrites the draft** (DECISIONS: the
+> user writes the words).
+
+### 19.1 Why the slots failed
+
+The slot generator renders the month's data into five posts on fixed dates, so each post is shaped
+like a report: 225–330 words, 15–25 figures, "August's RBI data, part 2". Impressions fell from
+~2k to ~250 as posts took that shape, while the best posts each led with one surprising number in
+60–180 words. Nothing in the slot design can produce that post, so the slots retire for LinkedIn
+(the newsletter slots stay, paused with Substack).
+
+### 19.2 One run
+
+```
+/li-post  (the user starts it, once a week)
+  ├─ 1. Pool    the strongest findings this month, ranked by surprise (§19.3);
+  │             one already used on X in the last 30 days is marked, not hidden
+  ├─ 2. Pick    the user chooses one; on alternate weeks a "building it" post
+  │             (its numbers from ai_pm_register.json, never from memory)
+  ├─ 3. Draft   under 150 words · the fact first · one dashboard image ·
+  │             a closing question answerable in a line · no link in the body
+  ├─ 4. Check   the shared number check (§19.4) + the employer guard
+  ├─ ⏸ 5. The user rewrites → re-check → the user's "schedule"
+  ├─ 6. Schedule  Claude schedules it in LinkedIn's composer (Schedule, never Post);
+  │             the link goes in the first comment, alternating with/without as the test
+  └─ 7. Log     post URL, cited rows, kind (insight | building), link (comment | none)
+
+/li-engage  (the user starts it: post day + 1 h, and whenever they like)
+  ├─ reads the comments on the latest post → drafts one reply per comment
+  └─ ⏸ the user approves each → Claude posts it → logged
+
+Weekly reading (inside /li-post): the previous post's 7-day analytics
+  → one line in ENGAGEMENT_LEARNINGS (impressions, reactions, comments vs baseline)
+```
+
+### 19.3 The pool: one for both channels
+
+X posts (§16) and LinkedIn draw from **one ranked pool**, so a third channel adds a renderer, not a
+second way of finding stories (§1). Today X stories are picked by hand from the table sidecars; the
+pool makes §16.1's rule a file: one row of one Layer-1 table against its market, scored by the
+`is_news.py` factors plus gap to market, built after each release's gate. Each entry carries its
+cited rows, its traps (base effect, share step via `signals/dominance.py`, restated basis, merger
+break) and the channels that have used it. A finding a trap undercuts is listed with the trap,
+never ranked first.
+
+**Built 2026-12-06** (`analysis/distribution/stories.py`, gate stage 5.9f in all four pipelines,
+`stories.json`, tests `analysis/tests/test_stories.py`). As built:
+- **Population:** every cut of the four sidecars, its parts and its total, and every per-bank file
+  under `_banks`; left out with counts: remainders, small-base banks, rows with no current growth,
+  and the per-bank books (`_books`: a bank's sector needs that sector's all-bank row as its market).
+- **Score** on the row's growth series: record, flip, magnitude (2 each, from `is_news.py`), and two
+  added by the measurement below: **real_twist** (real growth under half of nominal, or of the other
+  sign; 2) and **tilt** (share of the new ≥ 1.5× or ≤ 1/1.5 the share of the table, for a row
+  holding ≥ 10%; 2); gap to market (1) and a gap over 4× the table's typical (1 more). Floor 2.
+- **Traps:** base, share_step, one_bank (from the same metric's per-bank file, the dominance
+  thresholds), history_gap, and **whipsaw** (a reading that undoes an outsized move the reading
+  before: Sep → Oct 2026 card online value went −12.5% → +22.6% as the festive month moved).
+- **Ranked within each pipeline** by score × (1 + the row's % of its book / 10); channels mix
+  pipelines. No table cap: a cap of 2 per table dropped 8 of the editor's picks.
+- **Used** is marked when the pool is read (`stories.py show`), from the `story` id a batch post
+  records, so the stored file depends on the sidecars alone and `stories.py check` can guard it.
+- **Measured** (`measure_stories.py`): the pool replayed one reading back (September 2026) against
+  the 30 X posts the editor picked from September data. **26 of 30 are in the pool; 14 in their
+  pipeline's top 20.** Before real_twist, tilt and far_gap, and with the cap, 14 of 30. The 4 misses
+  are kinds the score does not read: two measures compared (swipes vs value at shops), a long decline
+  (debit cards), a line's weight inside its table (power in infrastructure), NBFC retail's share of
+  NBFC growth. Agreement with one editor on one month, not a catch rate. Pool on Oct 2026 data: 526
+  stories (SIBC 48, NBFC 5, payments 298, bank-wise 136).
+- **Known gap:** seven SIBC sub-tables show no total growth (PLAN, "sub-cut totals"), so their rows
+  have no gap to market.
+
+### 19.4 Guards (each measured before it is trusted, per DECISIONS)
+
+- **One number check for every channel.** `replies.check` (§18.4) is generalised to a channel
+  profile: the number rules are shared (verbatim from a cited row or its table's total; every cited
+  row quoted; a real-credit number brings its deflator's change; SEBI lint); length and caps are
+  per channel. LinkedIn: ≤ 150 words, ≤ 4 numbers, ≤ 3 hashtags, no link in the body, no company
+  @-tag. Re-measured by `measure_reply_check.py` on the LinkedIn profile before the first post.
+- **Employer guard.** No comment on the user's employer: a draft naming the employer's roster id
+  (set by the user in an untracked local file, never committed) fails. Other banks are named only as
+  RBI publishes them; views are marked as the user's own.
+- **A "building it" post quotes the register.** Every number in it is a logged measurement in
+  `ai_pm_register.json`; the check reads the register as that post's pool.
+- **Nothing posts without the user's yes**, given in chat after reading the final text. The yes
+  covers that one post or that one comment reply.
+- **The analytics capture is loud:** a page that fails to read is not "0 impressions".
+
+### 19.5 Measure
+
+Each week, from the post's analytics (Chrome), into `ENGAGEMENT_LEARNINGS.md`: impressions,
+reactions, comments, link visits, and whether the link was in a comment. **Test after 4 weeks:**
+median impressions above 500 and at least 2 comments per post (baseline ~250 and 0–1) → continue;
+otherwise rethink the format before adding frequency. The link-in-comment test reads after 4 posts
+(2 with, 2 without).
+
+### 19.6 Build order
+
+1. ✅ The shared pool (§19.3), with X's `/x-posts` switched to read it (2026-12-06).
+2. The channel-profile check (§19.4) and its measurement.
+3. `li/post_log.json`, the analytics capture, and skills `/li-post` and `/li-engage`.
+4. Retire the LinkedIn slots in `generate_slot.py` (§4), keeping the newsletter slots.
+
+### 19.7 Decided (user, 2026-12-06)
+
+- **Weekly, Tuesday 08:30 IST**, alternating insight and "building it".
+- **Claude schedules** in LinkedIn's composer after the user's yes, as on X.
+- **No commenting on other people's posts yet.** The profile is the user's own and the employer's
+  social media policy is unchecked; replies to comments on the user's own posts only. *Revisit:*
+  once the policy is checked.
+- **The 4-week test** of §19.5.

@@ -19,9 +19,15 @@ only Schedule.
 
 - **Read `analysis/distribution/ENGAGEMENT_LEARNINGS.md` first.** It records what has reached people
   and what this cycle is testing. After 7 days, add the cycle's readings there.
-- Themes come from stored dashboard cells (`web/public/data/*_table.json`): every number is a cell
-  as displayed (`display` or `series_display`). Check the 30-day no-repeat against the slugs
-  already in `analysis/distribution/output/x/*/`.
+- **Stories come from the pool** (DISTRIBUTION_SPEC §19.3), shared with LinkedIn:
+  `python3 analysis/distribution/stories.py show -n 20 --pipeline {sibc|nbfc|atm_pos|rbi_bankwise}`.
+  Mix pipelines (payments ~4 in 7, credit ~3). Each story lists its cells, its market and its traps;
+  a trapped story is quoted only with the trap handled. A story marked "used" was posted in the last
+  30 days. A post the pool does not hold (a comparison across tables, a long decline) is allowed:
+  say so in the plan, so the misses are counted.
+- Every number is a cell as displayed (`display` or `series_display`) in
+  `web/public/data/*_table.json`. Each batch post records the story id it uses as `"story"`
+  (the pool's `id`), which is how the 30-day no-repeat finds it.
 - Draft each post with a source row per number, its traps (base effect, share break,
   `signals/dominance.py`, restated basis), and the card's ASCII. Untested causes are questions.
   A real-credit number names its deflator and its change.

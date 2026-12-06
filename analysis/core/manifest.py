@@ -55,6 +55,7 @@ CORE_MAP = {
     "stamp_table":              ("signals/stamp_table.py", ["--pipeline", "$ID"], "ROOT"),
     "cut_table":                ("guards/validate_cut_table.py", ["--pipeline", "$ID"], "ROOT"),
     "x_topics":                 ("distribution/x/topics.py", ["propose"], "ROOT"),
+    "story_pool":               ("distribution/stories.py", ["build"], "ROOT"),
     "card_cuts":                ("guards/validate_card_cuts.py", ["--pipeline", "$ID", "--strict"], "ROOT"),
     "card_prose":               ("guards/validate_card_prose.py", ["--pipeline", "$ID", "--strict"], "ROOT"),
     "architecture_discover":    ("architecture/discover.py", ["--quiet"], "ROOT"),
