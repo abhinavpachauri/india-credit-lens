@@ -915,7 +915,17 @@
         "analysis/tests/ (unit suite)",
         "analysis/check_signal_freshness.py (Check 2f — deterministic recompute-and-diff, an eval in all but name)"
       ],
-      "measurements": [],
+      "measurements": [
+        {
+          "id": "t1-2026-12-08-rbi-bsr1-exact-sums-injection",
+          "metric": "rbi_bsr1 state checks (STATEWISE_SPEC §6): exact sums E1–E6 + roster presence, injection over every stored value",
+          "value": "151,994 values, 39,922 equations. Known-good control: 0 unrecorded failures (16 RBI inconsistencies recorded with exact Δ: Table 2.3 small-borrower account counts, groups exceed all-SCBs by 1–17, Jun 2017/Sep 2017/Jun 2021). Delete any one value: 151,991/151,991 caught. Shift any one value +1%: 151,977/151,991 (14 missed: values so small that 1% is under the 1e-6 crore tolerance). Probing found a silent reader loss: DBIE's workbook declares one column fewer than it writes, so a read-only openpyxl read dropped Mar 2014's Amount in Table 3.6 and the whole Dec 2025 quarter in Table 3.9 without an error.",
+          "date": "2026-12-08",
+          "how_measured": "validate_bsr1.py --measure: for each stored value, mutate in place (×1.01, then delete), re-evaluate the equations that hold it with the gate's own delta(), restore; enumeration, no sampling",
+          "source": "analysis/pipelines/rbi_bsr1/validate_bsr1.py; analysis/tests/test_bsr1.py",
+          "lane": "pm"
+        }
+      ],
       "observations": [],
       "open_questions": [],
       "published_as": null

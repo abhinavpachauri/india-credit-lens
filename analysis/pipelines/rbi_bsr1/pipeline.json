@@ -1,0 +1,73 @@
+{
+  "id": "rbi_bsr1",
+  "name": "RBI: Quarterly BSR-1, outstanding credit of SCBs by state (DBIE)",
+  "order": 0,
+  "kind": "reference",
+  "note_why": "Each state's bank credit, from RBI's quarterly BSR-1 (user, 2026-12-08; analysis/STATEWISE_SPEC.md). Declared reference until its signals exist: a primary pipeline must already store signals and have a model (test_manifest), and this one has neither yet. It becomes primary, surfaced inside the SIBC page, when they do (spec §7, user-approved).",
+  "paths": {
+    "data_dir": "analysis/rbi_bsr1",
+    "releases": "analysis/rbi_bsr1/releases",
+    "consolidated_csv": "analysis/rbi_bsr1/rbi_bsr1_consolidated.csv",
+    "tables": "analysis/pipelines/rbi_bsr1/tables.json",
+    "roster": "analysis/ontology/states.json",
+    "timeline": "analysis/rbi_bsr1/timeline.json"
+  },
+  "note_consolidated_csv": "Local only (git-ignored), like rbi_bankwise: the committed record is the saved quarters, and this table is rebuilt from them by the first gate stage.",
+  "calendar": {
+    "lag_ceiling_days": 120,
+    "not_published": ["2014-06-30", "2014-09-30"],
+    "history_required": {"t3_6": true, "t2_3": true, "t3_9_industry": false},
+    "note": "Sep 2026 was on DBIE by 8 Dec 2026 (≤ 69 days); 120 days until two clean cycles are measured. RBI publishes no Jun or Sep 2014 quarter (Table 3.6, read 2026-12-08). Table 3.9's history is required once its backfill (Mar 2014 → Sep 2025) is saved; the first quarter of each table is declared in tables.json."
+  },
+  "currency_stage": "calendar",
+  "modules": {
+    "fetch": "pipelines/rbi_bsr1/fetch.py",
+    "reader": "pipelines/rbi_bsr1/reader.py",
+    "consolidate": "pipelines/rbi_bsr1/consolidate.py",
+    "calendar": "pipelines/rbi_bsr1/validate_calendar.py",
+    "validate": "pipelines/rbi_bsr1/validate_bsr1.py"
+  },
+  "gate": [
+    {
+      "id": "consolidate",
+      "label": "0.7 saved quarters → local table",
+      "pipeline": "consolidate",
+      "note": "Wrote",
+      "derived": [
+        "analysis/rbi_bsr1/timeline.json"
+      ]
+    },
+    {
+      "id": "consolidate_check",
+      "label": "0.8 local table equals a rebuild",
+      "pipeline": "consolidate",
+      "args": [
+        "--check"
+      ],
+      "note": "fresh"
+    },
+    {
+      "id": "tests",
+      "label": "T.  unit tests (pytest)",
+      "builtin": "pytest"
+    },
+    {
+      "id": "calendar",
+      "label": "1b. newest quarter due + history count",
+      "pipeline": "calendar",
+      "note": "current"
+    },
+    {
+      "id": "integrity",
+      "label": "1c. states, sums of parts, tables agree",
+      "pipeline": "validate",
+      "note": "checks"
+    },
+    {
+      "id": "reconcile",
+      "label": "5.  architecture reconcile",
+      "core": "reconcile",
+      "note": "drift"
+    }
+  ]
+}

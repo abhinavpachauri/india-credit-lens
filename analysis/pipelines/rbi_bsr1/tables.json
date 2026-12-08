@@ -1,0 +1,77 @@
+{
+  "about": "The three BSR-1 tables this pipeline reads, as declared from the exports of 2026-12-08 (STATEWISE_SPEC.md §2, §5). The reader refuses any export whose title, unit, row labels, measures or sector names differ from these: a new line or a renamed one is a decision, never a guess. `parent` makes the additivity checks: a line's parts sum to it, and the heads (no parent below total) sum to total.",
+  "tables": {
+    "t3_6": {
+      "title": "TABLE NO. 3.6",
+      "unit": "crore",
+      "first_quarter": "2014-03-31",
+      "measures": {"No. of Accounts": "accounts", "Credit Limit": "limit", "Amount": "amount"},
+      "skip_labels": ["of which:"],
+      "lines": [
+        {"label": "I. AGRICULTURE", "id": "agriculture", "parent": "total"},
+        {"label": "1. Direct Finance", "id": "agriculture.direct", "parent": "agriculture"},
+        {"label": "2. Indirect Finance", "id": "agriculture.indirect", "parent": "agriculture"},
+        {"label": "II. INDUSTRY", "id": "industry", "parent": "total"},
+        {"label": "1. Mining & Quarrying", "id": "industry.mining", "parent": "industry"},
+        {"label": "2. Manufacturing & Processing", "id": "industry.manufacturing", "parent": "industry"},
+        {"label": "3. Electricity, Gas & Water", "id": "industry.electricity", "parent": "industry"},
+        {"label": "4. Construction", "id": "industry.construction", "parent": "industry"},
+        {"label": "III. TRANSPORT OPERATORS", "id": "transport", "parent": "total"},
+        {"label": "IV. PROFESSIONAL AND OTHER SERVICES", "id": "professional", "parent": "total"},
+        {"label": "V. PERSONAL LOANS", "id": "personal", "parent": "total"},
+        {"label": "1. Housing", "id": "personal.housing", "parent": "personal"},
+        {"label": "2. Consumer Durables", "id": "personal.durables", "parent": "personal"},
+        {"label": "3. Vehicles", "id": "personal.vehicles", "parent": "personal"},
+        {"label": "4. Education", "id": "personal.education", "parent": "personal"},
+        {"label": "5. Personal Credit Cards", "id": "personal.cards", "parent": "personal"},
+        {"label": "6. Other Personal Loans", "id": "personal.other", "parent": "personal"},
+        {"label": "VI. TRADE", "id": "trade", "parent": "total"},
+        {"label": "1. Wholesale Trade", "id": "trade.wholesale", "parent": "trade"},
+        {"label": "2. Retail Trade", "id": "trade.retail", "parent": "trade"},
+        {"label": "VII. FINANCE", "id": "finance", "parent": "total"},
+        {"label": "VIII. ALL OTHERS", "id": "others", "parent": "total"},
+        {"label": "TOTAL CREDIT", "id": "total", "parent": null}
+      ]
+    },
+    "t2_3": {
+      "title": "TABLE NO. 2.3",
+      "unit": "crore",
+      "first_quarter": "2017-06-30",
+      "blocks": {"TOTAL CREDIT": "total", "CREDIT TO SMALL BORROWERS": "small"},
+      "measures": {"No. of Accounts": "accounts", "Amount Outstanding": "amount"},
+      "groups": {
+        "PUBLIC SECTOR BANKS": "psb",
+        "PRIVATE SECTOR BANKS": "pvt",
+        "FOREIGN BANKS": "foreign",
+        "SMALL FINANCE BANKS": "sfb",
+        "ALL SCHEDULED COMMERCIAL BANKS": "all"
+      }
+    },
+    "t3_9_industry": {
+      "title": "TABLE NO. 3.9",
+      "unit": "thousand",
+      "major_sector": "II. INDUSTRY",
+      "first_quarter": "2014-03-31",
+      "sub_sectors": {
+        "1. Mining & Quarrying": "mining",
+        "2. Food Manufacturing & Processing": "food",
+        "3. Beverage & Tobacco": "beverages",
+        "4. Textiles": "textiles",
+        "5. Paper, Paper Products & Printing": "paper",
+        "6. Woods and Wood Products": "wood",
+        "7. Leather & Leather Products": "leather",
+        "8. Gems and Jewellery": "gems",
+        "9. Rubber & Plastic Products": "rubber_plastic",
+        "10. Chemicals & Chemical Products": "chemicals",
+        "11. Petroleum, Coal Products & Nuclear Fuels": "petroleum",
+        "12. Manufacture of Cement & Cement Products": "cement",
+        "13. Basic Metals & Metal Products": "metals",
+        "14. Engineering": "engineering",
+        "15. Vehicles,Vehicle Parts & Transport Equipments": "vehicles",
+        "16. Other Industries": "other_industries",
+        "17. Electricity, Gas & Water": "electricity",
+        "18. Construction": "construction"
+      }
+    }
+  }
+}

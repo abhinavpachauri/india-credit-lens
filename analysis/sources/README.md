@@ -202,7 +202,7 @@ source order, and which tables to carry.
 - **DBIE is not a SIBC history source** (user, 2026-10-10). The New Format table (Jan 2019–Jun 2026)
   matches SIBC except September (~1%); the Old Format covers a different bank set. SIBC history
   comes from release files the user provides.
-- WALR is not on DBIE; it is only in release #1. Quarterly BSR-1 is not a DBIE time series; it is
-  release #7.
+- WALR is not on DBIE; it is only in release #1. Quarterly BSR-1 is release #7, and DBIE also serves it as
+  Excel reports (Tables 2.3, 3.6, 3.9; 2014 →): onboarded 2026-12-08 as `rbi_bsr1` (`analysis/STATEWISE_SPEC.md`).
 - The two rbi.org.in releases (#1, #7) list PDF attachments; whether an Excel file comes with
   them is checked on the first download.
