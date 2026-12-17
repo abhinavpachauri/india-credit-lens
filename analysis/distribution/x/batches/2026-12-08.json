@@ -1,0 +1,1116 @@
+{
+  "batch": "2026-12-08",
+  "plan": "analysis/distribution/output/x/2026-12-08/PLAN.md",
+  "note": "8 Dec 2026 - 4 Jan 2027, one post a day at 10:00 IST (user, 2026-12-08). Data month Oct 2026 (SIBC, NBFC, payments) and Jun 2026 quarter (bank-wise). Posts from 29 Dec quote October; refresh after the November releases.",
+  "out_dir": "analysis/distribution/output/x/2026-12-08",
+  "post_time": "10:00",
+  "posts": [
+    {
+      "date": "2026-12-08",
+      "slug": "debit-cards-online-turn",
+      "story": "atm_pos | dc-ecom-txn-vol-category | TOTAL",
+      "text": "Debit cards were used online 2.90 crore times in Oct 2026, up 8.6% on the year. In September the count was down 3.2%.\n\nPrivate banks' cards made 87.8% of the new transactions.\n\nA festive bump, or a real turn for debit online?\n\n#DebitCards #Payments\nindiacreditlens.com",
+      "image": {
+        "kicker": "Payments · Debit cards online (count) · Oct 2026",
+        "title": "Debit cards online: 2.90 crore uses, +8.6%",
+        "source": "Source: RBI, ATM, POS and card statistics · transactions, year on year",
+        "tables": [
+          {
+            "path": "/payments",
+            "clicks": [
+              "Debit Card",
+              "eCommerce Transactions",
+              "volume"
+            ],
+            "cols": [
+              "PART",
+              "SIZE",
+              "% OF",
+              "GROWTH",
+              "NEW"
+            ],
+            "rows": [
+              "Private Sector Banks",
+              "Public Sector Banks"
+            ],
+            "highlight": "Private Sector Banks"
+          }
+        ]
+      },
+      "notes": [
+        {
+          "sidecar": "atm_pos_table.json",
+          "cut": "dc-ecom-txn-vol-category",
+          "entity": null,
+          "column": "growth",
+          "index": -2
+        }
+      ]
+    },
+    {
+      "date": "2026-12-09",
+      "slug": "petrochemicals-credit-brakes",
+      "story": "sibc | sibc-chemicals-sub | Petro Chemicals",
+      "text": "Bank credit to petrochemical companies grew 7.8% in the year to Oct 2026. A month earlier: 28.9%.\n\nA 21.16 pp drop in one month, on a ₹39,239 Cr book.\n\nOne large loan repaid early, or firms moving to other funding?\n\n#BankCredit #Petrochemicals\nindiacreditlens.com",
+      "image": {
+        "kicker": "Bank credit · Petrochemicals · Oct 2026",
+        "title": "Petrochemicals credit: 7.8%, from 28.9%",
+        "source": "Source: RBI, sectoral deployment of bank credit · year on year",
+        "tables": [
+          {
+            "path": "/",
+            "clicks": [
+              "Industry by Type",
+              "▸ Chemicals and Chemical Products"
+            ],
+            "cols": [
+              "PART",
+              "SIZE",
+              "GROWTH",
+              "PACE"
+            ],
+            "rows": [
+              "Petro Chemicals",
+              "Fertiliser"
+            ],
+            "highlight": "Petro Chemicals",
+            "table_index": 1
+          }
+        ]
+      },
+      "notes": [
+        {
+          "sidecar": "sibc_table.json",
+          "cut": "sibc-chemicals-sub",
+          "entity": "Petro Chemicals",
+          "column": "growth",
+          "index": -2
+        }
+      ]
+    },
+    {
+      "date": "2026-12-10",
+      "slug": "bank-credit-record-pace",
+      "story": "sibc | sibc-main | TOTAL",
+      "text": "Non-food bank credit grew 19.3% in the year to Oct 2026, to ₹230.59L Cr. The fastest pace in our data.\n\nNet of prices (deflator +4.2%), 14.3%. Real GDP: 8.0% over four quarters.\n\nWhat is all that credit funding?\n\n#BankCredit #India\nindiacreditlens.com",
+      "image": {
+        "kicker": "Bank credit · Main sectors · Oct 2026",
+        "title": "Non-food credit: 19.3%, the fastest in our data",
+        "source": "Source: RBI, sectoral deployment of bank credit · year on year",
+        "tables": [
+          {
+            "path": "/",
+            "clicks": [
+              "Main Sectors"
+            ],
+            "cols": [
+              "PART",
+              "SIZE",
+              "GROWTH",
+              "REAL CREDIT",
+              "OUTPUT 12M"
+            ],
+            "rows": [],
+            "highlight": "",
+            "width": 380
+          }
+        ]
+      },
+      "notes": [
+        {
+          "sidecar": "sibc_table.json",
+          "cut": "sibc-main",
+          "entity": null,
+          "column": "real_credit",
+          "field": "note"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-11",
+      "slug": "psb-credit-pace",
+      "story": "rbi_bankwise | bw-gross-category | Public Sector Banks",
+      "text": "Public sector banks grew credit 17.1% in the year to June 2026, the fastest in our data and a touch above all banks' 17.0%.\n\nThey hold 54.0% of bank credit and made 54.3% of the new lending.\n\nPSBs are holding their ground. What changed?\n\n#PSB #Banking\nindiacreditlens.com",
+      "image": {
+        "kicker": "Each bank's credit · All credit · Jun 2026 quarter",
+        "title": "Public sector banks: 17.1%, the fastest in our data",
+        "source": "Source: RBI, bank-wise sectoral advances (DBIE) · year on year",
+        "tables": [
+          {
+            "path": "/",
+            "clicks": [
+              "Banks"
+            ],
+            "cols": [
+              "PART",
+              "SIZE",
+              "% OF",
+              "GROWTH",
+              "NEW"
+            ],
+            "rows": [
+              "Public Sector Banks",
+              "Private Sector Banks"
+            ],
+            "highlight": "Public Sector Banks"
+          }
+        ]
+      },
+      "notes": []
+    },
+    {
+      "date": "2026-12-12",
+      "slug": "mse-credit-cooling",
+      "story": "sibc | sibc-psl | Micro and Small Enterprises",
+      "text": "Bank credit to micro and small enterprises: ₹32.79L Cr in Oct 2026, up 25.4% in a year.\n\nA month earlier the pace was 29.3%.\n\nStill fast, now cooling. Is the push to lend to small firms running out of room?\n\n#MSME #BankCredit\nindiacreditlens.com",
+      "image": {
+        "kicker": "Bank credit · Priority sector · Oct 2026",
+        "title": "Small enterprises: 25.4%, from 29.3%",
+        "source": "Source: RBI, sectoral deployment of bank credit · year on year",
+        "tables": [
+          {
+            "path": "/",
+            "clicks": [
+              "Priority Sector"
+            ],
+            "cols": [
+              "PART",
+              "SIZE",
+              "GROWTH"
+            ],
+            "rows": [
+              "Micro and Small Enterprises"
+            ],
+            "highlight": "Micro and Small Enterprises",
+            "total": false
+          }
+        ]
+      },
+      "notes": [
+        {
+          "sidecar": "sibc_table.json",
+          "cut": "sibc-psl",
+          "entity": "Micro and Small Enterprises",
+          "column": "growth",
+          "index": -2
+        }
+      ]
+    },
+    {
+      "date": "2026-12-13",
+      "slug": "credit-cards-record",
+      "story": "atm_pos | cc-category | TOTAL",
+      "text": "India had 12.67 crore credit cards in Oct 2026, the most ever, up 11.0% on the year.\n\nPrivate banks issued 63.5% of the new cards. Public sector banks grew faster: 12.3% against 9.9%.\n\n#CreditCards #Banking\nindiacreditlens.com",
+      "image": {
+        "kicker": "Payments · Credit cards in force · Oct 2026",
+        "title": "Credit cards: 12.67 crore, the most ever",
+        "source": "Source: RBI, ATM, POS and card statistics · year on year",
+        "tables": [
+          {
+            "path": "/payments",
+            "clicks": [
+              "Credit Card"
+            ],
+            "cols": [
+              "PART",
+              "SIZE",
+              "% OF",
+              "GROWTH",
+              "NEW"
+            ],
+            "rows": [
+              "Private Sector Banks",
+              "Public Sector Banks"
+            ],
+            "highlight": "Private Sector Banks"
+          }
+        ]
+      },
+      "notes": []
+    },
+    {
+      "date": "2026-12-14",
+      "slug": "fertiliser-credit-record",
+      "story": "sibc | sibc-chemicals-sub | Fertiliser",
+      "text": "Bank credit to fertiliser makers: up 68.7% in the year to Oct 2026, now ₹53,526 Cr. Fastest in our data.\n\nNet of fertiliser prices (WPI +11.6%), still 51.2%.\n\nAre companies borrowing to bridge late subsidy payments?\n\n#Fertiliser #BankCredit\nindiacreditlens.com",
+      "image": {
+        "kicker": "Bank credit · Fertiliser · Oct 2026",
+        "title": "Fertiliser credit: 68.7%, the fastest in our data",
+        "source": "Source: RBI, sectoral deployment of bank credit · year on year",
+        "tables": [
+          {
+            "path": "/",
+            "clicks": [
+              "Industry by Type",
+              "▸ Chemicals and Chemical Products"
+            ],
+            "cols": [
+              "PART",
+              "SIZE",
+              "GROWTH",
+              "REAL CREDIT"
+            ],
+            "rows": [
+              "Fertiliser",
+              "Petro Chemicals"
+            ],
+            "highlight": "Fertiliser",
+            "table_index": 1
+          }
+        ]
+      },
+      "notes": [
+        {
+          "sidecar": "sibc_table.json",
+          "cut": "sibc-chemicals-sub",
+          "entity": "Fertiliser",
+          "column": "real_credit",
+          "field": "note"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-15",
+      "slug": "debit-cards-flat",
+      "story": "atm_pos | dc-category | TOTAL",
+      "text": "India had 104.10 crore debit cards in Oct 2026. Up just 1.3% in a year, the slowest growth in our data.\n\nIs UPI making a new card less needed?\n\n#DebitCards #UPI\nindiacreditlens.com",
+      "image": {
+        "kicker": "Payments · Debit cards in force · Oct 2026",
+        "title": "Debit cards: 104.10 crore, +1.3%",
+        "source": "Source: RBI, ATM, POS and card statistics · year on year",
+        "tables": [
+          {
+            "path": "/payments",
+            "clicks": [
+              "Debit Card"
+            ],
+            "cols": [
+              "PART",
+              "SIZE",
+              "GROWTH"
+            ],
+            "rows": [
+              "Public Sector Banks",
+              "Private Sector Banks"
+            ],
+            "highlight": ""
+          }
+        ]
+      },
+      "notes": []
+    },
+    {
+      "date": "2026-12-16",
+      "slug": "indusind-services-credit",
+      "story": "rbi_bankwise | rbi_bankwise_banks/major-sectoral.services-gross-advances@dom-banks.json | indusind-bank",
+      "text": "IndusInd Bank's credit to services fell 35.1% in the year to June 2026, to ₹1.00L Cr. All banks grew services credit 18.2%.\n\nServices were 30.5% of its book, down from 43.6% a quarter earlier.\n\nLoans repaid, sold, or reclassified?\n\n#IndusInd #BankCredit\nindiacreditlens.com",
+      "image": {
+        "kicker": "Each bank's credit · Services · Jun 2026 quarter",
+        "title": "IndusInd Bank: services credit −35.1%",
+        "source": "Source: RBI, bank-wise sectoral advances (DBIE) · year on year",
+        "tables": [
+          {
+            "path": "/",
+            "clicks": [
+              "Banks",
+              {
+                "text": "Services",
+                "nth": 1
+              },
+              "bank (89)"
+            ],
+            "cols": [
+              "PART",
+              "SIZE",
+              "% OF BANK",
+              "GROWTH"
+            ],
+            "rows": [
+              "IndusInd Bank"
+            ],
+            "highlight": "IndusInd Bank"
+          }
+        ]
+      },
+      "notes": [
+        {
+          "sidecar": "rbi_bankwise_banks/major-sectoral.services-gross-advances@dom-banks.json",
+          "cut": null,
+          "entity": "indusind-bank",
+          "column": "of_book",
+          "index": -2
+        }
+      ]
+    },
+    {
+      "date": "2026-12-17",
+      "slug": "nbfc-industry-lag",
+      "story": "nbfc | nbfc-main | Industry",
+      "text": "Industry is 36.3% of NBFC lending. In the year to Oct 2026 it grew 7.5%, half the pace of NBFC credit overall (15.6%).\n\nWhere is industry borrowing instead: banks, bonds or abroad?\n\n#NBFC #Credit\nindiacreditlens.com",
+      "image": {
+        "kicker": "NBFC credit · Main sectors · Oct 2026",
+        "title": "NBFC credit to industry: 7.5%",
+        "source": "Source: RBI, NBFC sectoral credit · year on year",
+        "tables": [
+          {
+            "path": "/nbfc",
+            "clicks": [
+              "Main sectors"
+            ],
+            "cols": [
+              "PART",
+              "% OF",
+              "GROWTH"
+            ],
+            "rows": [
+              "Industry",
+              "Services"
+            ],
+            "highlight": "Industry"
+          }
+        ]
+      },
+      "notes": []
+    },
+    {
+      "date": "2026-12-18",
+      "slug": "card-spend-online-festive",
+      "story": "atm_pos | cc-ecom-txn-val-category | TOTAL",
+      "text": "Credit card spend online: ₹1.54L Cr in Oct 2026, up 22.6% on the year. In September it was down 12.5%.\n\nPrivate banks' cards: up 24.2%.\n\nIs this festive sales landing a month apart in 2025 and 2026, not a trend? November will tell.\n\n#CreditCards\nindiacreditlens.com",
+      "image": {
+        "kicker": "Payments · Credit card spend online · Oct 2026",
+        "title": "Card spend online: ₹1.54L Cr, +22.6%",
+        "source": "Source: RBI, ATM, POS and card statistics · year on year",
+        "tables": [
+          {
+            "path": "/payments",
+            "clicks": [
+              "Credit Card",
+              "eCommerce Transactions",
+              "value"
+            ],
+            "cols": [
+              "PART",
+              "SIZE",
+              "GROWTH"
+            ],
+            "rows": [
+              "Private Sector Banks"
+            ],
+            "highlight": "Private Sector Banks"
+          }
+        ]
+      },
+      "notes": [
+        {
+          "sidecar": "atm_pos_table.json",
+          "cut": "cc-ecom-txn-val-category",
+          "entity": null,
+          "column": "growth",
+          "index": -2
+        }
+      ]
+    },
+    {
+      "date": "2026-12-19",
+      "slug": "edible-oil-credit",
+      "story": "sibc | sibc-food-processing-sub | Edible Oils and Vanaspati",
+      "text": "Bank credit to edible oil makers grew 46.2% in the year to Oct 2026, to ₹31,026 Cr.\n\nOil prices rose 15.7% (WPI). Net of that, 26.4%: more than just dearer stock.\n\nBigger imports to finance, or more capacity?\n\n#EdibleOil #BankCredit\nindiacreditlens.com",
+      "image": {
+        "kicker": "Bank credit · Edible oils · Oct 2026",
+        "title": "Edible oil credit: 46.2%, 26.4% net of prices",
+        "source": "Source: RBI, sectoral deployment of bank credit · year on year",
+        "tables": [
+          {
+            "path": "/",
+            "clicks": [
+              "Industry by Type",
+              "▸ Food Processing"
+            ],
+            "cols": [
+              "PART",
+              "SIZE",
+              "GROWTH",
+              "REAL CREDIT"
+            ],
+            "rows": [
+              "Edible Oils and Vanaspati",
+              "Sugar"
+            ],
+            "highlight": "Edible Oils and Vanaspati",
+            "table_index": 1
+          }
+        ]
+      },
+      "notes": [
+        {
+          "sidecar": "sibc_table.json",
+          "cut": "sibc-food-processing-sub",
+          "entity": "Edible Oils and Vanaspati",
+          "column": "real_credit",
+          "field": "note"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-20",
+      "slug": "bank-industry-loans-pace",
+      "story": "rbi_bankwise | bw-industry-category | TOTAL",
+      "text": "Banks' loans to industry grew 15.9% in the year to June 2026, to ₹47.69L Cr. A quarter earlier: 12.3%. The fastest in our data.\n\nIs the private capex cycle finally showing up in bank books?\n\n#BankCredit #Industry\nindiacreditlens.com",
+      "image": {
+        "kicker": "Each bank's credit · Industry · Jun 2026 quarter",
+        "title": "Banks' industry loans: 15.9%, the fastest in our data",
+        "source": "Source: RBI, bank-wise sectoral advances (DBIE) · year on year",
+        "tables": [
+          {
+            "path": "/",
+            "clicks": [
+              "Banks",
+              "Industry"
+            ],
+            "cols": [
+              "PART",
+              "SIZE",
+              "GROWTH",
+              "PACE"
+            ],
+            "rows": [
+              "Public Sector Banks",
+              "Private Sector Banks"
+            ],
+            "highlight": ""
+          }
+        ]
+      },
+      "notes": [
+        {
+          "sidecar": "rbi_bankwise_table.json",
+          "cut": "bw-industry-category",
+          "entity": null,
+          "column": "growth",
+          "index": -2
+        }
+      ]
+    },
+    {
+      "date": "2026-12-21",
+      "slug": "hfcs-bank-credit-slows",
+      "story": "sibc | sibc-nbfc-sub | Housing Finance Companies (HFCs)",
+      "text": "Bank credit to housing finance companies grew 13.4% in the year to Oct 2026, from 19.7% in September.\n\nHFCs hold 16.6% of bank credit to NBFCs, but took only 7.9% of the new.\n\nAre HFCs borrowing less, or borrowing elsewhere?\n\n#HousingFinance #BankCredit\nindiacreditlens.com",
+      "image": {
+        "kicker": "Bank credit · NBFCs · Oct 2026",
+        "title": "Bank credit to HFCs: 13.4%, from 19.7%",
+        "source": "Source: RBI, sectoral deployment of bank credit · year on year",
+        "tables": [
+          {
+            "path": "/",
+            "clicks": [
+              "Services",
+              "▸ Non-Banking Financial Companies (NBFCs)"
+            ],
+            "cols": [
+              "PART",
+              "% OF",
+              "GROWTH",
+              "NEW"
+            ],
+            "rows": [
+              "Housing Finance Companies (HFCs)"
+            ],
+            "highlight": "Housing Finance Companies (HFCs)",
+            "table_index": 1,
+            "width": 340,
+            "name_width": 200
+          }
+        ]
+      },
+      "notes": [
+        {
+          "sidecar": "sibc_table.json",
+          "cut": "sibc-nbfc-sub",
+          "entity": "Housing Finance Companies (HFCs)",
+          "column": "growth",
+          "index": -2
+        }
+      ]
+    },
+    {
+      "date": "2026-12-22",
+      "slug": "medium-firms-credit",
+      "story": "sibc | sibc-ind-size | Medium",
+      "text": "Bank credit to medium-sized firms grew 30.1% in the year to Oct 2026. Industry as a whole: 18.1%.\n\nMedium firms hold 10.4% of industry credit but took 15.7% of the new.\n\nThe mid-market is where banks are leaning in. Why there?\n\n#MSME #BankCredit\nindiacreditlens.com",
+      "image": {
+        "kicker": "Bank credit · Industry by size · Oct 2026",
+        "title": "Medium firms: 30.1%, industry 18.1%",
+        "source": "Source: RBI, sectoral deployment of bank credit · year on year",
+        "tables": [
+          {
+            "path": "/",
+            "clicks": [
+              "Industry by Size"
+            ],
+            "cols": [
+              "PART",
+              "% OF INDUSTRY",
+              "GROWTH",
+              "NEW"
+            ],
+            "rows": [
+              "Large",
+              "Micro and Small",
+              "Medium"
+            ],
+            "highlight": "Medium"
+          }
+        ]
+      },
+      "notes": []
+    },
+    {
+      "date": "2026-12-23",
+      "slug": "gold-loans-slowing",
+      "story": "sibc | sibc-pl | Loans against gold jewellery",
+      "text": "Gold loans are still racing, a little slower.\n\nBanks: up 73.0% in the year to Oct 2026 (82.6% in September), now ₹5.85L Cr.\nNBFCs: up 59.5% (66.1%).\n\nIs this the turn, or a pause?\n\n#GoldLoans #Credit\nindiacreditlens.com",
+      "image": {
+        "kicker": "Gold loans · Banks and NBFCs · Oct 2026",
+        "title": "Gold loans: 73.0% at banks, 59.5% at NBFCs",
+        "source": "Source: RBI, sectoral credit of banks and NBFCs · year on year",
+        "tables": [
+          {
+            "path": "/",
+            "clicks": [
+              "Personal Loans"
+            ],
+            "cols": [
+              "PART",
+              "SIZE",
+              "GROWTH"
+            ],
+            "rows": [
+              "Loans against gold jewellery"
+            ],
+            "highlight": "Loans against gold jewellery",
+            "caption": "Banks",
+            "width": 360,
+            "total": false
+          },
+          {
+            "path": "/nbfc",
+            "clicks": [
+              "Retail"
+            ],
+            "cols": [
+              "PART",
+              "SIZE",
+              "GROWTH"
+            ],
+            "rows": [
+              "Loans against gold jewellery"
+            ],
+            "highlight": "Loans against gold jewellery",
+            "caption": "NBFCs",
+            "width": 360,
+            "total": false
+          }
+        ]
+      },
+      "notes": [
+        {
+          "sidecar": "sibc_table.json",
+          "cut": "sibc-pl",
+          "entity": "Loans against gold jewellery",
+          "column": "growth",
+          "index": -2
+        },
+        {
+          "sidecar": "nbfc_table.json",
+          "cut": "nbfc-retail",
+          "entity": "Loans against gold jewellery",
+          "column": "growth",
+          "index": -2
+        }
+      ]
+    },
+    {
+      "date": "2026-12-24",
+      "slug": "central-bank-services",
+      "story": "rbi_bankwise | rbi_bankwise_banks/major-sectoral.services-gross-advances@dom-banks.json | central-bank-of-india",
+      "text": "Central Bank of India grew credit to services 52.9% in the year to June 2026, to ₹1.03L Cr. All banks: 18.2%.\n\nA quarter earlier its pace was 9.1%.\n\nWhich services did it lend to: NBFCs, trade, or real estate?\n\n#CentralBankOfIndia #Banking\nindiacreditlens.com",
+      "image": {
+        "kicker": "Each bank's credit · Services · Jun 2026 quarter",
+        "title": "Central Bank of India: services credit +52.9%",
+        "source": "Source: RBI, bank-wise sectoral advances (DBIE) · year on year",
+        "tables": [
+          {
+            "path": "/",
+            "clicks": [
+              "Banks",
+              {
+                "text": "Services",
+                "nth": 1
+              },
+              "bank (89)"
+            ],
+            "cols": [
+              "PART",
+              "SIZE",
+              "GROWTH"
+            ],
+            "rows": [
+              "Central Bank of India"
+            ],
+            "highlight": "Central Bank of India"
+          }
+        ]
+      },
+      "notes": [
+        {
+          "sidecar": "rbi_bankwise_banks/major-sectoral.services-gross-advances@dom-banks.json",
+          "cut": null,
+          "entity": "central-bank-of-india",
+          "column": "growth",
+          "index": -2
+        }
+      ]
+    },
+    {
+      "date": "2026-12-25",
+      "slug": "debit-cards-at-shops",
+      "story": "atm_pos | dc-pos-txn-vol-category | TOTAL",
+      "text": "India has 104.10 crore debit cards, 1.3% more than a year ago.\n\nBut debit card swipes at shops fell 8.3% in the year to Oct 2026, to 7.60 crore. September: down 9.0%.\n\nMore cards, fewer swipes. Is UPI QR taking the counter?\n\n#DebitCards #UPI\nindiacreditlens.com",
+      "image": {
+        "kicker": "Payments · Debit cards · Oct 2026",
+        "title": "More debit cards, fewer swipes at shops",
+        "source": "Source: RBI, ATM, POS and card statistics · year on year",
+        "tables": [
+          {
+            "path": "/payments",
+            "clicks": [
+              "Debit Card"
+            ],
+            "cols": [
+              "PART",
+              "SIZE",
+              "GROWTH"
+            ],
+            "rows": [],
+            "highlight": "",
+            "caption": "Debit cards in force",
+            "width": 360
+          },
+          {
+            "path": "/payments",
+            "clicks": [
+              "Debit Card",
+              "POS Transactions",
+              "volume"
+            ],
+            "cols": [
+              "PART",
+              "SIZE",
+              "GROWTH"
+            ],
+            "rows": [],
+            "highlight": "",
+            "caption": "Swipes at shops",
+            "width": 360
+          }
+        ]
+      },
+      "notes": [
+        {
+          "sidecar": "atm_pos_table.json",
+          "cut": "dc-pos-txn-vol-category",
+          "entity": null,
+          "column": "growth",
+          "index": -2
+        }
+      ]
+    },
+    {
+      "date": "2026-12-26",
+      "slug": "home-loans-real",
+      "story": "sibc | sibc-pl | Housing (Including Priority Sector Housing)",
+      "text": "Bank home loans grew 10.1% in the year to Oct 2026, to ₹35.10L Cr, down from 11.5% a month earlier.\n\nNet of consumer prices (CPI +6.1%), just 3.8%.\n\nWith rates now rising, does this slow further?\n\n#HomeLoans #BankCredit\nindiacreditlens.com",
+      "image": {
+        "kicker": "Bank credit · Home loans · Oct 2026",
+        "title": "Home loans: 10.1%, 3.8% net of prices",
+        "source": "Source: RBI, sectoral deployment of bank credit · year on year",
+        "tables": [
+          {
+            "path": "/",
+            "clicks": [
+              "Personal Loans"
+            ],
+            "cols": [
+              "PART",
+              "SIZE",
+              "GROWTH",
+              "REAL CREDIT"
+            ],
+            "rows": [
+              "Housing (Including Priority Sector Housing)"
+            ],
+            "highlight": "Housing (Including Priority Sector Housing)",
+            "name_width": 280,
+            "total": false
+          }
+        ]
+      },
+      "notes": [
+        {
+          "sidecar": "sibc_table.json",
+          "cut": "sibc-pl",
+          "entity": "Housing (Including Priority Sector Housing)",
+          "column": "real_credit",
+          "field": "note"
+        },
+        {
+          "sidecar": "sibc_table.json",
+          "cut": "sibc-pl",
+          "entity": "Housing (Including Priority Sector Housing)",
+          "column": "growth",
+          "index": -2
+        }
+      ]
+    },
+    {
+      "date": "2026-12-27",
+      "slug": "infra-credit-lags",
+      "story": "sibc | sibc-industry-type | Infrastructure",
+      "text": "Infrastructure is the biggest slice of bank credit to industry: 31.3%. In the year to Oct 2026 it grew 11.3%; industry grew 18.1%.\n\nIt took only 20.7% of the new.\n\nIs infra moving to bonds and NBFCs?\n\n#Infrastructure #BankCredit\nindiacreditlens.com",
+      "image": {
+        "kicker": "Bank credit · Industry by type · Oct 2026",
+        "title": "Infrastructure credit: 11.3%, industry 18.1%",
+        "source": "Source: RBI, sectoral deployment of bank credit · year on year",
+        "tables": [
+          {
+            "path": "/",
+            "clicks": [
+              "Industry by Type"
+            ],
+            "cols": [
+              "PART",
+              "% OF INDUSTRY",
+              "GROWTH",
+              "NEW"
+            ],
+            "rows": [
+              "Infrastructure"
+            ],
+            "highlight": "Infrastructure"
+          }
+        ]
+      },
+      "notes": []
+    },
+    {
+      "date": "2026-12-28",
+      "slug": "personal-loans-cooling",
+      "story": "sibc | sibc-main | Personal Loans",
+      "text": "Personal loans grew 15.1% in the year to Oct 2026, down from 17.3% a month earlier. Non-food credit: 19.3%.\n\nRetail was the engine for years. Now industry and services are pulling ahead.\n\nA pause, or a turn?\n\n#PersonalLoans #BankCredit\nindiacreditlens.com",
+      "image": {
+        "kicker": "Bank credit · Main sectors · Oct 2026",
+        "title": "Personal loans: 15.1%, from 17.3%",
+        "source": "Source: RBI, sectoral deployment of bank credit · year on year",
+        "tables": [
+          {
+            "path": "/",
+            "clicks": [
+              "Main Sectors"
+            ],
+            "cols": [
+              "PART",
+              "SIZE",
+              "GROWTH"
+            ],
+            "rows": [
+              "Personal Loans",
+              "Services",
+              "Industry (Micro and Small, Medium and Large)"
+            ],
+            "highlight": "Personal Loans",
+            "width": 400,
+            "name_width": 200
+          }
+        ]
+      },
+      "notes": [
+        {
+          "sidecar": "sibc_table.json",
+          "cut": "sibc-main",
+          "entity": "Personal Loans",
+          "column": "growth",
+          "index": -2
+        }
+      ]
+    },
+    {
+      "date": "2026-12-29",
+      "slug": "nbfc-transport-operators",
+      "story": "nbfc | nbfc-services | Transport Operators",
+      "text": "NBFC credit to transport operators: ₹1.85L Cr in Oct 2026, up 13.1% in a year (12.3% a month earlier).\n\nIt is 21.9% of NBFC credit to services, which grew 19.8%.\n\nFleets are borrowing more, but slower than the rest of services. Why?\n\n#NBFC #Transport\nindiacreditlens.com",
+      "image": {
+        "kicker": "NBFC credit · Services · Oct 2026",
+        "title": "NBFC credit to transport operators: 13.1%",
+        "source": "Source: RBI, NBFC sectoral credit · year on year",
+        "tables": [
+          {
+            "path": "/nbfc",
+            "clicks": [
+              "Services"
+            ],
+            "cols": [
+              "PART",
+              "SIZE",
+              "GROWTH"
+            ],
+            "rows": [
+              "Transport Operators"
+            ],
+            "highlight": "Transport Operators",
+            "width": 340
+          }
+        ]
+      },
+      "notes": [
+        {
+          "sidecar": "nbfc_table.json",
+          "cut": "nbfc-services",
+          "entity": "Transport Operators",
+          "column": "growth",
+          "index": -2
+        },
+        {
+          "sidecar": "nbfc_table.json",
+          "cut": "nbfc-services",
+          "entity": "Transport Operators",
+          "column": "of_cut",
+          "field": "display"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-30",
+      "slug": "nbfc-home-loans",
+      "story": "nbfc | nbfc-retail | Housing Loans",
+      "text": "Home loans in the year to Oct 2026:\n\nNBFCs: up 12.0%\nBanks: up 10.1%\n\nBoth are slower than the rest of retail credit. With rates rising, who slows more from here?\n\n#HomeLoans #NBFC\nindiacreditlens.com",
+      "image": {
+        "kicker": "Home loans · NBFCs and banks · Oct 2026",
+        "title": "Home loans: NBFCs 12.0%, banks 10.1%",
+        "source": "Source: RBI, sectoral credit of NBFCs and banks · year on year",
+        "tables": [
+          {
+            "path": "/nbfc",
+            "clicks": [
+              "Retail"
+            ],
+            "cols": [
+              "PART",
+              "GROWTH"
+            ],
+            "rows": [
+              "Housing Loans"
+            ],
+            "highlight": "Housing Loans",
+            "caption": "NBFCs",
+            "width": 320
+          },
+          {
+            "path": "/",
+            "clicks": [
+              "Personal Loans"
+            ],
+            "cols": [
+              "PART",
+              "GROWTH"
+            ],
+            "rows": [
+              "Housing (Including Priority Sector Housing)"
+            ],
+            "highlight": "Housing (Including Priority Sector Housing)",
+            "caption": "Banks",
+            "width": 320
+          }
+        ]
+      },
+      "notes": []
+    },
+    {
+      "date": "2026-12-31",
+      "slug": "nbfc-services-speeding",
+      "story": "nbfc | nbfc-main | Services",
+      "text": "NBFC credit to services: ₹8.47L Cr in Oct 2026, up 19.8% in a year, from 17.3% a month earlier.\n\nNBFC credit overall grew 15.6%.\n\nServices is where NBFCs are speeding up. Which parts: transport, trade, or real estate?\n\n#NBFC #Credit\nindiacreditlens.com",
+      "image": {
+        "kicker": "NBFC credit · Main sectors · Oct 2026",
+        "title": "NBFC credit to services: 19.8%",
+        "source": "Source: RBI, NBFC sectoral credit · year on year",
+        "tables": [
+          {
+            "path": "/nbfc",
+            "clicks": [
+              "Main sectors"
+            ],
+            "cols": [
+              "PART",
+              "SIZE",
+              "GROWTH"
+            ],
+            "rows": [
+              "Services",
+              "Industry"
+            ],
+            "highlight": "Services"
+          }
+        ]
+      },
+      "notes": [
+        {
+          "sidecar": "nbfc_table.json",
+          "cut": "nbfc-main",
+          "entity": "Services",
+          "column": "growth",
+          "index": -2
+        }
+      ]
+    },
+    {
+      "date": "2027-01-01",
+      "slug": "jk-bank-services",
+      "story": "rbi_bankwise | rbi_bankwise_banks/major-sectoral.services-gross-advances@dom-banks.json | jammu-kashmir-bank",
+      "text": "J&K Bank grew credit to services 46.1% in the year to June 2026, to ₹48,296 Cr, the fastest in our data. All banks: 18.2%.\n\nServices are now 37.0% of its book.\n\nA regional bank diversifying, or one big borrower?\n\n#JKBank #Banking\nindiacreditlens.com",
+      "image": {
+        "kicker": "Each bank's credit · Services · Jun 2026 quarter",
+        "title": "J&K Bank: services credit +46.1%",
+        "source": "Source: RBI, bank-wise sectoral advances (DBIE) · year on year",
+        "tables": [
+          {
+            "path": "/",
+            "clicks": [
+              "Banks",
+              {
+                "text": "Services",
+                "nth": 1
+              },
+              "bank (89)"
+            ],
+            "cols": [
+              "PART",
+              "SIZE",
+              "% OF BANK",
+              "GROWTH"
+            ],
+            "rows": [
+              "Jammu & Kashmir Bank"
+            ],
+            "highlight": "Jammu & Kashmir Bank"
+          }
+        ]
+      },
+      "notes": []
+    },
+    {
+      "date": "2027-01-02",
+      "slug": "bnp-industry",
+      "story": "rbi_bankwise | rbi_bankwise_banks/major-sectoral.industry-gross-advances@dom-banks.json | bnp-paribas",
+      "text": "BNP Paribas grew its India industry loans 55.1% in the year to June 2026, to ₹17,580 Cr. All banks: 15.9%.\n\nIndustry is 69.4% of its book here.\n\nWhich big corporates are borrowing more from foreign banks?\n\n#ForeignBanks #Banking\nindiacreditlens.com",
+      "image": {
+        "kicker": "Each bank's credit · Industry · Jun 2026 quarter",
+        "title": "BNP Paribas: industry credit +55.1%",
+        "source": "Source: RBI, bank-wise sectoral advances (DBIE) · year on year",
+        "tables": [
+          {
+            "path": "/",
+            "clicks": [
+              "Banks",
+              "Industry",
+              "bank (89)"
+            ],
+            "cols": [
+              "PART",
+              "SIZE",
+              "% OF BANK",
+              "GROWTH"
+            ],
+            "rows": [
+              "BNP Paribas"
+            ],
+            "highlight": "BNP Paribas"
+          }
+        ]
+      },
+      "notes": []
+    },
+    {
+      "date": "2027-01-03",
+      "slug": "nbfc-vehicle-loans",
+      "story": "nbfc | nbfc-retail | Vehicle Loans",
+      "text": "NBFC vehicle loans: ₹6.59L Cr in Oct 2026, up 15.3% in a year, from 16.1% a month earlier.\n\nNBFC retail credit as a whole grew 21.2%.\n\nWill the vehicle GST cut lift this, or have festive sales already done it?\n\n#AutoLoans #NBFC\nindiacreditlens.com",
+      "image": {
+        "kicker": "NBFC credit · Retail · Oct 2026",
+        "title": "NBFC vehicle loans: 15.3%, from 16.1%",
+        "source": "Source: RBI, NBFC sectoral credit · year on year",
+        "tables": [
+          {
+            "path": "/nbfc",
+            "clicks": [
+              "Retail"
+            ],
+            "cols": [
+              "PART",
+              "SIZE",
+              "GROWTH"
+            ],
+            "rows": [
+              "Vehicle Loans"
+            ],
+            "highlight": "Vehicle Loans"
+          }
+        ]
+      },
+      "notes": [
+        {
+          "sidecar": "nbfc_table.json",
+          "cut": "nbfc-retail",
+          "entity": "Vehicle Loans",
+          "column": "growth",
+          "index": -2
+        }
+      ]
+    },
+    {
+      "date": "2027-01-04",
+      "slug": "psb-services-punjab-sind",
+      "story": "rbi_bankwise | rbi_bankwise_banks/major-sectoral.services-gross-advances@dom-banks.json | punjab-and-sind-bank",
+      "text": "Punjab & Sind Bank grew credit to services 38.0% in the year to June 2026, the fastest in our data. All banks: 18.2%.\n\nServices are 38.5% of its book, above the 29.8% for all banks.\n\nWhat is a small PSB finding in services?\n\n#PSB #Banking\nindiacreditlens.com",
+      "image": {
+        "kicker": "Each bank's credit · Services · Jun 2026 quarter",
+        "title": "Punjab & Sind Bank: services credit +38.0%",
+        "source": "Source: RBI, bank-wise sectoral advances (DBIE) · year on year",
+        "tables": [
+          {
+            "path": "/",
+            "clicks": [
+              "Banks",
+              {
+                "text": "Services",
+                "nth": 1
+              },
+              "bank (89)"
+            ],
+            "cols": [
+              "PART",
+              "% OF BANK",
+              "GROWTH"
+            ],
+            "rows": [
+              "Punjab and Sind Bank"
+            ],
+            "highlight": "Punjab and Sind Bank"
+          }
+        ]
+      },
+      "notes": []
+    }
+  ]
+}

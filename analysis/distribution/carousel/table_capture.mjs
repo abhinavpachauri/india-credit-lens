@@ -34,11 +34,17 @@ export async function captureTable(page, spec, file, base) {
   const { send, evaluate } = page;
   await send("Page.navigate", { url: base + spec.path });
   await page.sleep(5000);
-  for (const label of spec.clicks) {
+  // A click is a label, or {text, nth} when the same label appears more than once on the page
+  // (the Banks view's "Services" table chip comes after the side rail's "Services" item: nth 1).
+  for (const click of spec.clicks) {
+    const label = typeof click === "string" ? click : click.text;
+    const nth = typeof click === "string" ? 0 : (click.nth ?? 0);
     await evaluate(`(async () => {
       for (let i = 0; i < 40; i++) {
         const want = ${JSON.stringify(label)};
-        let t = [...document.querySelectorAll('*')].find(e => e.childElementCount < 3 && e.textContent.trim() === want);
+        const outer = [...document.querySelectorAll('*')].filter(e => e.childElementCount < 3 && e.textContent.trim() === want)
+          .filter((e, _, all) => !all.some(o => o !== e && o.contains(e)));
+        let t = outer[${nth}];
         // The innermost match: a row's cell and its expand button read the same, and only the button expands.
         for (let inner = t; inner; inner = [...inner.children].find(c => c.textContent.trim() === want)) t = inner;
         if (t) { t.click(); await new Promise(r => setTimeout(r, 1800)); return; }
