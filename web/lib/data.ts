@@ -2,6 +2,8 @@
 // Parses RBI SIBC consolidated CSV and exposes typed helpers
 
 import Papa from "papaparse";
+import { signedPct } from "./chart_series";
+import type { ReportSection } from "./types";
 
 export interface CreditRow {
   report_date:             string;
@@ -227,4 +229,17 @@ export function formatDate(dateStr: string): string {
   if (!dateStr) return "";
   const d = new Date(dateStr);
   return d.toLocaleDateString("en-IN", { month: "short", year: "numeric" });
+}
+
+// ── Chart views ───────────────────────────────────────────────────────────────
+/**
+ * What a SIBC trend chart draws in each view, and how its values read. The chart itself is
+ * shared (components/charts); this is the only SIBC-specific part: which series, which units.
+ */
+export function sibcTrendView(
+  section: Pick<ReportSection, "absoluteData" | "growthData" | "fyData">,
+  mode: "absolute" | "yoy" | "fy",
+): { points: ChartPoint[]; axis: (v: number) => string; tip: (v: number) => string } {
+  if (mode === "absolute") return { points: section.absoluteData, axis: (v) => formatCr(v, 1), tip: (v) => formatCr(v) };
+  return { points: mode === "fy" ? section.fyData : section.growthData, axis: signedPct, tip: signedPct };
 }

@@ -1,11 +1,11 @@
 "use client";
 
 import { useState, useMemo } from "react";
-import { buildSectionData } from "@/lib/atm_pos_data";
+import { atmTrendView, buildSectionData, formatAtmValue } from "@/lib/atm_pos_data";
 import type { SectionDef, AtmPosSeries, FilterState, VolVal } from "@/lib/atm_pos_data";
 import SectionCard          from "@/components/SectionCard";
-import AtmPosTrendChart     from "@/components/AtmPosTrendChart";
-import AtmPosDistributionChart from "@/components/AtmPosDistributionChart";
+import TimeSeriesChart      from "@/components/charts/TimeSeriesChart";
+import ShareChart           from "@/components/charts/ShareChart";
 
 interface AtmPosSectionCardProps {
   def:          SectionDef;
@@ -58,6 +58,7 @@ export default function AtmPosSectionCard({
     () => buildSectionData(series, activeMetric, filter),
     [series, activeMetric, filter],
   );
+  const view = atmTrendView({ absoluteData, momData, yoyData }, trendMode, activeUnit);
 
   return (
     <SectionCard accentColor={accentColor} bare>
@@ -87,25 +88,11 @@ export default function AtmPosSectionCard({
 
       {/* Chart */}
       {tab === "trend" ? (
-        <AtmPosTrendChart
-          absoluteData={absoluteData}
-          momData={momData}
-          yoyData={yoyData}
-          seriesNames={seriesNames}
-          unit={activeUnit}
-          hiddenSeries={hiddenSeries}
-          chartId={def.id}
-          chartMode={trendMode}
-        />
+        <TimeSeriesChart points={view.points} seriesNames={seriesNames} axisFormat={view.axis}
+          hidden={hiddenSeries} />
       ) : (
-        <AtmPosDistributionChart
-          absoluteData={absoluteData}
-          seriesNames={seriesNames}
-          unit={activeUnit}
-          hiddenSeries={hiddenSeries}
-          chartId={def.id}
-          chartMode={distMode}
-        />
+        <ShareChart points={absoluteData} seriesNames={seriesNames} mode={distMode}
+          format={(v) => formatAtmValue(v, activeUnit)} hidden={hiddenSeries} />
       )}
     </SectionCard>
   );

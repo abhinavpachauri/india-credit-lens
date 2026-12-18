@@ -11,12 +11,13 @@ import { hasDeepReading } from "@/lib/opportunities";
 import DeepReading from "./DeepReading";
 import { SEC_COLORS } from "@/lib/theme";
 import SectionCard from "@/components/SectionCard";
-import TrendChart from "@/components/TrendChart";
-import DistributionChart from "@/components/DistributionChart";
+import TimeSeriesChart from "@/components/charts/TimeSeriesChart";
+import ShareChart from "@/components/charts/ShareChart";
 import ReadModeShell, { type CutRef } from "./ReadModeShell";
 import type { CutTables, BankIndex } from "@/lib/table";
 import { EYEBROW, type RMModel, type RMCard, type RMDimension } from "./parts";
 import { FS } from "@/lib/tokens";
+import { formatCr, sibcTrendView } from "@/lib/data";
 
 /** The last non-null value of one series in a ChartPoint[]. */
 /** Which Layer 1 cut each credit dimension owns (§17, one table per dimension after §20).
@@ -193,6 +194,7 @@ export default function SibcReadMode(
     // On a sub-cut the card names its own children, not the parent the generator had to
     // fall back to while no chart could draw them (§15.4).
     const effect = sub ? { ...(ann?.effect ?? {}), highlight: undefined } : (ann?.effect ?? null);
+    const view = sibcTrendView(chart, trendMode);
 
     return (
       <>
@@ -208,21 +210,20 @@ export default function SibcReadMode(
         <SectionCard accentColor={dim.color} bare>
           {/*
             Keyed by the chart's own id: a sub-cut is a different set of series, and
-            TrendChart seeds its hidden-series state once via useState, so without a
+            the chart seeds its hidden-series state once via useState, so without a
             remount the sub-cut inherits whichever toggles the parent chart was left
             in — which is how its "Total" line came back after being defaulted off.
             Same id within a section, so switching cards still keeps the reader's own
             legend toggles.
           */}
           {isDist ? (
-            <DistributionChart key={chart.id} absoluteData={chart.absoluteData}
+            <ShareChart key={chart.id} points={chart.absoluteData} mode="pct" format={(v) => formatCr(v)}
               seriesNames={chart.distributionSeriesNames ?? chart.seriesNames}
-              pctLabel={chart.pctLabel} mode="pct" highlightConfig={effect} preferredMode={pm} />
+              valueLabel="Outstanding" legend="chips" emphasis={effect} />
           ) : (
-            <TrendChart key={chart.id} absoluteData={chart.absoluteData} growthData={chart.growthData}
-              fyData={chart.fyData} seriesNames={chart.seriesNames} pctLabel={chart.pctLabel}
-              mode={trendMode} initialHidden={chart.defaultHiddenSeries}
-              highlightConfig={effect} preferredMode={pm} />
+            <TimeSeriesChart key={chart.id} points={view.points} seriesNames={chart.seriesNames}
+              axisFormat={view.axis} tipFormat={view.tip} legend="chips"
+              initialHidden={chart.defaultHiddenSeries} emphasis={effect} />
           )}
         </SectionCard>
         {sub && <ParentContext section={section} sub={sub} color={dim.color} />}

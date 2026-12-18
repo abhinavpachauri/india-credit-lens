@@ -1,5 +1,7 @@
 "use client";
 
+import { signedPct } from "./chart_series";
+
 // ── Types ──────────────────────────────────────────────────────────────────────
 
 // Compact precomputed chart series (compute-once, ship-compact). Replaces the
@@ -438,4 +440,18 @@ export function getTopNBanks(s: AtmPosSeries, metric: string | string[], n: numb
     .sort((a, b) => b.v - a.v)
     .slice(0, n)
     .map((x) => x.name);
+}
+
+// ── Chart views ───────────────────────────────────────────────────────────────
+/**
+ * What a payments trend chart draws in each view, and how its values read. The chart itself
+ * is shared (components/charts); this is the only payments-specific part.
+ */
+export function atmTrendView(
+  data: Pick<SectionData, "absoluteData" | "momData" | "yoyData">,
+  mode: "absolute" | "mom" | "yoy",
+  unit: string,
+): { points: ChartPoint[]; axis: (v: number) => string } {
+  if (mode === "absolute") return { points: data.absoluteData, axis: (v) => formatAtmValue(v, unit) };
+  return { points: mode === "yoy" ? data.yoyData : data.momData, axis: signedPct };
 }

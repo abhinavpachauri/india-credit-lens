@@ -6,10 +6,11 @@
 import { useCallback, useState } from "react";
 import { SEC_COLORS }           from "@/lib/theme";
 import SectionCard              from "./SectionCard";
-import TrendChart               from "./TrendChart";
-import DistributionChart        from "./DistributionChart";
+import TimeSeriesChart          from "./charts/TimeSeriesChart";
+import ShareChart               from "./charts/ShareChart";
 import IndustryFilter           from "./IndustryFilter";
 import type { ReportSection }   from "@/lib/types";
+import { formatCr, sibcTrendView } from "@/lib/data";
 import { R } from "@/lib/tokens";
 
 type TabId      = "trend" | "distribution";
@@ -52,25 +53,19 @@ export default function SibcExploreSection({ section }: Props) {
   const accentColor = SEC_COLORS[section.accentIndex];
 
   function renderChart(visible?: string[]) {
-    return tab === "distribution" ? (
-      <DistributionChart
-        absoluteData={section.absoluteData}
-        seriesNames={section.distributionSeriesNames ?? section.seriesNames}
-        pctLabel={section.pctLabel}
-        mode={distMode}
-        visibleSeries={visible}
-      />
-    ) : (
-      <TrendChart
-        absoluteData={section.absoluteData}
-        growthData={section.growthData}
-        fyData={section.fyData}
-        seriesNames={section.seriesNames}
-        pctLabel={section.pctLabel}
-        mode={trendMode}
-        visibleSeries={visible}
-        initialHidden={section.defaultHiddenSeries}
-      />
+    const only = (names: string[]) => (visible ? names.filter((n) => visible.includes(n)) : names);
+    if (tab === "distribution") {
+      return (
+        <ShareChart points={section.absoluteData} mode={distMode} format={(v) => formatCr(v)}
+          seriesNames={only(section.distributionSeriesNames ?? section.seriesNames)}
+          valueLabel="Outstanding" legend="chips" />
+      );
+    }
+    const view = sibcTrendView(section, trendMode);
+    return (
+      <TimeSeriesChart points={view.points} seriesNames={only(section.seriesNames)}
+        axisFormat={view.axis} tipFormat={view.tip} legend="chips"
+        initialHidden={section.defaultHiddenSeries} />
     );
   }
 

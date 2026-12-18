@@ -6,7 +6,7 @@
 
 import { useMemo } from "react";
 import {
-  buildSectionData, buildPairData, buildShareData, metricLabel,
+  atmTrendView, buildSectionData, buildPairData, buildShareData, formatAtmValue, metricLabel,
   SECTION_DEFS, GROUP_LABELS, GROUP_ICONS, GROUP_ACCENT, CATEGORY_SHORT_TO_FULL,
   type AtmPosSeries, type FilterState, type SectionDef,
 } from "@/lib/atm_pos_data";
@@ -16,8 +16,8 @@ import type { StateMap } from "@/lib/state";
 import { hasDeepReading } from "@/lib/opportunities";
 import DeepReading from "./DeepReading";
 import SectionCard from "@/components/SectionCard";
-import AtmPosTrendChart from "@/components/AtmPosTrendChart";
-import AtmPosDistributionChart from "@/components/AtmPosDistributionChart";
+import TimeSeriesChart from "@/components/charts/TimeSeriesChart";
+import ShareChart from "@/components/charts/ShareChart";
 import ReadModeShell, { type CutRef } from "./ReadModeShell";
 import type { CutTables, BankIndex } from "@/lib/table";
 import { EYEBROW, type RMModel, type RMCard, type RMDimension } from "./parts";
@@ -163,6 +163,7 @@ export default function AtmReadMode(
         ? `📊 Share · % of ${GROUP_LABELS[dim.id] ?? dim.title} volume`
         : `📈 Trend · ${mode === "yoy" ? "YoY %" : mode === "mom" ? "MoM %" : "Absolute"} · both sides`;
       const sideNames = data.seriesNames;
+      const cutView = atmTrendView(data, mode, isShare ? "pct" : (def.unit ?? def.volUnit ?? "count"));
       return (
         <>
           <div className="mb-3 flex flex-wrap items-baseline gap-x-3 gap-y-1"
@@ -173,10 +174,8 @@ export default function AtmReadMode(
             </span>
           </div>
           <SectionCard accentColor={dim.color} bare>
-            <AtmPosTrendChart key={`${card.id}:cut`} absoluteData={data.absoluteData}
-              momData={data.momData} yoyData={data.yoyData} seriesNames={data.seriesNames}
-              unit={isShare ? "pct" : (def.unit ?? def.volUnit ?? "count")}
-              hiddenSeries={new Set()} chartId={`${card.id}:cut`} chartMode={mode} />
+            <TimeSeriesChart key={`${card.id}:cut`} points={cutView.points} seriesNames={data.seriesNames}
+              axisFormat={cutView.axis} legend="key" />
           </SectionCard>
           <div className="mt-2" style={{ fontSize: FS.note, color: "var(--font-muted)" }}>
             {isShare
@@ -204,6 +203,7 @@ export default function AtmReadMode(
     // is hidden there; a trend keeps it when the card names it.
     const hidden = new Set(data.seriesNames.filter((n) =>
       (isDist && n === "Total") || (highlighted.size > 0 && !highlighted.has(n))));
+    const view = atmTrendView(data, chartMode, unit);
     const label = isDist ? "📊 Distribution · % share"
       : `📈 Trend · ${chartMode === "yoy" ? "YoY %" : chartMode === "mom" ? "MoM %" : "Absolute"}`;
     return (
@@ -211,11 +211,11 @@ export default function AtmReadMode(
         <div className="mb-3" style={{ fontSize: FS.note, fontWeight: 600, color: "var(--font-muted)" }}>{label}</div>
         <SectionCard accentColor={dim.color} bare>
           {isDist ? (
-            <AtmPosDistributionChart absoluteData={data.absoluteData} seriesNames={data.seriesNames}
-              unit={unit} hiddenSeries={hidden} chartId={card.id} chartMode="pct" />
+            <ShareChart points={data.absoluteData} seriesNames={data.seriesNames} mode="pct"
+              format={(v) => formatAtmValue(v, unit)} hidden={hidden} legend="key" />
           ) : (
-            <AtmPosTrendChart absoluteData={data.absoluteData} momData={data.momData} yoyData={data.yoyData}
-              seriesNames={data.seriesNames} unit={unit} hiddenSeries={hidden} chartId={card.id} chartMode={chartMode} />
+            <TimeSeriesChart points={view.points} seriesNames={data.seriesNames} axisFormat={view.axis}
+              hidden={hidden} legend="key" />
           )}
         </SectionCard>
       </>

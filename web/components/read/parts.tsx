@@ -10,7 +10,8 @@ import {
   COL_HINT, GROUP_HINT,
   type ColKey, type SortKey, type SortDir,
 } from "@/lib/table";
-import { LineChart, Line, XAxis, YAxis, CartesianGrid, Tooltip, ResponsiveContainer, ReferenceLine } from "recharts";
+import TimeSeriesChart from "@/components/charts/TimeSeriesChart";
+import { monthLabelTs, type SeriesPoint } from "@/lib/chart_series";
 import ChartLegend from "@/components/ChartLegend";
 import SectionCard from "@/components/SectionCard";
 import { pickColor } from "@/lib/theme";
@@ -422,7 +423,9 @@ export function CellPanel({ table, cell, color, title, flowLabel, crumb, onPick,
     [who]: Object.fromEntries(own.map((pt) => [pt.label, pt.display])),
   };
   const data = own.map((pt, i) => {
-    const point: Record<string, string | number | null> = { label: pt.label, [who]: pt.value };
+    // The label is the period ("Oct 21"); its time lets the axis space months truly, so a hole
+    // in the history (NBFC jumps Oct 24 → Mar 25) reads as a break, not a steep line.
+    const point: SeriesPoint = { date: pt.label, _ts: monthLabelTs(pt.label) ?? undefined, [who]: pt.value };
     for (const name of compare) {
       const sib = siblings.find((p) => nameOf(p) === name);
       const s = sib ? cellSeries(table, sib, cell.col) : [];
@@ -497,33 +500,10 @@ export function CellPanel({ table, cell, color, title, flowLabel, crumb, onPick,
             {allChips ? "fewer to compare" : `+${siblings.length - chips.length} more to compare`}
           </button>
         )}
-        <div style={{ height: 280 }}>
-          <ResponsiveContainer width="100%" height="100%">
-            <LineChart data={data} margin={{ top: 4, right: 16, left: 0, bottom: 4 }}>
-              <CartesianGrid strokeDasharray="3 3" stroke="var(--grid)" />
-              <XAxis dataKey="label" tick={{ fontSize: FS.label, fill: "var(--font-muted)" }}
-                     tickLine={false} interval="preserveStartEnd" />
-              <YAxis tick={{ fontSize: FS.label, fill: "var(--font-muted)" }} tickLine={false}
-                     axisLine={false} width={56} />
-              <Tooltip contentStyle={{ background: "var(--bg-card)", border: "1px solid var(--border-card)",
-                                       borderRadius: R.sm, fontSize: FS.note }}
-                       formatter={(_v, name, item) =>
-                         shownAs[String(name)]?.[String(item?.payload?.label)] ?? "—"} />
-              {markers.filter((m) => m.kind === "merger").map((m) => (
-                <ReferenceLine key={m.text} x={m.at} stroke="var(--font-muted)" strokeDasharray="3 3" />
-              ))}
-              {[who, ...compare].map((name) => (
-                // Linear with a dot per reading, not a smoothed curve: the readings are monthly
-                // observations and SIBC's own period set has a gap in it (eleven ingested
-                // periods, not eleven consecutive months). A spline through them would draw a
-                // confident shape across months nobody measured.
-                <Line key={name} type="linear" dataKey={name} stroke={lineColor(name)}
-                      strokeWidth={name === who ? 2.5 : 1.5} dot={{ r: 3 }} connectNulls={false}
-                      isAnimationActive={false} />
-              ))}
-            </LineChart>
-          </ResponsiveContainer>
-        </div>
+        <TimeSeriesChart points={data} seriesNames={[who, ...compare]} primary={who}
+          colorOf={lineColor} axisFormat={(v) => String(v)}
+          tipFormat={(_v, name, point) => shownAs[name]?.[point.date] ?? "—"}
+          markers={markers.filter((m) => m.kind === "merger")} />
       </SectionFrame>
 
       {markers.length > 0 && (

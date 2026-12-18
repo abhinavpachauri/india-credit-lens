@@ -147,7 +147,7 @@ chart because it looks like an answer.
 ### 15.6 Render shapes — BUILT 2026-08-26 (approved in session)
 
 Three shapes need a layout (`level` renders as today, unchanged). All three reuse the existing
-`TrendChart` / `DistributionChart` / `AtmPosTrendChart` with the section's normal Absolute / YoY /
+charts (since 2026-12-18 the shared `charts/TimeSeriesChart` / `charts/ShareChart`, §22.3) with the section's normal Absolute / YoY /
 Share controls over the full period series — a cut changes *which codes feed the chart*, never how
 a chart behaves. Every L3 child carries the full 21-period history its parent does, so no shape
 degrades to a single value.
@@ -298,7 +298,7 @@ value. The first cut flattened both sides into one metric list and drew three un
 a two-sided claim; the Cut now carries `sides`, so the chart plots one line per side under the name
 the card's own prose uses.
 
-**One remount rule worth keeping.** `TrendChart` seeds its hidden-series state once via `useState`,
+**One remount rule worth keeping.** The trend chart (`charts/TimeSeriesChart`) seeds its hidden-series state once via `useState`,
 so a sub-cut inherited whichever legend toggles the parent chart was left in — its defaulted-off
 "Total" came back. The charts are keyed by the cut's id: same key within a section, so a reader's own
 toggles survive switching cards; new key on a sub-cut, so its defaults apply.
@@ -1517,6 +1517,24 @@ meta footer — readings / denominator, one line
   its id), and the tooltip places each reading's Python-rendered string, never a float.
   The total's growth comes from one resolver shared with the state band (`core/cuts.py`
   `total_yoy_by_metric`); `test_cut_table` asserts the two agree on every pipeline.
+- *As built 2026-12-18: one chart, every page.* Five chart implementations (SIBC trend and
+  distribution, payments trend and distribution, the row chart inside `CellPanel`) became two:
+  `web/components/charts/TimeSeriesChart.tsx` and `ShareChart.tsx`, used by Read and Explore on
+  `/`, `/payments` and `/nbfc`. A page passes only its points, series and a value formatter
+  (`sibcTrendView` in `lib/data.ts`, `atmTrendView` in `lib/atm_pos_data.ts`). The drawing rules
+  live once in `lib/chart_series.ts`, tested in `chart_series.test.ts`:
+  - **straight lines, no dot per reading**: a dot on the latest reading, and on any reading with
+    no neighbour (a lone reading between gaps would otherwise vanish);
+  - **a real time axis, and a missing period breaks the line**: a step over 1.5× the median step
+    gets an empty row, so NBFC's Oct 24 → Mar 25 hole and SIBC's merger gap read as gaps, not slopes;
+  - growth views start at the first period with a reading; growth is signed (`+24.3%`) on axis and
+    tooltip alike; no animation; height 280;
+  - **the y-axis is as wide as its longest label** (≈ 45px for "28.0M", ≈ 100px for "₹240.0 L Cr")
+    instead of a fixed 96 or 72px;
+  - a share is of "Total" when the chart carries one, else of the parts' sum (one rule for both pipelines);
+  - payments Read charts now carry the colour key (locked chips), as the frame above requires.
+  Explore still formats its numbers in the browser (formatCr, formatAtmValue); the row chart places
+  Python's strings. Moving Explore to rendered strings is a sidecar change, not done here.
 
 ### 22.4 What stays visible, and what folds
 

@@ -81,8 +81,8 @@ driver test, each line's delay found on earlier months and confirmed on later on
   the gate still cannot see it. Bank-named cards draw `individual`, so a bank outside the top 5 is safe.
   A guard needs a rendered-series check (measure first, per DECISIONS).
 - **Share bar charts flatten real moves**: small shares (Small Finance Banks +0.97 pp at 2.0%) read
-  as a sliver, and a 0–80% axis makes Large 71 → 66.5 look flat; at 375px the bars are 2px because
-  the Y axis takes 96px of 255. A line of the share itself would show the move. Presentation; §22.3.
+  as a sliver, and a 0–80% axis makes Large 71 → 66.5 look flat; a line of the share would show it.
+  §22.3. Also: Explore charts still format numbers in the browser (shared charts built 12-18).
 - **SIBC sub-cut totals** (found 2026-10-08): 7 sub-industry tables (Basic Metal, Chemicals,
   Engineering, Food Processing, NBFCs, Textiles, Trade) draw "—" for the total's growth while the
   band quotes it from the parent table's ROW. `table_rows` reads a parent rate only as a whole-cut

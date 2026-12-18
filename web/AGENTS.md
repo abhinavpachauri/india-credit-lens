@@ -72,8 +72,11 @@ pieces it used (`InsightCTAStrip`, `InsightCard`, `useSectionInsights`, `useAnno
    for `section.filterable === true`
 3. `<SectionCard accentColor={...} bare>` wrapping the chart
 
-Tab state and chart mode are local to each section; `TrendChart` / `DistributionChart` take `mode`
-as a prop. Their `highlightConfig` / `preferredMode` props are used by Read's card charts.
+Tab state and chart mode are local to each section. Every chart on every page (Read and Explore,
+all three dashboards) is `components/charts/TimeSeriesChart` or `ShareChart`; a page passes its
+points, series and a value formatter (`sibcTrendView` / `atmTrendView`), and a card's `emphasis`.
+How lines are drawn (straight, breaks at missing periods, one dot on the latest reading, axis as
+wide as its labels) lives once in `lib/chart_series.ts` (DASHBOARD_SPEC §22.3).
 
 ### Payments (`AtmPosGroupSection.tsx`)
 
